@@ -3,251 +3,613 @@
 <worksheet xml:id="ws-ahs275-hw1" xmlns:xi="http://w3.org">
   <title>Homework 1</title>
 
-    <!-- ==================== PROBLEM 1 ==================== -->
-    <exercise xml:id="ex-hw1-fort-worth-cape">
-      <introduction>
-        <p>Consider the following early May sounding from Fort Worth, Texas.</p>
-        <figure xml:id="fig-fwd-skewt">
-          <caption>Skew-T log-P diagram for Fort Worth, Texas (00Z May 4, 1999).</caption>
-          <image source="1999050400.FWD.skewt.jpg" width="95%">
-            <shortdescription>A skew-T diagram for Fort Worth, Texas</shortdescription>
-          </image>
-        </figure>
-      </introduction>
+  <exercise xml:id="ex-hw1-norman-wyoming-2026">
+    <introduction>
+      <p>On the afternoon and evening of April 23, 2026, a severe weather outbreak impacted Oklahoma and the southern Great Plains. Consider the following University of Wyoming upper-air sounding for Norman / Max Westheimer Airport, Oklahoma (Station <c>72357</c>, <m>35.181^\circ\text{N}</m>, <m>-97.438^\circ\text{W}</m>) at <c>00 UTC 24 Apr 2026</c>.</p>
 
-      <task xml:id="ex-hw1-fwd-a">
-        <statement>
-          <p>Estimate the atmospheric pressure (with units, always with units!) at the LFC (the level of free convection).</p>
-        </statement>
-      </task>
+      <figure xml:id="fig-wyoming-72357-20260424">
+        <caption>University of Wyoming Skew-T log-P sounding for Station 72357 (Norman, OK) at 00 UTC on April 24, 2026.</caption>
+        <image source="images/2026042400.72357.skewt.png" width="95%">
+          <shortdescription>University of Wyoming Skew-T log-P diagram for Station 72357 at 00 UTC 24 Apr 2026 showing atmospheric pressure and geopotential height on the left axis, temperature in degrees Celsius on the bottom axis, wind barbs on the right, and a large positive CAPE region between the environmental temperature curve and lifted parcel curve from roughly 705 mb (3000 m) to 185 mb (12,600 m).</shortdescription>
+        </image>
+      </figure>
+    </introduction>
 
-      <task xml:id="ex-hw1-fwd-b">
-        <statement>
-          <p>Estimate the height (<m>z</m>, in meters) of the LFC.</p>
-        </statement>
-      </task>
-
-      <task xml:id="ex-hw1-fwd-c">
-        <statement>
-          <p>Estimate the height of the EL (equilibrium level).</p>
-        </statement>
-      </task>
-
-      <task xml:id="ex-hw1-fwd-d">
-        <statement>
-          <p>For <m>\displaystyle f(z) = g \cdot \left( \frac{T_p(z) - T_e(z)}{T_e(z)} \right)</m>, fill in the following table. Use units of Kelvin for <m>T_p(z)</m> and <m>T_e(z)</m>.</p>
-          <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
-            <row header="yes" bottom="medium">
-              <cell>Pressure</cell>
-              <cell>Elevation <m>z</m></cell>
-              <cell>Parcel Temp. <m>T_p(z)</m></cell>
-              <cell>Env. Temp. <m>T_e(z)</m></cell>
-              <cell><m>f(z)</m></cell>
-            </row>
-            <row>
-              <cell>800 mb</cell>
-              <cell>2000 m</cell>
-              <cell></cell>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell>700 mb</cell>
-              <cell>3070 m</cell>
-              <cell></cell>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell>600 mb</cell>
-              <cell>4200 m</cell>
-              <cell></cell>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell>500 mb</cell>
-              <cell>5500 m</cell>
-              <cell></cell>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell>400 mb</cell>
-              <cell>7400 m</cell>
-              <cell></cell>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell>300 mb</cell>
-              <cell>9420 m</cell>
-              <cell></cell>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell>200 mb</cell>
-              <cell>12,100 m</cell>
-              <cell></cell>
-              <cell></cell>
-              <cell></cell>
-            </row>
-          </tabular>
-        </statement>
-      </task>
-
-      <task xml:id="ex-hw1-fwd-e">
-        <statement>
-          <p>What are the units for the values of <m>f(z)</m> in the above table?</p>
-        </statement>
-      </task>
-
-      <task xml:id="ex-hw1-fwd-f">
-        <statement>
-          <p>Estimate the value of CAPE, <m>\displaystyle \int_{\text{LFC}}^{\text{EL}} f(z) \, dz</m>, by using a left Riemann sum <m>L_6</m>. Remember to label the result with appropriate units.</p>
-        </statement>
-      </task>
-
-      <task xml:id="ex-hw1-fwd-g">
-        <statement>
-          <p>Estimate the value of CAPE by using a right Riemann sum <m>R_6</m>.</p>
-        </statement>
-      </task>
-
-      <task xml:id="ex-hw1-fwd-h">
-        <statement>
-          <p>Estimate the value of CAPE using the midpoint rule <m>M_3</m>.</p>
-        </statement>
-      </task>
-
-      <task xml:id="ex-hw1-fwd-i">
-        <statement>
-          <p>Estimate the value of CAPE using the trapezoidal rule <m>T_3</m>.</p>
-        </statement>
-      </task>
-
-      <task xml:id="ex-hw1-fwd-j">
-        <statement>
-          <p>Use Simpson's Rule to estimate CAPE by computing <m>S_6</m>.</p>
-        </statement>
-      </task>
-
-      <task xml:id="ex-hw1-fwd-k">
-        <statement>
-          <p>Based on your estimated CAPE, characterize stability as either (1) marginally unstable, (2) moderately unstable, (3) very unstable, or (4) extremely unstable.</p>
-        </statement>
-      </task>
-    </exercise>
-
-    <!-- ==================== PROBLEM 2 ==================== -->
-    <exercise xml:id="ex-hw1-solar-radiation">
+    <task xml:id="ex-hw1-wy-a" workspace="0.25in">
       <statement>
-        <p>The solar radiation flux (measured in <m>\text{W/m}^2</m>) at time <m>t</m> is given by a function <m>I(t)</m>. The definite integral <me>E_{\text{total}} = \int_{t_1}^{t_2} I(t) \, dt</me> then gives the total solar radiation <m>E_{\text{total}}</m> received between times <m>t = t_1</m> and time <m>t = t_2</m>.</p>
-        <p>Radiation flux data at five different times during a given day are found in the table below.</p>
-        <tabular halign="center" top="minor" bottom="minor">
-          <row header="yes" bottom="medium">
-            <cell>Time <m>t</m></cell>
-            <cell>Solar Flux <m>I(t)</m></cell>
-          </row>
-          <row>
-            <cell>6 AM</cell>
-            <cell><m>0\text{ W/m}^2</m></cell>
-          </row>
-          <row>
-            <cell>9 AM</cell>
-            <cell><m>200\text{ W/m}^2</m></cell>
-          </row>
-          <row>
-            <cell>12 PM</cell>
-            <cell><m>600\text{ W/m}^2</m></cell>
-          </row>
-          <row>
-            <cell>3 PM</cell>
-            <cell><m>400\text{ W/m}^2</m></cell>
-          </row>
-          <row>
-            <cell>6 PM</cell>
-            <cell><m>0\text{ W/m}^2</m></cell>
-          </row>
-        </tabular>
-        <p>Use the trapezoid rule to estimate the total solar radiation <m>E_{\text{total}}</m> between 6 AM and 6 PM on this given day. Be sure to include appropriate units on your answer.</p>
+        <p>Estimate the atmospheric pressure (with units, always with units!) at the LFC (the level of free convection, above the capping inversion near <m>810\text{ mb}</m>).</p>
       </statement>
-    </exercise>
+      <!-- <answer>
+        <p>Approximately <m>705\text{ mb}</m> (accept <m>695\text{ mb}</m> to <m>715\text{ mb}</m>, right near the <m>700\text{ mb}</m> level).</p>
+      </answer> -->
+    </task>
 
-    <!-- ==================== PROBLEM 3 ==================== -->
-    <exercise xml:id="ex-hw1-precipitable-water">
-      <introduction>
-        <p>Precipitable water <m>W</m> can be expressed as <me>W = \frac{1}{\rho g} \int_{p_1}^{p_2} x \, dp</me> where <m>x(p)</m> describes the mixing ratio at pressure level <m>p</m>. For our purposes, we will use <m>\rho = 1000\text{ kg/m}^3</m> to represent the density of water and <m>g = 9.81\text{ m/s}^2</m> as the gravitational constant.</p>
-        <p>Consider the following given data:</p>
-        <tabular halign="center" top="minor" bottom="minor">
+    <task xml:id="ex-hw1-wy-b" workspace="0.15in">
+      <statement>
+        <p>Estimate the height (<m>z</m>, in meters) of the LFC using the geopotential height labels along the left axis.</p>
+      </statement>
+      <!-- <answer>
+        <p>Approximately <m>3000\text{ m}</m> (accept <m>2900\text{ m}</m> to <m>3100\text{ m}</m>, right next to the <m>700\text{ mb} = 3060\text{ m}</m> height label on the left axis).</p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw1-wy-c" workspace="0.15in">
+      <statement>
+        <p>Estimate the height (<m>z</m>, in meters) and pressure of the EL (equilibrium level).</p>
+      </statement>
+      <!-- <answer>
+        <p>Approximately <m>12{,}600\text{ m}</m> to <m>12{,}800\text{ m}</m> at roughly <m>180\text{–}185\text{ mb}</m> (between the <m>200\text{ mb} = 12{,}067\text{ m}</m> and <m>150\text{ mb} = 13{,}858\text{ m}</m> labels).</p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw1-wy-d">
+      <statement>
+        <p>For <me>f(z) = g \cdot \left( \frac{T_p(z) - T_e(z)}{T_e(z)} \right),</me> fill in the following table at the seven evenly spaced elevations (<m>\Delta z = 1600\text{ m}</m>) using the Skew-T diagram and <m>g = 9.81\text{ m/s}^2</m>. Use units of Kelvin for <m>T_p(z)</m> and <m>T_e(z)</m>.</p>
+
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+  <col width="14%"/>
+  <col width="14%"/>
+  <col width="24%"/>
+  <col width="24%"/>
+  <col width="24%"/>
+  <row header="yes" bottom="medium">
+    <cell><p>Elevation <m>z</m></p></cell>
+    <cell><p>Approx. Pressure</p></cell>
+    <cell><p>Parcel Temp. <m>T_p(z)</m></p></cell>
+    <cell><p>Env. Temp. <m>T_e(z)</m></p></cell>
+    <cell><p>  <m>\qquad f(z) \qquad </m>  </p></cell>
+  </row>
+  <row>
+    <cell>3000 m</cell>
+    <cell>705 mb</cell>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell>4600 m</cell>
+    <cell>580 mb</cell>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell>6200 m</cell>
+    <cell>470 mb</cell>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell>7800 m</cell>
+    <cell>380 mb</cell>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell>9400 m</cell>
+    <cell>300 mb</cell>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell>11,000 m</cell>
+    <cell>235 mb</cell>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell>12,600 m</cell>
+    <cell>185 mb</cell>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+    <cell></cell>
+  </row>
+</tabular>
+
+
+      </statement>
+      <!-- <answer>
+        <p>Completed table read from the University of Wyoming Skew-T chart (using <m>T(\text{K}) = T(^\circ\text{C}) + 273.15</m>, rounded to the nearest <m>0.5\text{ K}</m>):</p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
           <row header="yes" bottom="medium">
-            <cell>Pressure <m>p</m> (hPa)</cell>
-            <cell>Mixing Ratio <m>x</m> (g/kg)</cell>
+            <cell>Elevation <m>z</m></cell>
+            <cell>Approx. Pressure</cell>
+            <cell>Parcel Temp. <m>T_p(z)</m></cell>
+            <cell>Env. Temp. <m>T_e(z)</m></cell>
+            <cell><m>f(z)</m> (<m>\text{m/s}^2</m>)</cell>
           </row>
           <row>
-            <cell>1000</cell>
-            <cell>10</cell>
+            <cell>3000 m</cell>
+            <cell>705 mb</cell>
+            <cell><m>287.0\text{ K}</m> (<m>13.9^\circ\text{C}</m>)</cell>
+            <cell><m>287.0\text{ K}</m> (<m>13.9^\circ\text{C}</m>)</cell>
+            <cell><m>0.0000</m></cell>
           </row>
           <row>
-            <cell>900</cell>
-            <cell>8</cell>
+            <cell>4600 m</cell>
+            <cell>580 mb</cell>
+            <cell><m>278.5\text{ K}</m> (<m>5.4^\circ\text{C}</m>)</cell>
+            <cell><m>272.5\text{ K}</m> (<m>-0.6^\circ\text{C}</m>)</cell>
+            <cell><m>0.2160</m></cell>
           </row>
           <row>
-            <cell>800</cell>
-            <cell>6</cell>
+            <cell>6200 m</cell>
+            <cell>470 mb</cell>
+            <cell><m>269.0\text{ K}</m> (<m>-4.1^\circ\text{C}</m>)</cell>
+            <cell><m>260.0\text{ K}</m> (<m>-13.1^\circ\text{C}</m>)</cell>
+            <cell><m>0.3396</m></cell>
           </row>
           <row>
-            <cell>700</cell>
-            <cell>4</cell>
+            <cell>7800 m</cell>
+            <cell>380 mb</cell>
+            <cell><m>257.5\text{ K}</m> (<m>-15.6^\circ\text{C}</m>)</cell>
+            <cell><m>247.5\text{ K}</m> (<m>-25.6^\circ\text{C}</m>)</cell>
+            <cell><m>0.3964</m></cell>
           </row>
           <row>
-            <cell>600</cell>
-            <cell>2</cell>
+            <cell>9400 m</cell>
+            <cell>300 mb</cell>
+            <cell><m>245.5\text{ K}</m> (<m>-27.6^\circ\text{C}</m>)</cell>
+            <cell><m>238.5\text{ K}</m> (<m>-34.6^\circ\text{C}</m>)</cell>
+            <cell><m>0.2879</m></cell>
+          </row>
+          <row>
+            <cell>11,000 m</cell>
+            <cell>235 mb</cell>
+            <cell><m>233.0\text{ K}</m> (<m>-40.1^\circ\text{C}</m>)</cell>
+            <cell><m>228.5\text{ K}</m> (<m>-44.6^\circ\text{C}</m>)</cell>
+            <cell><m>0.1932</m></cell>
+          </row>
+          <row>
+            <cell>12,600 m</cell>
+            <cell>185 mb</cell>
+            <cell><m>220.5\text{ K}</m> (<m>-52.6^\circ\text{C}</m>)</cell>
+            <cell><m>220.5\text{ K}</m> (<m>-52.6^\circ\text{C}</m>)</cell>
+            <cell><m>0.0000</m></cell>
           </row>
         </tabular>
-      </introduction>
+      </answer> -->
+    </task>
 
-      <task xml:id="ex-hw1-pw-a">
-        <statement>
-          <p>Convert the mixing ratio to units of kg/kg and pressure to units of Pa by completing the table below.</p>
-          <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
-            <row header="yes" bottom="medium">
-              <cell>Pressure <m>p</m> (Pa)</cell>
-              <cell>Mixing Ratio <m>x</m> (kg/kg)</cell>
-            </row>
-            <row>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell></cell>
-              <cell></cell>
-            </row>
-            <row>
-              <cell></cell>
-              <cell></cell>
-            </row>
-          </tabular>
-        </statement>
-      </task>
+    <task xml:id="ex-hw1-wy-e" workspace="0.15in">
+      <statement>
+        <p>What are the units for the values of <m>f(z)</m> in the above table?</p>
+      </statement>
+      <!-- <answer>
+        <p>Meters per second squared (<m>\text{m/s}^2</m>), because <m>\frac{T_p(z) - T_e(z)}{T_e(z)}</m> is dimensionless (<m>\text{K/K}</m>) and <m>g</m> has units of <m>\text{m/s}^2</m>.</p>
+      </answer> -->
+    </task>
+    <task xml:id="ex-hw1-wy-f" workspace="1.25in">
+      <statement>
+        <p>Estimate the value of CAPE, <m>\displaystyle \int_{\text{LFC}}^{\text{EL}} f(z) \, dz</m>, by using a left Riemann sum <m>L_6</m> across the interval <m>[3000, 12{,}600]</m>. Remember to label the result with appropriate units.</p>
+      </statement>
+      <!-- <answer>
+        <p>With <m>n = 6</m> subintervals of equal width <m>\Delta z = \frac{12{,}600 - 3000}{6} = 1600\text{ m}</m>:</p>
+        <me>L_6 = 1600 \cdot \bigl(f(3000) + f(4600) + f(6200) + f(7800) + f(9400) + f(11{,}000)\bigr)</me>
+        <me>L_6 = 1600 \cdot (0.0000 + 0.2160 + 0.3396 + 0.3964 + 0.2879 + 0.1932) = 1600 \cdot (1.4331) \approx 2292.9\text{ J/kg}\text{ (or m}^2\text{/s}^2\text{)}.</me>
+      </answer> -->
+    </task>
 
-      <task xml:id="ex-hw1-pw-b">
-        <statement>
-          <p>Use the trapezoid rule to estimate the value of <m>\displaystyle W = \frac{1}{\rho g} \int_{600}^{1000} x(p) \, dp</m> for this data set. Your answer should be in units of millimeters (mm).</p>
-        </statement>
-      </task>
-    </exercise>
+    <task xml:id="ex-hw1-wy-g" workspace="1.25in">
+      <statement>
+        <p>Estimate the value of CAPE by using a right Riemann sum <m>R_6</m>.</p>
+      </statement>
+      <!-- <answer>
+        <p>Using the right endpoints with <m>\Delta z = 1600\text{ m}</m>:</p>
+        <me>R_6 = 1600 \cdot \bigl(f(4600) + f(6200) + f(7800) + f(9400) + f(11{,}000) + f(12{,}600)\bigr)</me>
+        <me>R_6 = 1600 \cdot (0.2160 + 0.3396 + 0.3964 + 0.2879 + 0.1932 + 0.0000) = 1600 \cdot (1.4331) \approx 2292.9\text{ J/kg}.</me>
+        <p>(Because <m>f(3000) = f(12{,}600) = 0</m> at the LFC and EL, <m>L_6</m> and <m>R_6</m> give the same estimate.)</p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw1-wy-h" workspace="1.25in">
+      <statement>
+        <p>Estimate the value of CAPE using the midpoint rule <m>M_3</m>.</p>
+      </statement>
+      <!-- <answer>
+        <p>With <m>n = 3</m> subintervals of width <m>\Delta z = \frac{12{,}600 - 3000}{3} = 3200\text{ m}</m>, the midpoints are <m>z = 4600\text{ m}</m>, <m>7800\text{ m}</m>, and <m>11{,}000\text{ m}</m>:</p>
+        <me>M_3 = 3200 \cdot \bigl(f(4600) + f(7800) + f(11{,}000)\bigr)</me>
+        <me>M_3 = 3200 \cdot (0.2160 + 0.3964 + 0.1932) = 3200 \cdot (0.8056) \approx 2577.8\text{ J/kg}.</me>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw1-wy-i" workspace="1.0in">
+      <statement>
+        <p>Estimate the value of CAPE using the trapezoidal rule <m>T_3</m>.</p>
+      </statement>
+      <!-- <answer>
+        <p>With <m>n = 3</m> subintervals of width <m>\Delta z = 3200\text{ m}</m>, using nodes <m>z = 3000, 6200, 9400, 12{,}600\text{ m}</m>:</p>
+        <me>T_3 = \frac{3200}{2} \cdot \bigl(f(3000) + 2f(6200) + 2f(9400) + f(12{,}600)\bigr)</me>
+        <me>T_3 = 1600 \cdot \bigl(0.0000 + 2(0.3396) + 2(0.2879) + 0.0000\bigr) = 1600 \cdot (1.2550) \approx 2008.0\text{ J/kg}.</me>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw1-wy-j" workspace="0.5in">
+      <statement>
+        <p>Use Simpson's Rule to estimate CAPE by computing <m>S_6</m>.</p>
+      </statement>
+      <!-- <answer>
+        <p>Using <m>S_6 = \frac{2M_3 + T_3}{3}</m> (or directly with <m>\Delta z = 1600\text{ m}</m>):</p>
+        <me>S_6 = \frac{1600}{3} \cdot \bigl(f(3000) + 4f(4600) + 2f(6200) + 4f(7800) + 2f(9400) + 4f(11{,}000) + f(12{,}600)\bigr)</me>
+        <me>S_6 = \frac{1600}{3} \cdot \bigl(0.0000 + 4(0.2160) + 2(0.3396) + 4(0.3964) + 2(0.2879) + 4(0.1932) + 0.0000\bigr)</me>
+        <me>S_6 = \frac{1600}{3} \cdot (4.4774) \approx 2387.9\text{ J/kg}.</me>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw1-wy-k" workspace="0.5in">
+      <statement>
+        <p>Based on your estimated CAPE, characterize the atmospheric stability as either (1) marginally unstable, (2) moderately unstable, (3) very unstable, or (4) extremely unstable.</p>
+      </statement>
+      <!-- <answer>
+        <p><strong>(2) Moderately unstable</strong> to <strong>(3) Very unstable</strong> (standard NWS/SPC thresholds classify CAPE between <m>1000\text{ J/kg}</m> and <m>2500\text{ J/kg}</m> as moderately unstable, and <m>2500\text{ J/kg}</m> to <m>3500\text{ J/kg}</m> as very unstable—putting <m>S_6 \approx 2388\text{ J/kg}</m> right at the upper end of moderately unstable and <m>M_3 \approx 2578\text{ J/kg}</m> in very unstable).</p>
+      </answer> -->
+    </task>
+  </exercise>
 
 
+
+  <exercise xml:id="ex-hw1-solar-array-energy">
+  <introduction>
+    <p>An operational meteorologist working for an electric utility in central Minnesota forecasts daily solar power generation for a <m>5000\text{ m}^2</m> fixed-tilt photovoltaic solar array with an overall system conversion efficiency of <m>\eta = 0.20</m> (20%). On a clear-sky June day, a pyranometer mounted parallel to the panels measures the Plane-of-Array (POA) solar irradiance <m>I(t)</m> (in <m>\text{W/m}^2</m>) at two-hour intervals from 6:00 AM (<m>t = 6</m>) to 6:00 PM (<m>t = 18</m>), as shown below.</p>
+
+    <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+      <row header="yes" bottom="medium">
+        <cell>Local Time</cell>
+        <cell><m>t</m> (hours)</cell>
+        <cell>POA Irradiance <m>I(t)</m> (<m>\text{W/m}^2</m>)</cell>
+      </row>
+      <row>
+        <cell>6:00 AM</cell>
+        <cell>6</cell>
+        <cell>120</cell>
+      </row>
+      <row>
+        <cell>8:00 AM</cell>
+        <cell>8</cell>
+        <cell>450</cell>
+      </row>
+      <row>
+        <cell>10:00 AM</cell>
+        <cell>10</cell>
+        <cell>810</cell>
+      </row>
+      <row>
+        <cell>12:00 PM</cell>
+        <cell>12</cell>
+        <cell>960</cell>
+      </row>
+      <row>
+        <cell>2:00 PM</cell>
+        <cell>14</cell>
+        <cell>840</cell>
+      </row>
+      <row>
+        <cell>4:00 PM</cell>
+        <cell>16</cell>
+        <cell>480</cell>
+      </row>
+      <row>
+        <cell>6:00 PM</cell>
+        <cell>18</cell>
+        <cell>150</cell>
+      </row>
+    </tabular>
+
+    <p>The total solar radiant energy per square meter (insolation, in <m>\text{Wh/m}^2</m>) striking the array between 6:00 AM and 6:00 PM is given by <me>H = \int_{6}^{18} I(t) \, dt.</me></p>
+  </introduction>
+
+  <task xml:id="ex-hw1-solar-a" workspace="0.5in">
+    <statement>
+      <p>What are the units of the integral <m>\displaystyle H = \int_{6}^{18} I(t) \, dt</m>? How do you convert that value to kilowatt-hours per square meter (<m>\text{kWh/m}^2</m>)?</p>
+    </statement>
+    <!-- <answer>
+      <p>Since <m>I(t)</m> is in <m>\text{W/m}^2</m> and <m>dt</m> is in hours (<m>\text{h}</m>), the integral <m>H</m> has units of <strong>watt-hours per square meter (<m>\text{Wh/m}^2</m>)</strong>. Divide by <m>1000</m> to convert to <strong>kilowatt-hours per square meter (<m>\text{kWh/m}^2</m>)</strong>.</p>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-hw1-solar-b" workspace="1.5in">
+    <statement>
+      <p>Estimate the daily insolation <m>H</m> (in <m>\text{Wh/m}^2</m>) using a left Riemann sum <m>L_6</m> across the interval <m>[6, 18]</m>.</p>
+    </statement>
+    <!-- <answer>
+      <p>With <m>n = 6</m> subintervals of equal width <m>\Delta t = \frac{18 - 6}{6} = 2\text{ h}</m>:</p>
+      <me>L_6 = 2 \cdot \bigl(I(6) + I(8) + I(10) + I(12) + I(14) + I(16)\bigr)</me>
+      <me>L_6 = 2 \cdot (120 + 450 + 810 + 960 + 840 + 480) = 2 \cdot (3660) = 7320\text{ Wh/m}^2.</me>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-hw1-solar-c" workspace="1.5in">
+    <statement>
+      <p>Estimate <m>H</m> (in <m>\text{Wh/m}^2</m>) using a right Riemann sum <m>R_6</m>.</p>
+    </statement>
+    <!-- <answer>
+      <p>Using the right endpoints with <m>\Delta t = 2\text{ h}</m>:</p>
+      <me>R_6 = 2 \cdot \bigl(I(8) + I(10) + I(12) + I(14) + I(16) + I(18)\bigr)</me>
+      <me>R_6 = 2 \cdot (450 + 810 + 960 + 840 + 480 + 150) = 2 \cdot (3690) = 7380\text{ Wh/m}^2.</me>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-hw1-solar-d" workspace="2.0in">
+    <statement>
+      <p>Estimate <m>H</m> (in <m>\text{Wh/m}^2</m>) using the midpoint rule <m>M_3</m> and the trapezoidal rule <m>T_3</m>.</p>
+    </statement>
+    <!-- <answer>
+      <p>With <m>n = 3</m> subintervals of width <m>\Delta t = \frac{18 - 6}{3} = 4\text{ h}</m>:</p>
+      <p><strong>Midpoint Rule (<m>M_3</m>):</strong> Midpoints are <m>t = 8, 12, 16</m>:</p>
+      <me>M_3 = 4 \cdot \bigl(I(8) + I(12) + I(16)\bigr) = 4 \cdot (450 + 960 + 480) = 4 \cdot (1890) = 7560\text{ Wh/m}^2.</me>
+      <p><strong>Trapezoidal Rule (<m>T_3</m>):</strong> Nodes are <m>t = 6, 10, 14, 18</m>:</p>
+      <me>T_3 = \frac{4}{2} \cdot \bigl(I(6) + 2I(10) + 2I(14) + I(18)\bigr) = 2 \cdot \bigl(120 + 2(810) + 2(840) + 150\bigr) = 2 \cdot (3570) = 7140\text{ Wh/m}^2.</me>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-hw1-solar-e" workspace="1.5in">
+    <statement>
+      <p>Use Simpson's Rule to estimate <m>H</m> by computing <m>S_6</m> (in both <m>\text{Wh/m}^2</m> and <m>\text{kWh/m}^2</m>).</p>
+    </statement>
+    <!-- <answer>
+      <p>Using <m>S_6 = \frac{2M_3 + T_3}{3}</m> (or directly with <m>\Delta t = 2\text{ h}</m>):</p>
+      <me>S_6 = \frac{2(7560) + 7140}{3} = \frac{15{,}120 + 7140}{3} = \frac{22{,}260}{3} = 7420\text{ Wh/m}^2 = 7.42\text{ kWh/m}^2.</me>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-hw1-solar-f" workspace="1.5in">
+    <statement>
+      <p>Using your Simpson's Rule insolation estimate <m>S_6</m>, compute the total electrical energy <m>E_{\text{elec}} = \eta \cdot A \cdot H</m> (in <m>\text{kWh}</m>) generated by the <m>5000\text{ m}^2</m> solar array during this 12-hour window. If an average Minnesota household uses <m>30\text{ kWh}</m> of electricity per day, roughly how many homes can this array power for a day?</p>
+    </statement>
+    <!-- <answer>
+      <p>Multiplying efficiency, collector area, and insolation:</p>
+      <me>E_{\text{elec}} = 0.20 \cdot (5000\text{ m}^2) \cdot (7.42\text{ kWh/m}^2) = 1000 \cdot 7.42 = 7420\text{ kWh}.</me>
+      <p>Dividing by <m>30\text{ kWh/home}</m>:</p>
+      <me>\frac{7420\text{ kWh}}{30\text{ kWh/home}} \approx 247\text{ homes}.</me>
+    </answer> -->
+  </task>
+</exercise>
+
+<exercise xml:id="ex-hw1-precipitable-water-real">
+  <introduction>
+    <p>Precipitable water <m>W</m> measures the total depth of liquid water that would result if all water vapor in a vertical column of the atmosphere were condensed. In pressure coordinates, it is expressed as <me>W = \frac{1}{\rho g} \int_{p_{\text{top}}}^{p_{\text{sfc}}} x(p) \, dp</me> where <m>x(p)</m> is the water vapor mixing ratio at pressure level <m>p</m>. Use <m>\rho = 1000\text{ kg/m}^3</m> for the density of liquid water and <m>g = 9.81\text{ m/s}^2</m> for gravitational acceleration.</p>
+
+    <p>The table below gives observed mandatory-level mixing ratio data from a humid summer evening rawinsonde sounding at Chanhassen, Minnesota (<c>KMPX</c>) ahead of a heavy-rain convective event.</p>
+
+    <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+      <row header="yes" bottom="medium">
+        <cell>Pressure <m>p</m> (hPa)</cell>
+        <cell>Mixing Ratio <m>x</m> (g/kg)</cell>
+      </row>
+      <row>
+        <cell>1000</cell>
+        <cell>16.5</cell>
+      </row>
+      <row>
+        <cell>900</cell>
+        <cell>13.8</cell>
+      </row>
+      <row>
+        <cell>800</cell>
+        <cell>9.2</cell>
+      </row>
+      <row>
+        <cell>700</cell>
+        <cell>5.4</cell>
+      </row>
+      <row>
+        <cell>600</cell>
+        <cell>2.8</cell>
+      </row>
+      <row>
+        <cell>500</cell>
+        <cell>1.1</cell>
+      </row>
+      <row>
+        <cell>400</cell>
+        <cell>0.3</cell>
+      </row>
+    </tabular>
+  </introduction>
+
+  <task xml:id="ex-hw1-pw-a">
+    <statement>
+      <p>Convert the pressure values to Pascals (<m>\text{Pa}</m>) and the mixing ratio values to dimensionless mass ratios (<m>\text{kg/kg}</m>) by completing the table below.</p>
+
+      <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+  <col width="45%"/>
+  <col width="45%"/>
+  <row header="yes" bottom="medium">
+    <cell>Pressure <m>p</m> (Pa)</cell>
+    <cell>Mixing Ratio <m>x</m> (kg/kg)</cell>
+  </row>
+  <row>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+  </row>
+  <row>
+    <cell><m>\rule{0pt}{2.2em}</m></cell>
+    <cell></cell>
+  </row>
+</tabular>
+
+    </statement>
+    <!-- <answer>
+      <p>Since <m>1\text{ hPa} = 100\text{ Pa}</m> and <m>1\text{ g/kg} = 0.001\text{ kg/kg}</m>:</p>
+      <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+        <row header="yes" bottom="medium">
+          <cell>Pressure <m>p</m> (Pa)</cell>
+          <cell>Mixing Ratio <m>x</m> (kg/kg)</cell>
+        </row>
+        <row>
+          <cell>100,000</cell>
+          <cell>0.0165</cell>
+        </row>
+        <row>
+          <cell>90,000</cell>
+          <cell>0.0138</cell>
+        </row>
+        <row>
+          <cell>80,000</cell>
+          <cell>0.0092</cell>
+        </row>
+        <row>
+          <cell>70,000</cell>
+          <cell>0.0054</cell>
+        </row>
+        <row>
+          <cell>60,000</cell>
+          <cell>0.0028</cell>
+        </row>
+        <row>
+          <cell>50,000</cell>
+          <cell>0.0011</cell>
+        </row>
+        <row>
+          <cell>40,000</cell>
+          <cell>0.0003</cell>
+        </row>
+      </tabular>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-hw1-pw-b" workspace="1.5in">
+    <statement>
+      <p>Use the trapezoidal rule <m>T_6</m> to estimate the precipitable water <me>W = \frac{1}{\rho g} \int_{40{,}000}^{100{,}000} x(p) \, dp</me> for this sounding. Express your final answer in both meters (<m>\text{m}</m>) and millimeters (<m>\text{mm}</m>).</p>
+    </statement>
+    <!-- <answer>
+      <p>With <m>n = 6</m> subintervals of equal width <m>\Delta p = \frac{100{,}000 - 40{,}000}{6} = 10{,}000\text{ Pa}</m>:</p>
+      <me>T_6 = \frac{1}{\left(1000\text{ kg/m}^3\right)\left(9.81\text{ m/s}^2\right)} \cdot \frac{10{,}000\text{ Pa}}{2} \Bigl(0.0165 + 2(0.0138 + 0.0092 + 0.0054 + 0.0028 + 0.0011) + 0.0003\Bigr)</me>
+      <me>T_6 = \frac{5000\text{ Pa}}{9810\text{ kg/(m}^2\cdot\text{s}^2\text{)}} \cdot \bigl(0.0165 + 2(0.0323) + 0.0003\bigr)</me>
+      <me>T_6 = \frac{5000}{9810} \cdot (0.0814)\text{ m} = \frac{407.0}{9810}\text{ m} \approx 0.04149\text{ m} = 41.5\text{ mm}.</me>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-hw1-pw-c" workspace="1.5in">
+    <statement>
+      <p>Use Simpson's Rule <m>S_6</m> to estimate <m>W</m> (in <m>\text{mm}</m>) for the same data set.</p>
+    </statement>
+    <!-- <answer>
+      <p>Using Simpson's Rule with <m>\Delta p = 10{,}000\text{ Pa}</m>:</p>
+      <me>S_6 = \frac{1}{9810} \cdot \frac{10{,}000}{3} \Bigl(0.0165 + 4(0.0138) + 2(0.0092) + 4(0.0054) + 2(0.0028) + 4(0.0011) + 0.0003\Bigr)</me>
+      <me>S_6 = \frac{10{,}000}{29{,}430} \cdot (0.1220)\text{ m} = \frac{406.67}{9810}\text{ m} \approx 0.04145\text{ m} = 41.5\text{ mm}.</me>
+    </answer> -->
+  </task>
+</exercise>
+
+<exercise xml:id="ex-cape-buoyancy-graph">
+  <!-- <title>Estimating CAPE and CIN from a Buoyancy Profile</title> -->
+  <introduction>
+    <p>As illustrated in class and in the textbook, rotating a Skew-T diagram clockwise by <m>90^\circ</m> and straightening the lifted parcel curve produces a graph of vertical buoyancy acceleration <me>f(z) = g \cdot \left(\frac{T_p(z) - T_e(z)}{T_e(z)}\right)</me> (in <m>\text{m/s}^2</m>) as a function of elevation <m>z</m> (in <m>\text{km}</m>). Suppose an afternoon sounding produces the buoyancy curve <m>y = f(z)</m> shown below from the surface (<m>z = 0\text{ km}</m>) to <m>z = 10\text{ km}</m>, with plotted points at <m>(0, 0)</m>, <m>(1, -0.05)</m>, <m>(2, 0)</m>, <m>(4, 0.20)</m>, <m>(6, 0.35)</m>, <m>(8, 0.25)</m>, and <m>(10, 0)</m>.</p>
+
+    <figure xml:id="fig-buoyancy-graph-exercise">
+      <caption>Vertical buoyancy acceleration <m>f(z)</m> versus elevation <m>z</m>.</caption>
+      <image width="80%">
+        <shortdescription>Coordinate grid plotting buoyancy acceleration f(z) in meters per second squared from -0.10 to 0.40 on the vertical axis against elevation z in kilometers from 0 to 10 on the horizontal axis. The curve dips below zero between z = 0 and z = 2 km, crosses zero at z = 2 km, rises to a peak of 0.35 at z = 6 km, and returns to zero at z = 10 km.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[x=0.95cm, y=0.95cm]
+            % Grid lines
+            \draw[step=1, gray!35, very thin] (0,-1) grid (10,4);
+            \draw[gray!20, very thin] (0,-0.5) -- (10,-0.5);
+            \draw[gray!20, very thin] (0,0.5) -- (10,0.5);
+            \draw[gray!20, very thin] (0,1.5) -- (10,1.5);
+            \draw[gray!20, very thin] (0,2.5) -- (10,2.5);
+            \draw[gray!20, very thin] (0,3.5) -- (10,3.5);
+
+            % Axes
+            \draw[->, thick] (0,0) -- (10.6,0) node[right] {$z\text{ (km)}$};
+            \draw[->, thick] (0,-1.3) -- (0,4.5) node[above] {$f(z)\text{ (m/s}^2\text{)}$};
+
+            % X-axis ticks
+            \foreach \x in {1,2,3,4,5,6,7,8,9,10}
+              \draw (\x,0.12) -- (\x,-0.12) node[below, font=\small] {\x};
+
+            % Y-axis ticks (1 unit = 0.10 m/s^2)
+            \draw (0.12,-1) -- (-0.12,-1) node[left, font=\small] {$-0.10$};
+            \draw (0.12,1) -- (-0.12,1) node[left, font=\small] {$0.10$};
+            \draw (0.12,2) -- (-0.12,2) node[left, font=\small] {$0.20$};
+            \draw (0.12,3) -- (-0.12,3) node[left, font=\small] {$0.30$};
+            \draw (0.12,4) -- (-0.12,4) node[left, font=\small] {$0.40$};
+
+            % Smooth buoyancy curve
+            \draw[very thick, blue!80!black] plot[smooth, tension=0.65]
+              coordinates {(0,0) (1,-0.5) (2,0) (4,2.0) (6,3.5) (8,2.5) (10,0)};
+
+            % Highlighted data points
+            \foreach \px/\py in {0/0, 1/-0.5, 2/0, 4/2.0, 6/3.5, 8/2.5, 10/0}
+              \fill[blue!80!black] (\px,\py) circle (2.5pt);
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+    </figure>
+  </introduction>
+
+  <task xml:id="ex-cape-graph-a" workspace="0.5in">
+    <statement>
+      <p>From the graph, identify the elevation (in <m>\text{km}</m>) of the Level of Free Convection (<m>\text{LFC}</m>) and the Equilibrium Level (<m>\text{EL}</m>). Which interval of <m>z</m> corresponds to Convective Inhibition (<m>\text{CIN}</m>)?</p>
+    </statement>
+    <!-- <answer>
+      <p>The <m>\text{LFC}</m> is at <m>z = 2\text{ km}</m> (where <m>f(z)</m> transitions from negative to positive) and the <m>\text{EL}</m> is at <m>z = 10\text{ km}</m> (where <m>f(z)</m> returns to <m>0</m>). The interval <m>0 \leq z \leq 2\text{ km}</m> (where <m>f(z) \lt 0</m>) corresponds to <m>\text{CIN}</m>.</p>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-cape-graph-b" workspace="1.5in">
+    <statement>
+      <p>Use the graph and <m>n = 4</m> subintervals on <m>[2, 10]</m> to estimate <m>\text{CAPE} = \int_{\text{LFC}}^{\text{EL}} f(z) \, dz</m> using a left Riemann sum <m>L_4</m> and a right Riemann sum <m>R_4</m>. Remember to convert <m>\Delta z</m> to meters so your answer is in <m>\text{J/kg}</m> (or <m>\text{m}^2/\text{s}^2</m>).</p>
+    </statement>
+    <!-- <answer>
+      <p>With <m>n = 4</m> subintervals on <m>[2, 10]</m>, <m>\Delta z = \frac{10 - 2}{4} = 2\text{ km} = 2000\text{ m}</m>.</p>
+      <p><strong>Left sum (<m>L_4</m>):</strong></p>
+      <me>L_4 = \bigl(f(2) + f(4) + f(6) + f(8)\bigr) \cdot 2000\text{ m} = (0 + 0.20 + 0.35 + 0.25) \cdot 2000 = 1600\text{ J/kg}.</me>
+      <p><strong>Right sum (<m>R_4</m>):</strong></p>
+      <me>R_4 = \bigl(f(4) + f(6) + f(8) + f(10)\bigr) \cdot 2000\text{ m} = (0.20 + 0.35 + 0.25 + 0) \cdot 2000 = 1600\text{ J/kg}.</me>
+    </answer> -->
+  </task>
+
+   <task xml:id="ex-cape-graph-c" workspace="1.5in"> 
+    <statement>
+      <p>Using the graph and <m>n = 2</m> subintervals on <m>[2, 10]</m>, estimate <m>\text{CAPE}</m> with the Midpoint Rule <m>M_2</m> and the Trapezoidal Rule <m>T_2</m>.</p>
+    </statement>
+    <!-- <answer>
+      <p>With <m>n = 2</m> subintervals on <m>[2, 10]</m>, the subinterval width is <m>\Delta z = \frac{10 - 2}{2} = 4\text{ km} = 4000\text{ m}</m>.</p>
+      <p><strong>Midpoint Rule (<m>M_2</m>):</strong> The midpoints are <m>z = 4\text{ km}</m> and <m>z = 8\text{ km}</m>:</p>
+      <me>M_2 = \bigl(f(4) + f(8)\bigr) \cdot 4000\text{ m} = (0.20 + 0.25) \cdot 4000 = 1800\text{ J/kg}.</me>
+      <p><strong>Trapezoidal Rule (<m>T_2</m>):</strong> Using endpoints <m>z = 2, 6, 10\text{ km}</m>:</p>
+      <me>T_2 = \left[\frac{1}{2}f(2) + f(6) + \frac{1}{2}f(10)\right] \cdot 4000\text{ m} = \left[\frac{1}{2}(0) + 0.35 + \frac{1}{2}(0)\right] \cdot 4000 = 1400\text{ J/kg}.</me>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-cape-graph-d" workspace="0.5in">
+    <statement>
+      <p>Combine your results from part (c) to compute Simpson's Rule <m>S_4</m>. Based on your estimate, how would you classify the instability of this atmosphere (marginally, moderately, very, or extremely unstable)?</p>
+    </statement>
+    <!-- <answer>
+      <p>Using <m>S_{2n} = \frac{2M_n + T_n}{3}</m> with <m>n = 2</m>:</p>
+      <me>S_4 = \frac{2M_2 + T_2}{3} = \frac{2(1800) + 1400}{3} = \frac{5000}{3} \approx 1666.7\text{ J/kg}.</me>
+      <p>Since <m>1666.7\text{ J/kg}</m> falls between <m>1000</m> and <m>2500\text{ J/kg}</m>, the atmosphere is <strong>moderately unstable</strong>.</p>
+    </answer> -->
+  </task>
+
+</exercise>
 
 
 </worksheet>
