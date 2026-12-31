@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<handout xml:id="writtenhomework312">
+<title>Written Homework</title>
+
+  <!-- <page>
+    <p workspace="1in">
+      A first paragraph with some space for notes below it.
+    </p>
+
+  </page> -->
+
+  <page>
+    
+  <p><em>Doing</em> mathematics is necessary to understand mathematics.  To that end, there are 13 written homework assignments you will submit this term.  Since there are 27 sections in the textbook, this means that there is one written homework assignment to be submitted for each two sections of content (and none on the last section).  Deadlines for submission appear in D2L Brightspace.  
+  </p>
+  
+  <p>Solutions to these exercises must be <alert>written by hand</alert> and not typed.  In addition, some exercises may require you to do a screen capture.  These include exercises in which Sage calculations are done and Checkpoint exercises in which you drag and drop answers.  Your goal is to effectively communicate these solutions.  <alert>Submissions will be limited to a single file.  Please convert that single file to PDF before submission.</alert>
+  </p>
+
+  <p>If you struggle on some of these exercises, it is natural to turn to an AI system for help.  If you do so, please be sure to document such aid in your submission.  But be aware that as of 2027, AI LLM's sometimes hallucinate and produce incorrect mathematics.  Be very careful in assuming what is being returned to you is correct.  
+  </p>
+
+  <p>The grading rubric for homework assignments is found below.  Because of the fast-paced nature of the course, it will be nearly impossible to provide meaningful feedback prior to taking an exam on that same topic (which may be that same day).  Naturally AI can help provide feedback (assuming you are willing to upload the questions and your written work to such an interface...such effort is not required).  
+  </p>
+
+  </page>
+
+  <page>
+
+<!--   <table xml:id="Homework312Rubric" >
+<title>Written Homework Grading Rubric</title>
+<tabular halign="center" bottom="minor" top="minor">
+<row header="no" bottom="medium" top="medium">
+<cell> <alert>Category 1: Engagement</alert> </cell>
+<cell> <alert></alert> </cell>
+<cell> <alert></alert> </cell>
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> <alert>Score</alert> </cell> 
+<cell> <alert>Description</alert> </cell>     
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 4 </cell>  
+<cell> All or nearly all problems attempted; clear evidence of sustained effort on each problem </cell>  
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 3 </cell> 
+<cell> Most problems attempted; minor omissions or very brief attempts on 1–2 problems </cell>  
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 2 </cell> 
+<cell> Several problems missing or largely incomplete </cell>   
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 1 </cell> 
+<cell> Minimal engagement; many problems left blank </cell> 
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 0 </cell> 
+<cell> Little or no work submitted </cell> 
+</row>
+
+<row>
+<cell> <alert>Category 2: Reasoning</alert> </cell> 
+<cell>  </cell> 
+<cell>  </cell> 
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> <alert>Score</alert> </cell> 
+<cell> <alert>Description</alert> </cell>     
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 3 </cell> 
+<cell> Reasoning is visible: explanations, intermediate steps, or justification are present </cell>  
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 2 </cell> 
+<cell> Some reasoning shown, but often incomplete or unclear </cell>   
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 1 </cell> 
+<cell> Answers given with little or no explanation </cell> 
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 0 </cell> 
+<cell> No discernible reasoning </cell> 
+</row>
+
+<row>
+<cell> <alert>Category 3: Language</alert> </cell> 
+<cell>  </cell> 
+<cell>  </cell> 
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> <alert>Score</alert> </cell> 
+<cell> <alert>Description</alert> </cell>     
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 2 </cell> 
+<cell> Uses appropriate terminology (e.g., solution set, equation, system, variable, consistency) and structured responses </cell>   
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 1 </cell> 
+<cell> Some correct terminology, but inconsistent or informal </cell> 
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 0 </cell> 
+<cell> Little or no mathematical language used </cell> 
+</row>
+
+<row>
+<cell> <alert>Category 4: Clarity</alert> </cell> 
+<cell>  </cell> 
+<cell>  </cell> 
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> <alert>Score</alert> </cell> 
+<cell> <alert>Description</alert> </cell>     
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 1 </cell> 
+<cell> Work is legible, organized, and easy to follow </cell> 
+</row>
+
+<row>
+<cell>  </cell> 
+<cell> 0 </cell> 
+<cell> Work is difficult to read or poorly organized </cell> 
+</row>
+
+</tabular>
+</table> -->
+
+<table>
+  <title>Written Homework Grading Rubric</title>
+  <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
+    <col width="22%"/>
+    <col width="26%"/>
+    <col width="26%"/>
+    <col width="26%"/>
+    <row header="yes" bottom="medium">
+      <cell>Category</cell>
+      <cell>Full Credit</cell>
+      <cell>Partial Credit</cell>
+      <cell>Minimal / No Credit</cell>
+    </row>
+    <row>
+      <cell><p><term>Completeness &amp; Effort</term> (4 pts)</p></cell>
+      <cell><p><alert>4 pts:</alert> Every assigned problem is attempted with genuine mathematical effort (no blank problems or unsupported final answers).</p></cell>
+      <cell><p><alert>2 pts:</alert> Most problems (at least 75%) are attempted with clear work shown, or several problems contain only minimal setup.</p></cell>
+      <cell><p><alert>0–1 pt:</alert> Less than 75% of problems are attempted, or work consists mostly of copied answers without supporting steps.</p></cell>
+    </row>
+    <row>
+      <cell><p><term>Mathematical Communication &amp; Presentation</term> (4 pts)</p></cell>
+      <cell><p><alert>4 pts:</alert> Work is neat, organized, and easy to follow; proper notation is used (e.g., vector arrows/boldface, matrix brackets, clear row operations), and explanations use complete sentences.</p></cell>
+      <cell><p><alert>2 pts:</alert> Work is generally readable, but steps are occasionally hard to follow, notation is sloppy (e.g., equating matrices to scalars), or explanations lack clarity.</p></cell>
+      <cell><p><alert>0–1 pt:</alert> Work is disorganized, illegible, lacks logical flow, or omits written explanations where required.</p></cell>
+    </row>
+    <row>
+      <cell><p><term>Timeliness</term> (2 pts)</p></cell>
+      <cell><p><alert>2 pts:</alert> Submitted on or before the posted due date and time.</p></cell>
+      <cell><p><alert>1 pt:</alert> Submitted within 48 hours after the deadline (maximum possible total score on the assignment is 9/10).</p></cell>
+      <cell><p><alert>0 pts (Automatic Zero):</alert> Submitted more than 48 hours late (or after solutions are posted). <alert>Submissions past this cutoff are not accepted and earn 0/10 overall.</alert></p></cell>
+    </row>
+  </tabular>
+</table>
+
+
+</page>
+
+<page>
+
+  <p>
+    Below are the 13 written homework assignments to be submitted to D2L.  
+  </p>
+
+  <p>
+  <dl>
+    <li>
+      <title>Hwk 1 (1.1, 1.2)</title>
+      <p>
+        <alert>1.1:</alert> No exercises from this section!
+      </p>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-finding-solutions.html#ula-proteus-1-2-augmented-system-v1">1.2</url>:</alert> Checkpoints 1.2.8, 1.2.9, 1.2.10, 1.2.11., 1.2.12; </p><p>Exercises 1,2,5
+      </p>
+    </li>
+    <li>
+      <title>Hwk 2 (1.3, 1.4)</title>
+      <p>
+        <alert><url href=" 
+https://drbuske.github.io/linearalgebra/sec-sage-introduction.html#sec-sage-introduction-7">1.3</url>:</alert> Exercises #1-3,5
+      </p>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-pivots.html#ula-proteus-1-4-pivots-reading-q1">1.4</url>:</alert> Checkpoints 1.4.6, 1.4.8; </p><p>Exercises 1,2,4,9
+      </p>
+    </li>
+    <li>
+      <title>Hwk 3 (2.1, 2.2)</title>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-vectors-lin-combs.html#sec-vectors-lin-combs-6">2.1</url>:</alert> Exercises #1,2,4,5
+      </p>
+      <p>
+        <alert><url href=" 
+https://drbuske.github.io/linearalgebra/sec-matrices-lin-combs.html#ula_proteus_2-2_Linear_Combinations3_v1">2.2</url>:</alert> Checkpoints 2.2.11, 2.2.12, 2.2.13; </p><p>Exercises 1-5, 9, 11
+      </p>
+    </li>
+    <li>
+      <title>Hwk 4 (2.3, 2.4)</title>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-span.html#ula-proteus-2-3-span-geometric">2.3</url>:</alert> Checkpoints 2.3.16, 2.3.17, 2.3.18, 2.3.19, 2.3.20; </p><p>Exercises #1,3-5,7,10
+      </p>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-linear-dep.html#ula-proteus-2-4-linear-indep-definition">2.4</url>:</alert> Checkpoints 2.4.11, 2.4.12, 2.4.13; </p><p>Exercises #1,2,4,5,9
+      </p>
+    </li>
+    <li>
+      <title>Hwk 5 (2.5, 2.6)</title>
+      <p>
+        <alert><url href=" 
+https://drbuske.github.io/linearalgebra/sec-linear-trans.html#sec-linear-trans-7">2.5</url>:</alert> Exercises #1,2,4,5,7,8
+      </p>
+      <p>
+        <alert><url href=" 
+https://drbuske.github.io/linearalgebra/sec-transforms-geom.html#ula-proteus-2-6-seeing-functions-v1">2.6</url>:</alert> Checkpoints 2.6.19, 2.6.20,2.6.21,2.6.24; </p><p>Exercises #1,2,4
+      </p>
+    </li>
+    <li>
+      <title>Hwk 6 (3.1, 3.2)</title>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-matrix-inverse.html#ula-proteus-3-1-matching-matrix-invertibility">3.1</url>:</alert> Checkpoints 3.1.11, 3.1.12; </p><p>Exercises #1-3,5,9,10
+      </p>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-bases.html#ula-proteus-3-2-def-basis">3.2</url>:</alert> Checkpoints 3.2.13, 3.2.14, 3.2.16, 3.2.18, 3.2.19; </p><p>Exercises #1-4,6,8
+      </p>
+    </li>
+    <li>
+      <title>Hwk 7 (3.3, 3.4)</title>
+      <p>
+        <alert><url href=" 
+https://drbuske.github.io/linearalgebra/sec-determinants.html#sec-determinants-7">3.3</url>:</alert> Exercises #1,3-8
+      </p>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-subspaces.html#ula-proteus-3-5-def-subspace">3.4</url>:</alert> Checkpoints 3.4.14, 3.4.16, 3.4.17, 3.4.18; </p><p>Exercises #1-3,6,7
+      </p>
+    </li>
+    <li>
+      <title>Hwk 8 (4.1, 4.2)</title>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-eigen-intro.html#ula-proteus-4-1-eigen-def">4.1</url>:</alert> Checkpoints 4.1.9, 4.1.10, 4.1.11, 4.1.12; </p><p>Exercises #1,2,4-7
+      </p>
+      <p>
+        <alert><url href=" 
+https://drbuske.github.io/linearalgebra/sec-eigen-find.html#ula-proteus-4-2-reasoning-about-eigenthings">4.2</url>:</alert> Checkpoints 4.2.15, 4.2.16, 4.2.18, 4.2.19; </p><p>Exercises #1-3,5,6
+      </p>
+    </li>
+
+    <li>
+      <title>Hwk 9 (4.3, 5.1)</title>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-eigen-diag.html#ula-proteus-4-3-constructing-matrix-from-eigenpairs">4.3</url>:</alert> Checkpoints 4.3.13, 4.3.14, 4.3.15, 4.3.16, 4.3.17, 4.3.18, 4.3.19; </p><p>Exercises #1,2,6-8
+      </p>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-vecspace-intro.html#ula-proteus-8-1-vssort">5.1</url>:</alert> Checkpoints 5.1.11, 5.1.12; </p><p>Exercises #1-4,10
+      </p>
+    </li>
+    <li>
+      <title>Hwk 10 (5.2, 5.3)</title>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-lin-comb-span-lin-ind.html#ula-8-2-spansort">5.2</url>:</alert> Checkpoints 5.2.16, 5.2.17; </p><p>Exercises #2-4,6,7,9
+      </p>
+      <p>
+        <alert><url href=" 
+https://drbuske.github.io/linearalgebra/sec-vecsubspace-intro.html#cardsort-vecsubspace-intro">5.3</url>:</alert> Checkpoints 5.3.12, 5.3.13; </p><p>Exercises #1-9,12,13
+      </p>
+    </li>
+    <li>
+      <title>Hwk 11 (5.4, 6.1)</title>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-basis-dimension.html#cardsort-basis-dimension">5.4</url>:</alert> Checkpoints 5.4.15, 5.4.16; </p><p>Exercises #1-3,5-7,9
+      </p>
+      <p>
+        <alert><url href=" 
+https://drbuske.github.io/linearalgebra/sec-dot-product.html#cardsort-dot-product">6.1</url>:</alert> Checkpoints 6.1.16, 6.1.17, 6.1.18; </p><p>Exercises #1,3,4,6,7
+      </p>
+    </li>
+    <li>
+      <title>Hwk 12 (6.2, 6.3)</title>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-transpose.html#ula-proteus-6-2-reasoning-with-transpose-orthog-comp">6.2</url>:</alert> Checkpoints 6.2.16, 6.2.17, 6.2.20, 6.2.21; </p><p>Exercises #1-3,6-8,10
+      </p>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-orthogonal-bases.html#ula-proteus-6-3-determining-weights-from-dot-products">6.3</url>:</alert> Checkpoints 6.3.24, 6.3.25, 6.3.26, 6.3.27, 6.3.28; </p><p>Exercises #1-3,6,9
+      </p>
+    </li>
+    <li>
+      <title>Hwk 13 (6.4, 6.5)</title>
+      <p>
+        <alert><url href=" 
+https://drbuske.github.io/linearalgebra/sec-gram-schmidt.html#ula-proteus-6-4-parsons-problem-for-gram-schmit">6.4</url>:</alert> Checkpoints 6.4.8, 6.4.9; </p><p>Exercises #1-3
+      </p>
+      <p>
+        <alert><url href="
+https://drbuske.github.io/linearalgebra/sec-least-squares.html#ula-proteus-6-5-finding-least-squares-approximate-solution-for-linear-system">6.5</url>:</alert> Checkpoints 6.5.11; </p><p>Exercises #1-4,10
+      </p>
+    </li>
+  </dl>
+</p>
+
+</page>
+
+<page>
+
+  <p>
+    In <xref ref="schedule-writtenhomework-table"/> are deadlines for the written homework to be uploaded to D2L for grading.  
+  </p>
+
+  <table xml:id="schedule-writtenhomework-table">
+  <title>Written Homework Due Dates</title>
+<tabular halign="center" bottom="minor" top="minor">
+<row header="no" bottom="medium" top="medium">
+      <cell><alert>Week Starting</alert></cell>
+      <cell><alert>Monday</alert></cell>
+      <cell><alert>Tuesday</alert></cell>
+      <!-- <cell><alert>Wednesday</alert></cell> -->
+      <cell><alert>Thursday</alert></cell>
+      <cell><alert>Friday</alert></cell>
+    </row>
+
+    <row>
+      <cell><alert>1/11</alert></cell>
+      <cell></cell>
+      <cell></cell>
+      <cell></cell>
+      <cell></cell>
+    
+    </row>
+
+    <row>
+      <cell><alert>1/18</alert></cell>
+        <cell></cell>
+      <cell></cell>
+      <cell>Hwk 1 Due</cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>1/25</alert></cell>
+      <cell></cell>
+      <cell>Hwk 2 Due</cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>2/1</alert></cell>
+      <cell></cell>
+      <cell>Hwk 3 Due</cell>
+      <cell></cell>
+      <cell>Hwk 4 Due</cell>
+    </row>
+
+    <row>
+      <cell><alert>2/8</alert></cell>
+      <cell></cell>
+      <cell>Hwk 5 Due</cell>
+      <cell></cell>
+      <cell></cell>
+      
+    </row>
+
+    <row>
+      <cell><alert>2/15</alert></cell>
+      <cell></cell>
+      <cell></cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>2/22</alert></cell>
+      <cell></cell>
+      <cell>Hwk 6 Due</cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>3/1</alert></cell>
+      <cell></cell>
+      <cell></cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>3/8</alert></cell>
+      <cell></cell>
+      <cell>Hwk 7 Due</cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>3/15</alert></cell>
+      <cell></cell>
+      <cell>Hwk 8 Due</cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>3/22</alert></cell>
+      <cell>Hwk 9 Due</cell>
+      <cell></cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>3/29</alert></cell>
+      <cell>Hwk 10 Due</cell>
+      <cell></cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>4/5</alert></cell>
+      <cell>Hwk 11 Due</cell>
+      <cell></cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>4/12</alert></cell>
+      <cell></cell>
+      <cell></cell>
+            <cell></cell>
+            <cell></cell>
+    </row>
+
+    <row>
+      <cell><alert>4/19</alert></cell>
+      <cell></cell>
+      <cell>Hwk 12 Due</cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+        <row>
+      <cell><alert>4/26</alert></cell>
+      <cell></cell>
+      <cell>Hwk 13 Due</cell>
+      <cell></cell>
+      <cell></cell>
+    </row>
+
+  </tabular>
+</table>
+
+</page>
+
+</handout>

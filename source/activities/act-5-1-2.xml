@@ -1,0 +1,86 @@
+<worksheet label="ws-act-5-1-2">
+  <title>Activity 5.1.2</title> 
+    <activity xml:id="vs-polys-degree-n">
+
+  <statement>
+<p>
+  Let <m>n \geq 0</m> be an integer and let <m>\mathbb{P}_{n}</m> denote the set of all polynomials with real coefficients of degree at most <m>n \geq 0</m>.
+  Members of <m>\mathbb{P}_{n}</m> have the form
+  <md>
+    <mrow> {\pvec}(t) = a_{0} + a_{1}t + a_{2}t^{2} + \ldots + a_{n} t^{n} </mrow>
+  </md>
+  where <m>a_{0}, a_{1}, \ldots, a_{n}</m> are real numbers and <m>t</m> is a real variable.
+  The purpose of this activity is to verify that <m>\mathbb{P}_{n}</m> is a vector space.
+</p>
+
+  <ol marker="(a)">
+    <li>
+      <p>
+        Explain why <m>\mathbb{P}_{n}</m> is closed under the operation of usual polynomial addition.
+        That is, explain why <m>{\pvec}+ \qvec \in \mathbb{P}_{n}</m> if <m>\pvec, \qvec \in \mathbb{P}_{n}</m>.
+      </p>
+    </li>
+
+    <li>
+      <p>
+        Explain why <m>\mathbb{P}_{n}</m> is closed under scalar multiplication.
+        That is, explain why <m>c{\pvec}\in \mathbb{P}_{n}</m> if <m>c \in \mathbb{R}</m> and <m>\pvec\in \mathbb{P}_{n}</m>.
+      </p>
+    </li>
+
+    <li>
+      <p>
+        Identify/describe the zero element <m>{\zerovec}\in \mathbb{P}_{n}</m> in axiom <em>(A3)</em>.
+        Then show that <m>\pvec +{\zerovec}= \pvec</m> for every <m>\pvec \in \mathbb{P}_{n}</m>.
+      </p>
+    </li>
+
+    <li>
+      <p>
+        For an element <m>\pvec \in \mathbb{P}_{n}</m>, identify/describe the additive inverse <m>-\pvec</m> in axiom A4.
+      </p>
+    </li>
+
+    <li>
+      <p>
+        For elements <m>\pvec, \qvec \in \mathbb{P}_{n}</m>, show that axiom <em>(SM1)</em> holds.
+      </p>
+    </li>
+  </ol>
+  </statement>
+
+  <solution>
+    <ol>
+      <li>
+        <p>If <m>\pvec, \qvec \in \mathbb{P}_{n}</m>, then both <m>\pvec</m> and <m>\qvec</m> are polynomials of degree at most <m>n</m>. Adding two such polynomials yields a polynomial <m>\pvec + \qvec</m> having degree at most <m>n</m> as well. </p>
+      </li>
+
+      <li>
+      <p>
+        If <m>\pvec\in \mathbb{P}_{n}</m>, then <me>\pvec(x)=a_{0}+a_{1}x+a_{2}x^{2} + \ldots + a_{n}x^{n}.</me> For any constant <m>c</m>, we then have <md><mrow>(c\pvec)(x) \amp = c(a_{0}+a_{1}x+a_{2}x^{2} + \ldots + a_{n}x^{n}) </mrow> <mrow> \amp = c\cdot a_{0} + (c\cdot a_{1})x + (c \cdot a_{2})x^{2} + \ldots + (c \cdot a_{n})x^{n}</mrow></md> which is clearly also in <m>\mathbb{P}_{n}</m>. 
+      </p>
+    </li>
+
+    <li>
+      <p>
+        <m>{\zerovec}(x) = 0 + 0x + 0x^{2} + \ldots 0x^{n}</m>. If <m>\pvec</m> is any element in <m>\mathbb{P}_{n}</m>, then <me>\pvec(x) = a_{0} + a_{1}x + a_{2}x^{2} + \ldots + a_{n}x^{n}</me> so that <md><mrow>\pvec(x) +{\zerovec}(x) \amp = (a_{0} + a_{1}x + a_{2}x^{2} + \ldots + a_{n}x^{n}) + (0 + 0x + 0x^{2} + \ldots 0x^{n}) </mrow><mrow> \amp =  (a_{0}+0) + (a_{1}+0)x + (a_{2}+0)x^{2} + \ldots + (a_{n}+0)x^{n} </mrow> <mrow> \amp = a_{0} + a_{1}x + a_{2}x^{2} + \ldots + a_{n}x^{n} </mrow> <mrow> \amp = \pvec(x).</mrow></md> 
+      </p>
+    </li>
+
+    <li>
+      <p>
+        If <m>\pvec</m> is any element in <m>\mathbb{P}_{n}</m>, then <me>\pvec(x) = a_{0} + a_{1}x + a_{2}x^{2} + \ldots + a_{n}x^{n}</me> and the additive inverse is <m>-\pvec</m> defined by <me>-\pvec(x) = -a_{0} -a_{1}x - a_{2}x^{2} - \ldots - a_{n}x^{n}.</me> 
+      </p>
+    </li>
+
+    <li>
+      <p>
+        If <m>\pvec</m> is any element in <m>\mathbb{P}_{n}</m>, then <me>\pvec(x) = a_{0} + a_{1}x + a_{2}x^{2} + \ldots + a_{n}x^{n}.</me> Similarly, if <m>\qvec</m> is any element in <m>\mathbb{P}_{n}</m>, then <me>\qvec(x) = b_{0} + b_{1}x + b_{2}x^{2} + \ldots + b_{n}x^{n}.</me> For any constant <m>k \in \mathbb{R}</m>, we then have <md><mrow> (k(\pvec+\qvec))(x) \amp = k(\pvec(x) + \qvec(x))</mrow><mrow> \amp = k((a_{0}+b_{0}) + (a_{1}+b_{1})x + (a_{2}+b_{2})x^{2} + \ldots + (a_{n}+b_{n})x^{n} </mrow><mrow> \amp = ka_{0} + kb_{0} + ka_{1}x + kb_{1}x + ka_{2}x^{2} + kb_{2}x^{2} + \ldots + ka_{n}x^{n} + kb_{n}x^{n} </mrow> <mrow> \amp = (ka_{0} + ka_{1}x + ka_{2}x^{2} + \ldots + ka_{n}x^{n}) + (kb_{0} + kb_{1}x + kb_{2}x^{2} + \ldots + kb_{n}x^{n})</mrow><mrow> \amp = (k\pvec)(x) + (k\qvec)(x).</mrow></md>
+      </p>
+    </li>
+    </ol>
+  </solution>
+
+</activity>
+   
+</worksheet>
