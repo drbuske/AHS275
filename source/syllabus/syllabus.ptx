@@ -8,8 +8,8 @@
     <title>Course Information</title>
 
     <p>
-      This is the syllabus for <term>Linear Algebra (MATH 312)</term> for Spring 2027.
-      It is a 4-credit course offered through St. Cloud State University.
+      This is the syllabus for <term>Atmospheric Kinematics (AHS 275)</term> for Spring 2027.
+      It is a 2-credit course offered through St. Cloud State University.
       <!-- use a description list (dl) for short items -->
       <dl>
         <li>
@@ -21,6 +21,22 @@
         </li>
 
         <li>
+          <title>Course Description</title>
+
+          <p>
+            Kinematics of atmospheric flows using vector concepts and operations including vector functions, dot products, cross products, gradients, divergence, deformations, and vorticity.  Spherical coordinates.  Approximation techniques. 2 cr
+          </p>
+        </li>
+
+        <li>
+          <title>Prerequisite</title>
+
+          <p>
+            Math 221 (Calculus I) with PHYS 234 (Physics I) completed or in progress.
+          </p>
+        </li>
+
+         <li>
           <title>Student Hours</title>
 
           <p>
@@ -64,16 +80,34 @@
         </li>
 
         <li>
-          <title>Accessibility Services</title>
-          <p>Please contact Student Accessibility Services (SAS), <url href="mailto:sas@stcloudstate.edu" visual="sas@stcloudstate.edu"/> or 320-308-4080, Centennial Hall 202, to meet and discuss reasonable and appropriate accommodations.
+          <title>Course Materials</title>
+
+          <p>
+            The course <term>textbook</term> can be found at <url href="https://drbuske.github.io/mykinematics/" visual="https://drbuske.github.io/mykinematics/"/>.  The textbook is interactive and accessible via a laptop, phone, or many other devices. 
           </p>
+
+          <p>
+            Course materials beyond the textbook can be found at <url href="https://drbuske.github.io/AHS275/frontmatter.html" visual="https://drbuske.github.io/AHS275/"/>.  
+          </p>
+            
+          <p>
+            <term>D2L Brightspace</term> will be the learning management tool used to organize the course.  Grades, a calendar, and announcements we be posted on D2L.  Visit <url href="http://myhuskynet.stcloudstate.edu" visual="http://myhuskynet.stcloudstate.edu"/> and login to your account using your Huskynet ID and password.  
+          </p>
+
+          <p>
+            Electronic homework will be done via the <url href="http://www.myopenmath.com" visual="MyOpenMath"/> platform located at <url href="http://www.myopenmath.com" visual="http://www.myopenmath.com"/>.  A free account can be attained by using any email address and choosing a password.  Please use your real name as grades need to be manually transferred to D2L.  
+          </p>
+
+          <p>Course ID: <term>355969</term></p>
+
+          <p>Enrollment key: <term>Buske275Sp27</term></p>
         </li>
 
-        <li>
+           <li>
           <title>Class Meetings</title>
 
           <p>
-            We will meet Mondays, Tuesdays, Thursdays, and Fridays from 11-11:50 AM in CH 24.     
+            We will meet Mondays and Wednesdays from 3:00-3:50 in CH 24.     
           </p>
 
           <table xml:id="MeetingDates" >
@@ -85,23 +119,13 @@
 </row>
 
 <row>
-<cell> <line> Exam 1 </line> <line>(1.1-1.4, 2.1-2.6)</line> </cell> 
-<cell> Tuesday, February 9 </cell>   
+<cell> <line> Midterm </line> <line>(1.1-5.2)</line> </cell> 
+<cell> Wednesday, March 17 </cell>   
 </row>
 
 <row>
-<cell> <line> Exam 2 </line> <line>(3.1-3.4, 4.1-4.3)</line> </cell> 
-<cell> Tuesday, March 16 </cell>   
-</row>
-
-<row>
-<cell> <line> Exam 3 </line> <line>(5.1-5.4, 6.1-6.2)</line> </cell> 
-<cell> Thursday, April 8 </cell>   
-</row>
-
-<row>
-<cell> <line> Final Exam </line> <line> (1.1-7.1) </line> </cell> 
-<cell> <line> Monday, May 3 </line> <line> (9:55 AM - 12:10 PM) </line></cell>  
+<cell> <line> Final Exam </line> <line> (1.1-7.2) </line> </cell> 
+<cell> <line> Monday, May 3 </line> <line> (2:45 PM - 5:00 PM) </line></cell>  
 </row>
 
 </tabular>
@@ -109,23 +133,13 @@
 
         </li>
 
-        <li>
-          <title>Course Description</title>
-
-          <p>
-            Matrices, matrix operations, systems of linear equations, determinants, geometry of R-n, vector spaces, subspaces, linear transformations, inner products, eigenvalues.  4 cr
+          <li>
+          <title>Accessibility Services</title>
+          <p>Please contact Student Accessibility Services (SAS), <url href="mailto:sas@stcloudstate.edu" visual="sas@stcloudstate.edu"/> or 320-308-4080, Centennial Hall 202, to meet and discuss reasonable and appropriate accommodations.
           </p>
         </li>
 
-        <li>
-          <title>Prerequisite</title>
-
-          <p>
-            MATH 221 - Calculus I
-          </p>
-        </li>
-
-        <li>
+<li>
           <title>Academic Integrity</title>
           <p>There is nothing more important in this class than <em>academic integrity</em>.  Sure, you want to master the topics in the course (and perhaps earn a good grade).  Sure, you want to enjoy doing it.  And, it is also important to know that your instructor intends to play his part in helping you be successful.  Succeeding, as you know, will require hard work and significant effort.  Cutting corners will not serve you well.  
           </p>
@@ -141,70 +155,21 @@
 
         <li>
           <p>
-            In this course, students are likely to use AI tools to enhance their learning experience. However, it is essential to use these tools ethically and responsibly. AI can be a valuable resource for understanding complex concepts and solving problems, but it should not replace your own critical thinking and problem-solving efforts. All submitted work must be your own, and any assistance from AI tools must be properly acknowledged on your work.  The use of AI is forbidden on summative assessments of your knowledge (e.g. exams). Using AI to complete work without acknowledgment will be considered a violation of academic integrity policies.  In mathematics, AI often gives incorrect responses (i.e. hallucinations) and large language models such as ChatGPT, Copilot, and Claude are widely deemed “unreliable” in doing mathematics.  Relaying AI responses that are incorrect will earn no credit.  However, not acknowledging the use of AI in a response is far worse – it is academic misconduct.   
+            In this course, students are likely to use AI tools to enhance their learning experience. However, it is essential to use these tools ethically and responsibly. AI can be a valuable resource for understanding complex concepts and solving problems, but it should not replace your own critical thinking and problem-solving efforts. All submitted work must be your own, and any assistance from AI tools must be properly acknowledged on your work.  The use of AI is forbidden on summative assessments of your knowledge (e.g. exams). Using AI to complete work without acknowledgment will be considered a violation of academic integrity policies.  AI often gives incorrect responses (i.e. hallucinations) and large language models such as ChatGPT, Copilot, and Claude are widely deemed “unreliable."  Relaying AI responses that are incorrect will earn no credit.  However, not acknowledging the use of AI in a response is far worse – it is academic misconduct.   
           </p>
         </li>
 
-        <li>
-          <title>Course Materials</title>
-
-          <p>
-            The course <term>textbook</term> can be found at <url href="https://drbuske.github.io/linearalgebra/" visual="https://drbuske.github.io/linearalgebra/"/>.  
-            <ul>
-              <li>
-                <p>
-                  The textbook is interactive and accessible via a laptop, phone, or many other devices.  Computation via <term>Sage</term> can be done in the textbook itself.  Some assignments will require the use of Sage.
-                </p>
-              </li>
-              <li>
-                <p>
-                  The textbook is built for <term>active learning</term>.  The activities in the text are a primary focus of your learning.  If you have trouble answering questions in a given activity, know that solutions to these are found on the course website (link given below).  The reading in the textbook is brief - this is intentional.  The primary focus will be working through the activities to explore the content.  
-                </p>
-              </li>
-              <li>
-                <p>
-                  Just above the summary of most sections you will find video recordings associated with the section which closely match class discussion.  If you miss class due to illness, or other reasons, this may help you stay on pace.  
-                </p>
-              </li>
-              <li>
-                <p>
-                  Just below the summary of most sections, the textbook has interactive activities (checkpoints) to test your knowledge.  These consist of multiple-choice questions, orderings, and sorting problems.  Doing these is a great way to check your knowledge and get instant feedback.   
-                </p>
-              </li>
-            </ul>   
-          </p>
-
-          <p>
-            Course materials beyond the textbook can be found at <url href="https://drbuske.github.io/Math312/frontmatter.html">https://drbuske.github.io/Math312</url>.  There you will find items such as the course syllabus, answers to activities from the textbook, and practice exams.  
-          </p>
-
-          <p>
-            You will need to purchase an inexpensive course packet at the Husky Bookstore with notes and daily activities and bring it to class each day. <em>Obtaining this packet during the first week of class is expected.</em>
-          </p>
-            
-          <p>
-            <term>D2L Brightspace</term> will be the learning management tool used to organize the course.  Grades, a calendar, and announcements we be posted on D2L.  Visit <url href="http://myhuskynet.stcloudstate.edu" visual="http://myhuskynet.stcloudstate.edu"/> and login to your account using your Huskynet ID and password.  
-          </p>
-
-          <p>
-            Electronic homework will be done via the <url href="http://www.myopenmath.com" visual="MyOpenMath"/> platform located at <url href="http://www.myopenmath.com" visual="http://www.myopenmath.com"/>.  A free account can be attained by using any email address and choosing a password.  Please use your real name as grades need to be manually transferred to D2L.  
-          </p>
-
-          <p>Course ID: <term>359195</term></p>
-
-          <p>Enrollment key: <term>Buske312Sp27</term></p>
-        </li>
       </dl>
     </p>
 
   <!-- Use paragraphs to break apart subsections -->
-    <paragraphs>
+  <!--   <paragraphs>
       <title>Course Overview</title>
 
       <p>
         People learn mathematics by <em>doing</em> mathematics.  You are well-advised to <em>do</em> mathematics each day.  The course calendar has dates for each topic.  Each section of the text contains videos, readings, core activities, and exercises to prepare you for each summative, graded assessment.  Procrastination will not serve you well.  A number of tools are available to support you, but the most important tool will be your dedicated effort.  
       </p>
-    </paragraphs>
+    </paragraphs> -->
   </section>
 
 
@@ -216,43 +181,40 @@
         <li>
           <title>Topics</title>
           <p>
-            Systems of equations: What can we expect; Finding solutions to linear systems; Computation with Sage; Pivots and their influence on solutions spaces.
+            <em>Modeling Periodic Behavior:</em> Sinusoids.  Trigonometric Polynomials.
           </p>
 
           <p>
-            Vectors, matrices, and linear combinations:  Vectors and linear combinations; Matrix multiplication and linear combinations; The span of a set of vectors; Linear independence; Matrix transformations; The geometry of matrix transformations.
+            <em>Contours and Lingo:</em>  Function Notation.  A Tour of 3-space.  Contour Diagrams.  Additional Coordinate Systems. 
           </p>
 
-          <p> Invertibility, bases, and coordinate systems: Invertibility; Bases and coordinate systems; Determinants; Subspaces.
+          <p> <em>Modeling Force:</em> Displacement Vectors, Dot Product, The Cross Product.
           </p>
 
-          <p> Eigenvalues and eigenvectors: An introduction to eigenvalues and eigenvectors; Finding eigenvalues and eigenvectors; Diagonalization, similarity, and powers of a matrix.
+          <p> <em>Rate of Change: </em> Partial Differentiation, The Gradient, The Chain Rule.</p>
+
+          <p> <em>Flow: </em> Vector Fields. Circulation. Curl. Flux. Divergence. The Laplacian.
           </p>
 
-          <p> Vector spaces: Definition of vector spaces; Linear combinations, span, and independence; Vector subspaces; Basis and dimension.
+          <p> <em> Approximation:</em> Numerical Integration. Deformation. Taylor polynomials in one and two variables. 
           </p>
 
-          <p> Orthogonality and Least Squares: The dot product; Orthogonal complements and the matrix transpose; Orthogonal bases and projections; Finding orthogonal bases; Orthogonal least squares.
-          </p>
-
-          <p>
-            Orthogonal Diagonalizability: Symmetric Matrices and Variance
-          </p>
         </li>
 
         <li>
           <title>Learning Outcomes</title>
           <p>
             <ul>
-  <li>Perform elementary row operations on matrices; determine and analyze solutions of a system of linear equations.</li>
-  <li>Perform matrix arithmetic, calculate determinants, and determine inverses to given matrices.</li>
-  <li>Identify Euclidean spaces and subspaces and other vector spaces.</li>
-  <li>Identify spans and spanning sets.</li>
-  <li>Distinguish between linearly dependent and linearly independent sets of vectors.</li>
-  <li>Identify bases and dimensions of vector spaces.</li>
-  <li>Calculate characteristic polynomials, eigenvalues and eigenvectors, and diagonalize matrices.</li>
-  <li>Identify and calculate with orthogonal vectors, orthogonal bases, and orthonormal bases.</li>
-  <li>Orthogonally diagonalize symmetric matrices.</li>
+  <li>Apply the chain rule to meteorological functions of more than one variable.</li>
+  <li>Apply dot products and gradients to compute advection of meteorological variables.</li>
+  <li>Apply cross products and gradients to compute the geostrophic wind.</li>
+  <li>Apply the curl operator to compute vorticity.</li>
+  <li>Apply divergence to mass conservation.</li>
+  <li>Identify translation, divergence, vorticity, and deformation in Taylor series expansion of the horizontal wind.	</li>
+  <li>Identify the Laplacian operator as divergence of a gradient vector field. </li>
+  <li>Describe atmospheric forces and flows using spherical coordinates.</li>
+  <li>Construct Fourier series modeling 500 mb heights in a latitude zone. </li>
+  <li>Apply basic numerical techniques of integration to estimate energy values on a thermodynamic chart.</li>
 </ul>
           </p>
         </li>
@@ -272,250 +234,109 @@
 <row header="no" bottom="medium" top="medium">
       <cell><alert>Week Starting</alert></cell>
       <cell><alert>Monday</alert></cell>
-      <cell><alert>Tuesday</alert></cell>
-      <!-- <cell><alert>Wednesday</alert></cell> -->
-      <cell><alert>Thursday</alert></cell>
-      <cell><alert>Friday</alert></cell>
+      <cell><alert>Wednesday</alert></cell>
     </row>
 
     <row>
       <cell><alert>1/11</alert></cell>
-      <cell>1.1 What can we expect</cell>
-      <cell>1.2 Finding solutions to linear systems</cell>
-      <cell>1.2 Finding solutions to linear systems</cell>
-      <cell>1.3 Computation with Sage</cell>
-    
+      <cell>Numerical Integration (CAPE)</cell>
+      <cell>Numerical Integration (Iowa derecho)</cell>
     </row>
 
     <row>
       <cell><alert>1/18</alert></cell>
         <cell><em>No Class</em></cell>
-      <cell>1.4 Pivots and their influence on solution spaces</cell>
-      <cell>2.1 Vectors and linear combinations</cell>
-      <cell>2.1 Vectors and linear combinations</cell>
+      <cell>Activity: Pressure as height (Omaha storm)</cell>
     </row>
 
     <row>
       <cell><alert>1/25</alert></cell>
-      <cell>2.2 Matrix multiplication and linear combinations</cell>
-      <cell>2.2 Matrix multiplication and linear combinations</cell>
-      <cell>2.3 The span of a set of vectors</cell>
-      <cell>2.3 The span of a set of vectors</cell>
+      <cell>Sinusoids (Hours of daylight at 45N)</cell>
+      <cell>Sinusoids (Modeling Rio temps)</cell>
     </row>
 
     <row>
       <cell><alert>2/1</alert></cell>
-      <cell>2.4 Linear independence</cell>
-      <cell>2.5 Matrix transformations</cell>
-      <cell>2.5 Matrix transformations</cell>
-      <cell>2.6 The geometry of matrix transformations</cell>
+      <cell>Sinusoids via Regression (Local Temps)</cell>
+      <cell>Trigonometric Polynomials (500 mb Geopotential Heights)</cell>
     </row>
 
     <row>
       <cell><alert>2/8</alert></cell>
-      <cell>3.1 Invertibility</cell>
-      <cell><alert>Exam 1</alert></cell>
-      <cell>3.1 Invertibility</cell>
-      <cell>3.2 Bases and coordinate systems</cell>
-      
+      <cell>Multivariable Functions (Windchill, Heat Index)</cell>
+      <cell>Tour of 3-space (Isobaric Surfaces)</cell>   
     </row>
 
     <row>
       <cell><alert>2/15</alert></cell>
       <cell><em>No Class</em></cell>
-      <cell>3.2 Bases and coordinate systems</cell>
-      <cell>3.3 Determinants</cell>
-      <cell>3.3 Determinants</cell>
+      <cell>Contour Diagrams (Isotherms)</cell>
     </row>
 
     <row>
       <cell><alert>2/22</alert></cell>
-      <cell>3.4 Subspaces</cell>
-      <cell>3.4 Subspaces</cell>
-      <cell>4.1 An introduction to eigenvalues and eigenvectors</cell>
-      <cell>4.1 An introduction to eigenvalues and eigenvectors</cell>
+      <cell>Additional Coordinate Systems</cell>
+      <cell>Displacement Vectors (Geostrophic Wind, Wind Shear)</cell>
     </row>
 
     <row>
       <cell><alert>3/1</alert></cell>
       <cell><em>No Class</em></cell>
       <cell><em>No Class</em></cell>
-      <cell><em>No Class</em></cell>
-      <cell><em>No Class</em></cell>
     </row>
 
     <row>
       <cell><alert>3/8</alert></cell>
-      <cell>4.2 Finding eigenvalues and eigenvectors</cell>
-      <cell>4.2 Finding eigenvalues and eigenvectors</cell>
-      <cell>4.3 Diagonalization, similarity, and powers of a matrix</cell>
-      <cell>4.3 Diagonalization, similarity, and powers of a matrix</cell>
+      <cell>Dot Product (Advection)</cell>
+      <cell>Cross Product (Coriolis Force)</cell>
     </row>
 
     <row>
       <cell><alert>3/15</alert></cell>
-      <cell>5.1 Definition of vector spaces</cell>
-      <cell><alert>Exam 2</alert></cell>
-      <cell>5.1 Definition of vector spaces</cell>
-      <cell>5.1 Definition of vector spaces</cell>
+      <cell>Partial Differentiation (Insolation)</cell>
+      <cell><alert>Midterm Exam</alert></cell>
     </row>
 
     <row>
       <cell><alert>3/22</alert></cell>
-      <cell>5.2 Linear combinations, span, and independence</cell>
-      <cell><em>No Class</em></cell>
-      <cell>5.3 Vector subspaces</cell>
-      <cell>5.3 Vector subspaces</cell>
+      <cell>The Gradient (Pressure Gradient Force)</cell>
+      <cell>The Gradient (More Advection)</cell>
     </row>
 
     <row>
       <cell><alert>3/29</alert></cell>
-      <cell>5.4 Basis and dimension</cell>
-      <cell>5.4 Basis and dimension</cell>
-      <cell>6.1 The dot product</cell>
-      <cell>6.1 The dot product</cell>
+      <cell>Chain Rule</cell>
+      <cell>Vector Fields (Gradient Vector Fields)</cell>
     </row>
 
     <row>
       <cell><alert>4/5</alert></cell>
-      <cell>6.2 Orthogonal complements and the matrix transpose</cell>
-      <cell>6.2 Orthogonal complements and the matrix transpose</cell>
-      <cell><alert>Exam 3</alert></cell>
-      <cell>6.3 Orthogonal bases and projections</cell>
+      <cell>Curl (Vorticity)</cell>
+      <cell>Flux (Surface Energy Balance)</cell>
     </row>
 
     <row>
       <cell><alert>4/12</alert></cell>
-      <cell>6.3 Orthogonal bases and projections</cell>
-      <cell>6.3 Orthogonal bases and projections</cell>
-      <cell>6.4 Finding orthogonal bases</cell>
-      <cell>6.4 Finding orthogonal bases</cell>
+      <cell>Divergence (Horizontal Convergence)</cell>
+      <cell><em>No Class</em></cell>
     </row>
 
     <row>
       <cell><alert>4/19</alert></cell>
-      <cell>6.5 Orthogonal least squares</cell>
-      <cell>6.5 Orthogonal least squares</cell>
-      <cell>7.1 Symmetric matrices</cell>
-      <cell>7.1 Symmetric matrices</cell>
+      <cell>The Laplacian (Average Temperature)</cell>
+      <cell>Taylor Polynomials</cell>
     </row>
 
     <row>
       <cell><alert>4/26</alert></cell>
-      <cell><alert>Review</alert></cell>
-      <cell><alert>Review</alert></cell>
-      <cell></cell>
-      <cell></cell>
+      <cell>Deformation</cell>
+      <cell>Expanding the Horizontal Wind</cell>
     </row>
 
   </tabular>
 </table>
 
-    <!-- <p>
-      Exams will cover the following material from the course.
-    </p>
-
-    <table xml:id="ExamDates" >
-<title>Exam dates and topics</title>
-<tabular halign="center" bottom="minor" top="minor">
-<row header="no" bottom="medium" top="medium">
-<cell> <alert>Exam</alert> </cell>
-<cell> <alert>Date</alert> </cell>
-<cell> <alert>Topics</alert> </cell>
-</row>
-
-<row>
-<cell> Exam 1 </cell> 
-<cell> May 15 </cell> 
-<cell> Sections 1.1-1.4 </cell>     
-</row>
-
-<row>
-<cell> Exam 2 </cell> 
-<cell> May 27 </cell>  
-<cell> Sections 2.1-2.6 </cell>  
-</row>
-
-<row>
-<cell> Exam 3 </cell> 
-<cell> June 3 </cell> 
-<cell> Sections 3.1-3.4 </cell>  
-</row>
-
-<row>
-<cell> Exam 4 </cell> 
-<cell> June 9 </cell> 
-<cell> Sections 4.1-4.3 </cell>   
-</row>
-
-<row>
-<cell> Exam 5 </cell> 
-<cell> June 16 </cell> 
-<cell> Sections 5.1-5.4 </cell> 
-</row>
-
-<row>
-<cell> Exam 6 </cell> 
-<cell> June 25 </cell> 
-<cell> Sections 6.1-6.5 </cell> 
-</row>
-
-<row>
-<cell> Final Exam </cell> 
-<cell> June 26 </cell> 
-<cell> All sections </cell> 
-</row>
-
-</tabular>
-</table> 
-
-<p>
-This course is accelerated!  That means it moves at more than double the pace of a normal semester.  The reality is that to be successful, several hours a day will need to be dedicated to your studies.  Studying on weekends to get ahead, especially if holding a job or other commitments during the work week, will be helpful.  Below is a table with time you might expect to spend on each aspect of the course (for each section of the textbook).  Note that this totals roughly 4 hours per day or 20 hours per week!  In reality, this is likely the bare minimum you should expect to spend working on this course each week.  
-</p> -->
-
-<table xml:id="StudyTime" >
-<title>Estimated Time on Various Aspects of the Course</title>
-<tabular halign="center" bottom="minor" top="minor">
-<row header="no" bottom="medium" top="medium">
-<cell> <alert>Item</alert> </cell>
-<cell> <alert>Estimated Time Per Section</alert> </cell>
-</row>
-
-<row>
-<cell> Reading Textbook </cell> 
-<cell> 30-60 minutes </cell>     
-</row>
-
-<!-- <row>
-<cell> Watching Videos </cell> 
-<cell> 15-30 minutes </cell>    
-</row> -->
-
-<!-- <row>
-<cell> Working the Activities in Text </cell> 
-<cell> 60 minutes </cell>  
-</row> -->
-
-<row>
-<cell> Written Homework </cell> 
-<cell> 90-120 minutes </cell>  
-</row>
-
-<row>
-<cell> Electronic Homework (MOMwork) </cell> 
-<cell> 30-45 minutes </cell>  
-</row>
-
-</tabular>
-</table>
-
   </section> 
-
-      <xi:include href="../handouts/dailyprep.ptx" /> 
-
-      <xi:include href="../handouts/writtenhomework.ptx" /> 
-
-      <xi:include href="../handouts/courseproject.ptx" /> 
 
   <!-- Other subsections for larger dividers -->
   <section xml:id="sec-assessments">
@@ -523,88 +344,62 @@ This course is accelerated!  That means it moves at more than double the pace of
 
     <p>
 <dl>
-  
-  <li>
-        <!-- <title>Daily Prep</title> -->
-        
-
-        <!-- <p>A syllabus quiz will be taking during the first week.  These points will count towards written homework.
-        </p> -->
-      </li>
 
       <li>
         <title>Written Homework</title>
         <p>
-          There will be 13 written homework assignments.  Directions for these, the grading rubric, and the specific exercises to address can be found under the <alert>Written Homework</alert> section of this website.  Remember that <em>doing</em> mathematics is the best, and perhaps <em>only</em> way to learn mathematics!  
+           A written assignment will be given every two weeks.  These six (6) assignments will constitute 55% of your letter grade.  You are allowed to consult others, but must reference all those whom were consulted on the submission.  Note that several of these exercises may be similar to materials that appear in the textbook.   
         </p>
 
-        <!-- <p>A syllabus quiz will be taking during the first week.  These points will count towards written homework.
-        </p> -->
       </li>
 
       <li>
     <title>
-      MOMwork
+      MyOpenMath Homework
     </title>
   
-  <p> Associated with the course is an open source (FREE) electronic homework system (MyOpenMath).  We will use this for MOMwork.  To access this, use the link <url href="https://www.myopenmath.com/" visual="https://www.myopenmath.com/"/>.
+  <p> Associated with the course is an open source (FREE) electronic homework system (MyOpenMath).   To access, use the link <url href="https://www.myopenmath.com/" visual="https://www.myopenmath.com/"/>.
   </p>
     <p></p>
-    <p>Course ID: <alert>359195</alert></p>
-    <p>Enrollment Key: <alert>Buske312Sp27</alert></p>
+    <p>Course ID: <alert>355969</alert></p>
+    <p>Enrollment Key: <alert>Buske275Sp27</alert></p>
+
+<table xml:id="table-myopenmath-due-dates">
+  <title>MyOpenMath Due Dates</title>
+  <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
+    <row header="yes" bottom="medium">
+      <cell>Due Dates</cell>
+      <cell>Sections</cell>
+    </row>
+    <row>
+      <cell>Feb. 8</cell>
+      <cell>1.1, 2.1<ndash/>2.2</cell>
+    </row>
+    <row>
+      <cell>Mar. 10</cell>
+      <cell>3.1<ndash/>3.4</cell>
+    </row>
+    <row>
+      <cell>Apr. 7</cell>
+      <cell>4.1<ndash/>4.3, 5.1<ndash/>5.3</cell>
+    </row>
+    <row>
+      <cell>May 3</cell>
+      <cell>6.1<ndash/>6.6, 7.1</cell>
+    </row>
+  </tabular>
+</table>
     </li>
-    <li>
-      <title>Daily Prep</title>
-  <p> Near the beginning of each section of the textbook is a Preview Activity.   These activities intend to prepare you to better understand that new section of the text by using prior knowledge to construct or motivate a new concept.  By the beginning of class on the date we plan to discuss a given section of new content, you will complete a short Daily Prep activity based on the Preview Activity in the text but found in the MyOpenMath platform.      
-        </p>
-      </li>
-      <li>
-        <title>MyOpenMath Homework</title>
-        <p>
-          Roughly one week after we discuss a given section of content from the textbook in class, you will complete a MyOpenMath Homework assignment.  These assignments aim to help you practice your newly acquired skills in preparation for upcoming exams.  
-        </p>
-      </li>
+
       
-<li> <title>Project</title>
-  <p>
-    One course project will be completed this term.  Details on the project can be found under the <alert>Project</alert> section of this website.  
-  </p>
-</li>
       <li>
         <title>Written Exams</title>
         <p>
-          There will be four (4) written exams.  One of the written exams will be a comprehensive final.  All exams in this course will be taken in class.  
+          There will be two (2) written exams – a midterm and final exam.  All exams will be independent assessments of your knowledge.  Expect each exam to have both an in-class portion and a take-home portion.  The midterm and final exam will each constitute 15% of your grade.  
         </p>
 
         <p> Dates for the exams are included on the provided schedule.  Students with possible schedule conflicts should contact me in advance to discuss other possible days at which an exam could be taken. 
         </p>         
-
-        <!-- <p> Exams will open as a D2L quiz and all written work will be scanned and submitted to a separate D2L assignment dropbox after the exam has closed in D2L.  More information is provided in D2L Brightspace.
-        </p>
-
-        <ul>
-          <li> Students will be required to install <term>Respondus Monitor</term> and <term>Respondus Lockdown Browser</term> on their computer before they can open the exams in D2L Brightspace.  This software then records audio and video (from two views) of each student during the exam, and these files are made available for viewing by the course instructor.  Hence, each student MUST have a camera connected to their computer that can be used to record video and audio during the exams.  
-          </li>
-
-          <li> An asynchronous D2L quiz has been assigned during the first week of class to verify that students have correctly installed the Respondus software on their computer and are able to view and complete a short D2L quiz.  All students must complete this asynchronous quiz by the given deadline or they will not be allowed access to any subsequent exam.
-          </li>
-
-          <li> During the exams, students will also be required to connect to the Respondus Lockdown Monitor via a second device, such as a cell phone or tablet.  <alert>This second device should be placed slightly behind and to one side of where the student is seated during the exam to clearly show that there are no unauthorized notes or devices being used during the exam.  Failure to do so will result in a score of zero on that exam.</alert>  Exam 0 is a trial run - passing Exam 0 means your setup is acceptable.  
-          </li>
-        </ul> 
-
-
-        <p> While some students may have reservations about the use of the Respondus software to record audio and video of themselves in their private living spaces, it is the unfortunate reality that academic conduct is so prevalent during unproctored online exams that it is absolutely necessary to protect the integrity of the testing process.  Our accreditors expect no less of us.   
-        </p>
-
-        <p> Students that prefer not to install the Respondus software may have the option to make arrangements to take the exams in person instead, either in an SCSU classroom with me if you live near the St. Cloud area or at another educational institution that provides test proctoring services.  Students must indicate their intent to do so during the first week of class, and all arrangements for proctoring at other educational institutions must be finalized no later than the end of the second week of class.
-        </p> 
-
-        <p> Exams for this course will be closed-book and closed-notes, meaning that you may not use the textbook, any unauthorized notes or electronic devices, or any online resources while working on the exams nor may you discuss the exam problems with anyone.   All submitted work must be completed on your own without any unauthorized help.  Calculators will be allowed on exams; in fact, a scientific calculator will appear on the D2L screen during the exam.  
-        </p>
-
-        <p> Reminder: Submitting work from someone else, work generated by ChatGPT (or any other generative AI software), or work copied from other websites as your own would constitute a violation of the SCSU Academic Integrity policy, as would allowing another student to submit your work as their own.  Any such violation will be reported to the appropriate authority and will result in sanctions to the grades of all students involved as discussed in the SCSU Academic Integrity policy.
-        </p> -->
       </li>
 
       <li>
@@ -622,28 +417,23 @@ This course is accelerated!  That means it moves at more than double the pace of
 </row>
 
 <row>
-<cell> Daily Prep (in MyOpenMath) </cell> 
-<cell> 7% </cell>     
+<cell> Written Homework (6) </cell> 
+<cell> 55% </cell>     
 </row>
 
 <row>
 <cell> Electronic Homework (in MyOpenMath) </cell> 
-<cell> 13% </cell>     
+<cell> 15% </cell>     
 </row>
 
 <row>
-<cell> Written Homework </cell> 
+<cell> Midterm Exam </cell> 
 <cell> 15% </cell>    
 </row>
 
 <row>
-<cell> Project </cell> 
-<cell> 5% </cell>  
-</row>
-
-<row>
-<cell> Exams </cell> 
-<cell> 60% </cell>  
+<cell> Final Exam </cell> 
+<cell> 15% </cell>    
 </row>
 
 </tabular>

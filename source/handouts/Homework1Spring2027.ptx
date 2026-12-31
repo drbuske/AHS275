@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="ws-ahs275-hw1" xmlns:xi="http://w3.org">
+  <title>Homework 1</title>
+
+    <!-- ==================== PROBLEM 1 ==================== -->
+    <exercise xml:id="ex-hw1-fort-worth-cape">
+      <introduction>
+        <p>Consider the following early May sounding from Fort Worth, Texas.</p>
+        <figure xml:id="fig-fwd-skewt">
+          <caption>Skew-T log-P diagram for Fort Worth, Texas (00Z May 4, 1999).</caption>
+          <image source="1999050400.FWD.skewt.jpg" width="95%">
+            <shortdescription>A skew-T diagram for Fort Worth, Texas</shortdescription>
+          </image>
+        </figure>
+      </introduction>
+
+      <task xml:id="ex-hw1-fwd-a">
+        <statement>
+          <p>Estimate the atmospheric pressure (with units, always with units!) at the LFC (the level of free convection).</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-b">
+        <statement>
+          <p>Estimate the height (<m>z</m>, in meters) of the LFC.</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-c">
+        <statement>
+          <p>Estimate the height of the EL (equilibrium level).</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-d">
+        <statement>
+          <p>For <m>\displaystyle f(z) = g \cdot \left( \frac{T_p(z) - T_e(z)}{T_e(z)} \right)</m>, fill in the following table. Use units of Kelvin for <m>T_p(z)</m> and <m>T_e(z)</m>.</p>
+          <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <row header="yes" bottom="medium">
+              <cell>Pressure</cell>
+              <cell>Elevation <m>z</m></cell>
+              <cell>Parcel Temp. <m>T_p(z)</m></cell>
+              <cell>Env. Temp. <m>T_e(z)</m></cell>
+              <cell><m>f(z)</m></cell>
+            </row>
+            <row>
+              <cell>800 mb</cell>
+              <cell>2000 m</cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell>700 mb</cell>
+              <cell>3070 m</cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell>600 mb</cell>
+              <cell>4200 m</cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell>500 mb</cell>
+              <cell>5500 m</cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell>400 mb</cell>
+              <cell>7400 m</cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell>300 mb</cell>
+              <cell>9420 m</cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell>200 mb</cell>
+              <cell>12,100 m</cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+          </tabular>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-e">
+        <statement>
+          <p>What are the units for the values of <m>f(z)</m> in the above table?</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-f">
+        <statement>
+          <p>Estimate the value of CAPE, <m>\displaystyle \int_{\text{LFC}}^{\text{EL}} f(z) \, dz</m>, by using a left Riemann sum <m>L_6</m>. Remember to label the result with appropriate units.</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-g">
+        <statement>
+          <p>Estimate the value of CAPE by using a right Riemann sum <m>R_6</m>.</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-h">
+        <statement>
+          <p>Estimate the value of CAPE using the midpoint rule <m>M_3</m>.</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-i">
+        <statement>
+          <p>Estimate the value of CAPE using the trapezoidal rule <m>T_3</m>.</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-j">
+        <statement>
+          <p>Use Simpson's Rule to estimate CAPE by computing <m>S_6</m>.</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-fwd-k">
+        <statement>
+          <p>Based on your estimated CAPE, characterize stability as either (1) marginally unstable, (2) moderately unstable, (3) very unstable, or (4) extremely unstable.</p>
+        </statement>
+      </task>
+    </exercise>
+
+    <!-- ==================== PROBLEM 2 ==================== -->
+    <exercise xml:id="ex-hw1-solar-radiation">
+      <statement>
+        <p>The solar radiation flux (measured in <m>\text{W/m}^2</m>) at time <m>t</m> is given by a function <m>I(t)</m>. The definite integral <me>E_{\text{total}} = \int_{t_1}^{t_2} I(t) \, dt</me> then gives the total solar radiation <m>E_{\text{total}}</m> received between times <m>t = t_1</m> and time <m>t = t_2</m>.</p>
+        <p>Radiation flux data at five different times during a given day are found in the table below.</p>
+        <tabular halign="center" top="minor" bottom="minor">
+          <row header="yes" bottom="medium">
+            <cell>Time <m>t</m></cell>
+            <cell>Solar Flux <m>I(t)</m></cell>
+          </row>
+          <row>
+            <cell>6 AM</cell>
+            <cell><m>0\text{ W/m}^2</m></cell>
+          </row>
+          <row>
+            <cell>9 AM</cell>
+            <cell><m>200\text{ W/m}^2</m></cell>
+          </row>
+          <row>
+            <cell>12 PM</cell>
+            <cell><m>600\text{ W/m}^2</m></cell>
+          </row>
+          <row>
+            <cell>3 PM</cell>
+            <cell><m>400\text{ W/m}^2</m></cell>
+          </row>
+          <row>
+            <cell>6 PM</cell>
+            <cell><m>0\text{ W/m}^2</m></cell>
+          </row>
+        </tabular>
+        <p>Use the trapezoid rule to estimate the total solar radiation <m>E_{\text{total}}</m> between 6 AM and 6 PM on this given day. Be sure to include appropriate units on your answer.</p>
+      </statement>
+    </exercise>
+
+    <!-- ==================== PROBLEM 3 ==================== -->
+    <exercise xml:id="ex-hw1-precipitable-water">
+      <introduction>
+        <p>Precipitable water <m>W</m> can be expressed as <me>W = \frac{1}{\rho g} \int_{p_1}^{p_2} x \, dp</me> where <m>x(p)</m> describes the mixing ratio at pressure level <m>p</m>. For our purposes, we will use <m>\rho = 1000\text{ kg/m}^3</m> to represent the density of water and <m>g = 9.81\text{ m/s}^2</m> as the gravitational constant.</p>
+        <p>Consider the following given data:</p>
+        <tabular halign="center" top="minor" bottom="minor">
+          <row header="yes" bottom="medium">
+            <cell>Pressure <m>p</m> (hPa)</cell>
+            <cell>Mixing Ratio <m>x</m> (g/kg)</cell>
+          </row>
+          <row>
+            <cell>1000</cell>
+            <cell>10</cell>
+          </row>
+          <row>
+            <cell>900</cell>
+            <cell>8</cell>
+          </row>
+          <row>
+            <cell>800</cell>
+            <cell>6</cell>
+          </row>
+          <row>
+            <cell>700</cell>
+            <cell>4</cell>
+          </row>
+          <row>
+            <cell>600</cell>
+            <cell>2</cell>
+          </row>
+        </tabular>
+      </introduction>
+
+      <task xml:id="ex-hw1-pw-a">
+        <statement>
+          <p>Convert the mixing ratio to units of kg/kg and pressure to units of Pa by completing the table below.</p>
+          <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <row header="yes" bottom="medium">
+              <cell>Pressure <m>p</m> (Pa)</cell>
+              <cell>Mixing Ratio <m>x</m> (kg/kg)</cell>
+            </row>
+            <row>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell></cell>
+              <cell></cell>
+            </row>
+          </tabular>
+        </statement>
+      </task>
+
+      <task xml:id="ex-hw1-pw-b">
+        <statement>
+          <p>Use the trapezoid rule to estimate the value of <m>\displaystyle W = \frac{1}{\rho g} \int_{600}^{1000} x(p) \, dp</m> for this data set. Your answer should be in units of millimeters (mm).</p>
+        </statement>
+      </task>
+    </exercise>
+
+
+
+
+</worksheet>

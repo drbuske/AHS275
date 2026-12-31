@@ -6,9 +6,9 @@
   <xi:include href="./docinfo.ptx" />
   <!-- By creating a PreTeXt "book" for the course, we can split components into "chapters" -->
   <book>
-    <title>MATH 312</title>
+    <title>AHS 275</title>
 
-    <subtitle>Linear Algebra</subtitle> 
+    <subtitle>Atmospheric Kinematics</subtitle> 
 
     <!-- Optional: include frontmatter with author info and date -->
     <xi:include href="./frontmatter.ptx" />
@@ -16,180 +16,15 @@
           <!-- Course syllabus -->
       <xi:include href="./syllabus/syllabus.ptx" /> 
       <!-- Other documents could go here, like a schedule, project description, etc. -->
-
-
-
-      <chapter xml:id="ch1activities">
-      <title>Ch. 1 Activity Solutions</title>
-
-      <xi:include href="./activities/act-1-1-1.xml"/> 
-      <xi:include href="./activities/act-1-1-2.xml"/>
-      <xi:include href="./activities/act-1-1-3.xml"/> 
-      <xi:include href="./activities/act-1-2-1.xml"/>
-      <xi:include href="./activities/act-1-2-2.xml"/>  
-      <xi:include href="./activities/act-1-2-3.xml"/> 
-      <xi:include href="./activities/act-1-2-4.xml"/>
-      <xi:include href="./activities/act-1-3-1.xml"/>
-      <xi:include href="./activities/act-1-3-2.xml"/>
-      <xi:include href="./activities/act-1-4-1.xml"/>
-      <xi:include href="./activities/act-1-4-2.xml"/>
-      <xi:include href="./activities/act-1-4-3.xml"/>
-   </chapter> 
-
-       <chapter xml:id="ch2activities">
-      <title>Ch. 2 Activity Solutions</title>
-      <xi:include href="./activities/act-2-1-1.xml"/>
-      <xi:include href="./activities/act-2-1-2.xml"/>
-      <xi:include href="./activities/act-2-1-3.xml"/>
-      <xi:include href="./activities/act-2-2-1.xml"/>
-      <xi:include href="./activities/act-2-2-2.xml"/>
-      <xi:include href="./activities/act-2-2-3.xml"/>
-      <xi:include href="./activities/act-2-2-4.xml"/>
-      <xi:include href="./activities/act-2-2-5.xml"/>
-      <xi:include href="./activities/act-2-3-1.xml"/>
-      <xi:include href="./activities/act-2-3-2.xml"/>
-      <xi:include href="./activities/act-2-3-3.xml"/>
-      <xi:include href="./activities/act-2-4-1.xml"/>
-      <xi:include href="./activities/act-2-4-2.xml"/>
-      <xi:include href="./activities/act-2-4-3.xml"/>
-      <xi:include href="./activities/act-2-5-1.xml"/>
-      <xi:include href="./activities/act-2-5-2.xml"/>
-      <xi:include href="./activities/act-2-5-3.xml"/>
-      <xi:include href="./activities/act-2-5-4.xml"/>
-      <xi:include href="./activities/act-2-5-5.xml"/>
-      <xi:include href="./activities/act-2-6-1.xml"/>
-      <xi:include href="./activities/act-2-6-2.xml"/>
-      <xi:include href="./activities/act-2-6-3.xml"/>
-      <xi:include href="./activities/act-2-6-4.xml"/>
-    </chapter> 
-
-       <chapter xml:id="ch3activities">
-      <title>Ch. 3 Activity Solutions</title>
-        <xi:include href="./activities/act-3-1-1.xml"/>
-        <xi:include href="./activities/act-3-1-2.xml"/>
-        <xi:include href="./activities/act-3-1-3.xml"/>
-        <xi:include href="./activities/act-3-1-4.xml"/>
-        <xi:include href="./activities/act-3-2-1.xml"/>
-        <xi:include href="./activities/act-3-2-2.xml"/>
-        <xi:include href="./activities/act-3-2-3.xml"/>
-        <xi:include href="./activities/act-3-2-4.xml"/>
-        <xi:include href="./activities/act-3-3-1.xml"/>
-        <xi:include href="./activities/act-3-3-2.xml"/>
-        <xi:include href="./activities/act-3-3-3.xml"/>
-        <xi:include href="./activities/act-3-3-4.xml"/>
-        <xi:include href="./activities/act-3-4-1.xml"/>
-        <xi:include href="./activities/act-3-4-2.xml"/>
-        <xi:include href="./activities/act-3-4-3.xml"/>
-        <xi:include href="./activities/act-3-4-4.xml"/>
-       </chapter>
-
-     <chapter xml:id="ch4activities">
-      <title>Ch. 4 Activity Solutions</title>
-        <xi:include href="./activities/act-4-1-1.xml"/>
-        <xi:include href="./activities/act-4-1-2.xml"/>
-        <xi:include href="./activities/act-4-1-3.xml"/>
-        <xi:include href="./activities/act-4-2-1.xml"/>
-        <xi:include href="./activities/act-4-2-2.xml"/>
-        <xi:include href="./activities/act-4-2-3.xml"/>
-        <xi:include href="./activities/act-4-2-4.xml"/>
-        <xi:include href="./activities/act-4-2-5.xml"/>
-        <xi:include href="./activities/act-4-3-1.xml"/>
-        <xi:include href="./activities/act-4-3-2.xml"/>
-        <xi:include href="./activities/act-4-3-3.xml"/>
-        <xi:include href="./activities/act-4-3-4.xml"/>
-        <xi:include href="./activities/act-4-3-5.xml"/>
-     </chapter>
-
-      <chapter xml:id="ch5activities">
-      <title>Ch. 5 Activity Solutions</title>
-        <xi:include href="./activities/act-5-1-1.xml"/>
-        <xi:include href="./activities/act-5-1-2.xml"/>
-        <xi:include href="./activities/act-5-1-3.xml"/>
-        <xi:include href="./activities/act-5-1-4.xml"/>
-        <xi:include href="./activities/act-5-2-1.xml"/>
-        <xi:include href="./activities/act-5-3-1.xml"/>
-        <xi:include href="./activities/act-5-3-2.xml"/>
-        <xi:include href="./activities/act-5-3-3.xml"/>
-        <xi:include href="./activities/act-5-4-1.xml"/>
-        <xi:include href="./activities/act-5-4-2.xml"/>
-      </chapter>
-
-     <chapter xml:id="ch6activities">
-      <title>Ch. 6 Activity Solutions</title>
-          <xi:include href="./activities/act-6-1-1.xml"/>
-          <xi:include href="./activities/act-6-1-2.xml"/>
-          <xi:include href="./activities/act-6-1-3.xml"/>
-          <xi:include href="./activities/act-6-1-4.xml"/>
-          <xi:include href="./activities/act-6-1-5.xml"/>
-          <xi:include href="./activities/act-6-2-1.xml"/>
-          <xi:include href="./activities/act-6-2-2.xml"/>
-          <xi:include href="./activities/act-6-2-3.xml"/>
-          <xi:include href="./activities/act-6-2-4.xml"/>
-          <xi:include href="./activities/act-6-2-5.xml"/>
-          <xi:include href="./activities/act-6-3-1.xml"/>
-          <xi:include href="./activities/act-6-3-2.xml"/>
-          <xi:include href="./activities/act-6-3-3.xml"/>
-          <xi:include href="./activities/act-6-3-4.xml"/>
-          <xi:include href="./activities/act-6-4-1.xml"/>
-          <xi:include href="./activities/act-6-4-2.xml"/>
-          <xi:include href="./activities/act-6-4-3.xml"/>
-          <xi:include href="./activities/act-6-4-4.xml"/>
-          <xi:include href="./activities/act-6-4-5.xml"/>
-          <xi:include href="./activities/act-6-5-1.xml"/>
-          <xi:include href="./activities/act-6-5-2.xml"/>
-          <xi:include href="./activities/act-6-5-3.xml"/>
-          <xi:include href="./activities/act-6-5-4.xml"/>
-          <xi:include href="./activities/act-6-5-5.xml"/>
-          <xi:include href="./activities/act-6-5-6.xml"/>
-      </chapter> 
     
-       <!--  <chapter xml:id="ch-Textbook">
-      <title>Daily Prep</title>
-      
-      <xi:include href="./handouts/02PrepWhatAreDifferentialEquations.ptx"/>
-      <xi:include href="./handouts/11PrepIntegralsAsSolutions.ptx"/>
-      <xi:include href="./handouts/12PrepSlopeFields.ptx"/>
-      <xi:include href="./handouts/13PrepSeparableEquations.ptx"/> 
-      <xi:include href="./handouts/14PrepLinearEquations.ptx"/>
-      <xi:include href="./handouts/16PrepAutonomousEquations.ptx"/>
-      <xi:include href="./handouts/17PrepEulersMethod.ptx"/> 
-      <xi:include href="./handouts/21PrepSecondOrderLinearODEs.ptx"/>
-      <xi:include href="./handouts/22PrepConstantCoefficientSecondOrderODEs.ptx"/>
-      <xi:include href="./handouts/23PrepHigherOrderLinearODEs.ptx"/> 
-      <xi:include href="./handouts/24PrepMechanicalVibrations.ptx"/> 
-      <xi:include href="./handouts/25PrepNonhomogeneousEquations.ptx"/> 
-      <xi:include href="./handouts/31PrepTheLaplaceTransform.ptx"/> 
-      <xi:include href="./handouts/32PrepTransformsOfDerivativesAndODEs.ptx"/>
-      <xi:include href="./handouts/33PrepConvolution.ptx"/>
-      <xi:include href="./handouts/34PrepDiracDelta.ptx"/> 
-      <xi:include href="./handouts/41PrepVectorsMappings.ptx"/>
-      <xi:include href="./handouts/42PrepMatrixAlgebra.ptx"/>  
-      <xi:include href="./handouts/43PrepElimination.ptx"/> 
-      <xi:include href="./handouts/44PrepSubspaceDimensionKernel.ptx"/> 
-      <xi:include href="./handouts/51PrepIntroSystemsODEs.ptx"/>
-      <xi:include href="./handouts/52PrepMatricesLinearSystems.ptx"/>
-      <xi:include href="./handouts/53PrepLinearSystemsODEs.ptx"/> 
-      <xi:include href="./handouts/54PrepEigenvalueMethod.ptx"/>
-      <xi:include href="./handouts/55PrepTwoDimensionalSystemsVF.ptx"/> 
-      <xi:include href="./handouts/56PrepSecondOrderSystemsApp.ptx"/>
-      <xi:include href="./handouts/57PrepMultipleEigenvalues.ptx"/> 
-      <xi:include href="./handouts/58PrepMatrixExponentials.ptx"/>
-      <xi:include href="./handouts/59PrepNonhomogeneousSystems.ptx"/> 
-
-    </chapter> -->
 
               <!-- Concept Maps -->
       <!-- <xi:include href="./homework/conceptmaps.ptx" />  -->
   
-      <chapter xml:id="ch-practice-exams">
-      <title>Practice Exams</title>
-      <xi:include href="./handouts/Chapter1PracticeExam.ptx" /> 
-      <xi:include href="./handouts/Chapter2PracticeExam.ptx" /> 
-      <xi:include href="./handouts/Chapter3PracticeExam.ptx" />
-      <xi:include href="./handouts/Chapter4PracticeExam.ptx" />
-      <xi:include href="./handouts/Chapter5PracticeExam.ptx" />
-      <xi:include href="./handouts/Chapter6PracticeExam.ptx" />
-      <xi:include href="./handouts/FinalPracticeExam.ptx" />
+      <chapter xml:id="ch-written-homework">
+      <title>Written Homework</title>
+      <xi:include href="./handouts/Homework1Spring2027.ptx" /> 
+
       <!-- <xi:include href="./handouts/PracticeExam2a.ptx" /> 
       <xi:include href="./handouts/PracticeExam3a.ptx" />
       <xi:include href="./handouts/PracticeExam4a.ptx" /> -->
