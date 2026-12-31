@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: tacoma                         *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Homework 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="AHS 275">
+<meta property="og:title" content="AHS 275">
+<meta property="book:title" content="AHS 275">
+<meta name="twitter:description" content="Atmospheric Kinematics">
+<meta property="og:description" content="Atmospheric Kinematics">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.60"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.60"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.8';
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner">
+<a id="logo-link" class="logo-link" target="_blank" href="http://drbuske.github.io/Math312"><img src="external/SCSU_StC_Pri_DkBlkBG.png" alt="Logo image"></a><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="root-1-2.html"><span class="title">AHS 275</span> <span class="subtitle">Atmospheric Kinematics</span></a></div>
+<p class="byline">Dale Buske</p>
+</div>
+</div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-embed-button" class="ptx-embed-button button" title="Embed this page"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe86f;</span><span class="name">Embed</span></button><dialog class="ptx-dialog ptx-embed-popup" id="ptx-embed-popup"><div class="ptx-embed-popup-controls">
+<p>Copy the code below to embed this page in your own website or LMS page.</p>
+<button class="ptx-embed-close-button button" id="ptx-embed-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-embed-code-container">
+<textarea class="ptx-embed-code-textbox" id="ptx-embed-code-textbox" readonly aria-label="Embed"><iframe src="https://example.com/embed" width="100%" height="1000"></iframe></textarea><button autofocus="autofocus" class="ptx-embed-copy-button button" id="ptx-embed-copy-button" title="Copy"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe14d;</span><span class="name">Copy</span></button>
+</div></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="ch-written-homework.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-written-homework.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><span class="next-button button disabled"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></span></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(  \newcommand{\N}{\mathbb N}
+  \newcommand{\Z}{\mathbb Z}
+  \newcommand{\Q}{\mathbb Q}
+  \newcommand{\R}{\mathbb R}
+
+  \newcommand{\avec}{{\mathbf a}}
+  \newcommand{\bvec}{{\mathbf b}}
+  \newcommand{\cvec}{{\mathbf c}}
+  \newcommand{\dvec}{{\mathbf d}}
+  \newcommand{\dtil}{\widetilde{\mathbf d}}
+  \newcommand{\evec}{{\mathbf e}}
+  \newcommand{\fvec}{{\mathbf f}}
+  \newcommand{\gvec}{{\mathbf g}}
+  \newcommand{\Mvec}{{\mathbf M}}
+  \newcommand{\nvec}{{\mathbf n}}
+  \newcommand{\pvec}{{\mathbf p}}
+  \newcommand{\qvec}{{\mathbf q}}
+  \newcommand{\svec}{{\mathbf s}}
+  \newcommand{\tvec}{{\mathbf t}}
+  \newcommand{\uvec}{{\mathbf u}}
+  \newcommand{\vvec}{{\mathbf v}}
+      \newcommand{\vev}{{\mathbf v}}
+  \newcommand{\wvec}{{\mathbf w}}
+  \newcommand{\xvec}{{\mathbf x}}
+  \newcommand{\yvec}{{\mathbf y}}
+  \newcommand{\zvec}{{\mathbf z}}
+  \newcommand{\rvec}{{\mathbf r}}
+  \newcommand{\mvec}{{\mathbf m}}
+  \newcommand{\zerovec}{{\mathbf 0}}
+  \newcommand{\onevec}{{\mathbf 1}}
+  \newcommand{\real}{{\mathbb R}}
+  \newcommand{\twovec}[2]{\left[\begin{array}{r}#1 \\ #2
+  \end{array}\right]}
+  \newcommand{\ctwovec}[2]{\left[\begin{array}{c}#1 \\ #2
+  \end{array}\right]}
+  \newcommand{\threevec}[3]{\left[\begin{array}{r}#1 \\ #2 \\ #3
+  \end{array}\right]}
+  \newcommand{\cthreevec}[3]{\left[\begin{array}{c}#1 \\ #2 \\ #3
+  \end{array}\right]}
+  \newcommand{\fourvec}[4]{\left[\begin{array}{r}#1 \\ #2 \\ #3 \\ #4
+  \end{array}\right]}
+  \newcommand{\cfourvec}[4]{\left[\begin{array}{c}#1 \\ #2 \\ #3 \\ #4
+  \end{array}\right]}
+  \newcommand{\fivevec}[5]{\left[\begin{array}{r}#1 \\ #2 \\ #3 \\
+  #4 \\ #5 \\ \end{array}\right]}
+  \newcommand{\cfivevec}[5]{\left[\begin{array}{c}#1 \\ #2 \\ #3 \\
+  #4 \\ #5 \\ \end{array}\right]}
+  \newcommand{\mattwo}[4]{\left[\begin{array}{rr}#1 \amp #2 \\ #3 \amp #4 \\ \end{array}\right]}
+  \newcommand{\laspan}[1]{\text{Span}\left\{#1\right\}}
+  \newcommand{\bcal}{{\cal B}}
+  \newcommand{\ccal}{{\cal C}}
+  \newcommand{\scal}{{\cal S}}
+  \newcommand{\wcal}{{\cal W}}
+  \newcommand{\ecal}{{\cal E}}
+  \newcommand{\coords}[2]{\left\{#1\right\}_{#2}}
+  \newcommand{\gray}[1]{\color{gray}{#1}}
+  \newcommand{\lgray}[1]{\color{lightgray}{#1}}
+  \newcommand{\rank}{\operatorname{rank}}
+  \newcommand{\row}{\text{Row}}
+  \newcommand{\col}{\text{Col}}
+  \renewcommand{\row}{\text{Row}}
+  \newcommand{\nul}{\text{Nul}}
+  \newcommand{\var}{\text{Var}}
+  \newcommand{\corr}{\text{corr}}
+  \newcommand{\len}[1]{\left|#1\right|}
+  \newcommand{\bbar}{\overline{\bvec}}
+  \newcommand{\bhat}{\widehat{\bvec}}
+  \newcommand{\bperp}{\bvec^\perp}
+  \newcommand{\xhat}{\widehat{\xvec}}
+  \newcommand{\vhat}{\widehat{\vvec}}
+  \newcommand{\uhat}{\widehat{\uvec}}
+  \newcommand{\what}{\widehat{\wvec}}
+  \newcommand{\Sighat}{\widehat{\Sigma}}
+  \newcommand{\basis}[2]{#1_1,#1_2,\ldots,#1_{#2}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="syllabus.html" class="internal"><span class="title">Syllabus</span></a></div>
+<ul id="ptx-toc-group-syllabus" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-course-info.html" class="internal"><span class="title">Course Information</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="syllabus-3.html" class="internal"><span class="title">Topics and Learning Outcomes</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="subsec-calendar.html" class="internal"><span class="title">Calendar</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-assessments.html" class="internal"><span class="title">Assessments and Grades</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-written-homework.html" class="internal"><span class="title">Written Homework</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-written-homework"><li class="toc-item toc-worksheet contains-active">
+<div class="toc-title-box"><a href="ch-written-homework-2.html" class="internal"><span class="title">Homework 1</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-ch-written-homework-2"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ch-written-homework-2.html#exercises-ahs275-hw1" class="internal"><span class="title">Exercises</span></a></div></li></ul>
+</li></ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<div class="print-preview-header">
+<h2 class="print-preview">Print preview</h2>
+<div class="print-controls">
+<button type="button" id="ptx-print-options-button" class="ptx-print-options-button button" title="Printing options"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Printing options</span></button><dialog class="ptx-dialog ptx-print-options-popup" id="ptx-print-options-popup"><div class="ptx-print-options-popup-controls">
+<h2 class="heading">Printing options</h2>
+<button type="button" class="ptx-print-options-close-button button" id="ptx-print-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-print-options-group">
+<div class="print-option-row papersize-select" id="papersize-select" role="radiogroup" aria-labelledby="ptx-print-papersize-label">
+<span class="print-option-label" id="ptx-print-papersize-label"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe873;</span><span>Paper size</span></span><span class="papersize-choices"><label><input type="radio" name="papersize" value="a4"><span>A4</span></label><label><input type="radio" name="papersize" value="letter"><span>Letter</span></label></span>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Font size</span></label><select id="ptx-print-font-size"><option value="10">10 pt</option>
+<option value="" selected>11 pt (standard)</option>
+<option value="12">12 pt</option>
+<option value="14">14 pt</option>
+<option value="16">16 pt</option>
+<option value="18">18 pt</option>
+<option value="20">20 pt</option></select>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-line-spacing"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line spacing</span></label><select id="ptx-print-line-spacing"><option value="1.15">1.15</option>
+<option value="" selected>1.35 (standard)</option>
+<option value="1.5">1.5</option>
+<option value="1.75">1.75</option>
+<option value="2">2</option>
+<option value="2.5">2.5</option></select>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-letter-spacing"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf773;</span><span>Letter spacing</span></label><select id="ptx-print-letter-spacing"><option value="" selected>Standard</option>
+<option value="wide">Wide</option>
+<option value="wider">Wider</option>
+<option value="widest">Widest</option></select>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-font"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe167;</span><span>Font</span></label><select id="ptx-print-font"><option value="" selected>Serif (standard)</option>
+<option value="sans-serif">Sans serif</option>
+<option value="hyperlegible">Atkinson Hyperlegible</option>
+<option value="lexend">Lexend</option>
+<option value="andika">Andika</option></select>
+</div>
+</div>
+<div class="ptx-print-options-group hide-solutions-options"><div class="hide-option"><label for="hide-answer-checkbox"><input type="checkbox" id="hide-answer-checkbox"><span>Hide answers</span></label></div></div>
+<div class="ptx-print-options-group header-footer-options">
+<div class="header-option">
+<span class="title">Print headers</span><label><input type="checkbox" id="print-first-page-header-checkbox" checked><span>First page</span></label><label><input type="checkbox" id="print-running-header-checkbox" checked><span>Running</span></label>
+</div>
+<div class="footer-option">
+<span class="title">Print footers</span><label><input type="checkbox" id="print-first-page-footer-checkbox" checked><span>First page</span></label><label><input type="checkbox" id="print-running-footer-checkbox" checked><span>Running</span></label>
+</div>
+</div>
+<div class="ptx-print-options-group highlight-workspace-option"><label for="highlight-workspace-checkbox"><input type="checkbox" id="highlight-workspace-checkbox"><span>Highlight workspace</span></label></div>
+<div class="ptx-print-options-group"><button type="button" class="ptx-print-options-reset-button button" id="ptx-print-options-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog><button class="print-button" title="Print" onClick="window.print()"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8ad;</span><span class="name">Print</span></button>
+</div>
+</div>
+<section class="worksheet" id="ch-written-homework-2" data-margins="0.75in 0.75in 0.75in 0.75in">
+<h1 class="heading hide-type">
+<span class="type">Worksheet</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Homework 1</span><div class="print-links"><a href="?printpreview=ch-written-homework-2" class="print-link" title="Print preview"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8ad;</span></a></div>
+</h1>
+<section class="exercises" id="exercises-ahs275-hw1">
+<h2 class="heading hide-type">
+<span class="type">Exercises</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Exercises</span>
+</h2>
+<article class="exercise exercise-like" id="ex-hw1-fort-worth-cape"><h3 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="ex-hw1-fort-worth-cape-1">
+<div class="para" id="ex-hw1-fort-worth-cape-1-1">Consider the following early May sounding from Fort Worth, Texas.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fort-worth-cape-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-fwd-skewt"><div class="image-box" style="width: 95%; margin-left: 2.5%; margin-right: 2.5%;"><img src="external/1999050400.FWD.skewt.jpg" class="contained" alt="A skew-T diagram for Fort Worth, Texas"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Skew-T log-P diagram for Fort Worth, Texas (00Z May 4, 1999).<div class="autopermalink" aria-hidden="true" data-description="Figure 6"><a tabindex="-1" href="#fig-fwd-skewt" title="Copy heading and permalink for Figure 6" aria-label="Copy heading and permalink for Figure 6">🔗</a></div></figcaption>
+</figure>
+</div>
+<article class="task exercise-like" id="ex-hw1-fwd-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hw1-fwd-a-1-1">Estimate the atmospheric pressure (with units, always with units!) at the LFC (the level of free convection).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-a-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.a"><a tabindex="-1" href="#ex-hw1-fwd-a" title="Copy heading and permalink for Task 1.a" aria-label="Copy heading and permalink for Task 1.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hw1-fwd-b-1-1">Estimate the height (<span class="process-math">\(z\text{,}\)</span> in meters) of the LFC.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-b-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.b"><a tabindex="-1" href="#ex-hw1-fwd-b" title="Copy heading and permalink for Task 1.b" aria-label="Copy heading and permalink for Task 1.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-c"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hw1-fwd-c-1-1">Estimate the height of the EL (equilibrium level).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-c-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.c"><a tabindex="-1" href="#ex-hw1-fwd-c" title="Copy heading and permalink for Task 1.c" aria-label="Copy heading and permalink for Task 1.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-d"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-hw1-fwd-d-1-1">For <span class="process-math">\(\displaystyle f(z) = g \cdot \left( \frac{T_p(z) - T_e(z)}{T_e(z)} \right)\text{,}\)</span> fill in the following table. Use units of Kelvin for <span class="process-math">\(T_p(z)\)</span> and <span class="process-math">\(T_e(z)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-d-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b2 r1 l1 t1 lines">Pressure</th>
+<th scope="col" class="c m b2 r1 l0 t1 lines">Elevation <span class="process-math">\(z\)</span>
+</th>
+<th scope="col" class="c m b2 r1 l0 t1 lines">Parcel Temp. <span class="process-math">\(T_p(z)\)</span>
+</th>
+<th scope="col" class="c m b2 r1 l0 t1 lines">Env. Temp. <span class="process-math">\(T_e(z)\)</span>
+</th>
+<th scope="col" class="c m b2 r1 l0 t1 lines"><span class="process-math">\(f(z)\)</span></th>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">800 mb</td>
+<td class="c m b1 r1 l0 t0 lines">2000 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">700 mb</td>
+<td class="c m b1 r1 l0 t0 lines">3070 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">600 mb</td>
+<td class="c m b1 r1 l0 t0 lines">4200 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">500 mb</td>
+<td class="c m b1 r1 l0 t0 lines">5500 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">400 mb</td>
+<td class="c m b1 r1 l0 t0 lines">7400 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">300 mb</td>
+<td class="c m b1 r1 l0 t0 lines">9420 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">200 mb</td>
+<td class="c m b1 r1 l0 t0 lines">12,100 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+</table></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.d"><a tabindex="-1" href="#ex-hw1-fwd-d" title="Copy heading and permalink for Task 1.d" aria-label="Copy heading and permalink for Task 1.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-e"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="ex-hw1-fwd-e-1-1">What are the units for the values of <span class="process-math">\(f(z)\)</span> in the above table?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-e-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.e"><a tabindex="-1" href="#ex-hw1-fwd-e" title="Copy heading and permalink for Task 1.e" aria-label="Copy heading and permalink for Task 1.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-f"><h4 class="heading"><span class="codenumber">(f)</span></h4>
+<div class="para" id="ex-hw1-fwd-f-1-1">Estimate the value of CAPE, <span class="process-math">\(\displaystyle \int_{\text{LFC}}^{\text{EL}} f(z) \, dz\text{,}\)</span> by using a left Riemann sum <span class="process-math">\(L_6\text{.}\)</span> Remember to label the result with appropriate units.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-f-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.f"><a tabindex="-1" href="#ex-hw1-fwd-f" title="Copy heading and permalink for Task 1.f" aria-label="Copy heading and permalink for Task 1.f">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-g"><h4 class="heading"><span class="codenumber">(g)</span></h4>
+<div class="para" id="ex-hw1-fwd-g-1-1">Estimate the value of CAPE by using a right Riemann sum <span class="process-math">\(R_6\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-g-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.g"><a tabindex="-1" href="#ex-hw1-fwd-g" title="Copy heading and permalink for Task 1.g" aria-label="Copy heading and permalink for Task 1.g">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-h"><h4 class="heading"><span class="codenumber">(h)</span></h4>
+<div class="para" id="ex-hw1-fwd-h-1-1">Estimate the value of CAPE using the midpoint rule <span class="process-math">\(M_3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-h-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.h"><a tabindex="-1" href="#ex-hw1-fwd-h" title="Copy heading and permalink for Task 1.h" aria-label="Copy heading and permalink for Task 1.h">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-i"><h4 class="heading"><span class="codenumber">(i)</span></h4>
+<div class="para" id="ex-hw1-fwd-i-1-1">Estimate the value of CAPE using the trapezoidal rule <span class="process-math">\(T_3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-i-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.i"><a tabindex="-1" href="#ex-hw1-fwd-i" title="Copy heading and permalink for Task 1.i" aria-label="Copy heading and permalink for Task 1.i">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-j"><h4 class="heading"><span class="codenumber">(j)</span></h4>
+<div class="para" id="ex-hw1-fwd-j-1-1">Use Simpson’s Rule to estimate CAPE by computing <span class="process-math">\(S_6\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-j-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.j"><a tabindex="-1" href="#ex-hw1-fwd-j" title="Copy heading and permalink for Task 1.j" aria-label="Copy heading and permalink for Task 1.j">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-fwd-k"><h4 class="heading"><span class="codenumber">(k)</span></h4>
+<div class="para" id="ex-hw1-fwd-k-1-1">Based on your estimated CAPE, characterize stability as either (1) marginally unstable, (2) moderately unstable, (3) very unstable, or (4) extremely unstable.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-fwd-k-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.k"><a tabindex="-1" href="#ex-hw1-fwd-k" title="Copy heading and permalink for Task 1.k" aria-label="Copy heading and permalink for Task 1.k">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 1"><a tabindex="-1" href="#ex-hw1-fort-worth-cape" title="Copy heading and permalink for Worksheet Exercise 1" aria-label="Copy heading and permalink for Worksheet Exercise 1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-hw1-solar-radiation"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="ex-hw1-solar-radiation-1-1">
+<div class="para">The solar radiation flux (measured in <span class="process-math">\(\text{W/m}^2\)</span>) at time <span class="process-math">\(t\)</span> is given by a function <span class="process-math">\(I(t)\text{.}\)</span> The definite integral</div>
+<div class="displaymath process-math" id="ex-hw1-solar-radiation-1-1-4">
+\begin{equation*}
+E_{\text{total}} = \int_{t_1}^{t_2} I(t) \, dt
+\end{equation*}
+</div>
+<div class="para">then gives the total solar radiation <span class="process-math">\(E_{\text{total}}\)</span> received between times <span class="process-math">\(t = t_1\)</span> and time <span class="process-math">\(t = t_2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-solar-radiation-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="ex-hw1-solar-radiation-1-2">Radiation flux data at five different times during a given day are found in the table below.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-solar-radiation-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b2 r0 l0 t1 lines">Time <span class="process-math">\(t\)</span>
+</th>
+<th scope="col" class="c m b2 r0 l0 t1 lines">Solar Flux <span class="process-math">\(I(t)\)</span>
+</th>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">6 AM</td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(0\text{ W/m}^2\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">9 AM</td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(200\text{ W/m}^2\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">12 PM</td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(600\text{ W/m}^2\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">3 PM</td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(400\text{ W/m}^2\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">6 PM</td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(0\text{ W/m}^2\)</span></td>
+</tr>
+</table></div> 
+<div class="para" id="ex-hw1-solar-radiation-1-4">Use the trapezoid rule to estimate the total solar radiation <span class="process-math">\(E_{\text{total}}\)</span> between 6 AM and 6 PM on this given day. Be sure to include appropriate units on your answer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-solar-radiation-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 2"><a tabindex="-1" href="#ex-hw1-solar-radiation" title="Copy heading and permalink for Worksheet Exercise 2" aria-label="Copy heading and permalink for Worksheet Exercise 2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-hw1-precipitable-water"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="ex-hw1-precipitable-water-1">
+<div class="para logical" id="ex-hw1-precipitable-water-1-1">
+<div class="para">Precipitable water <span class="process-math">\(W\)</span> can be expressed as</div>
+<div class="displaymath process-math" id="ex-hw1-precipitable-water-1-1-2">
+\begin{equation*}
+W = \frac{1}{\rho g} \int_{p_1}^{p_2} x \, dp
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(x(p)\)</span> describes the mixing ratio at pressure level <span class="process-math">\(p\text{.}\)</span> For our purposes, we will use <span class="process-math">\(\rho = 1000\text{ kg/m}^3\)</span> to represent the density of water and <span class="process-math">\(g = 9.81\text{ m/s}^2\)</span> as the gravitational constant.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-precipitable-water-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hw1-precipitable-water-1-2">Consider the following given data:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-precipitable-water-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b2 r0 l0 t1 lines">Pressure <span class="process-math">\(p\)</span> (hPa)</th>
+<th scope="col" class="c m b2 r0 l0 t1 lines">Mixing Ratio <span class="process-math">\(x\)</span> (g/kg)</th>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">1000</td>
+<td class="c m b1 r0 l0 t0 lines">10</td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">900</td>
+<td class="c m b1 r0 l0 t0 lines">8</td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">800</td>
+<td class="c m b1 r0 l0 t0 lines">6</td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">700</td>
+<td class="c m b1 r0 l0 t0 lines">4</td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">600</td>
+<td class="c m b1 r0 l0 t0 lines">2</td>
+</tr>
+</table></div>
+</div>
+<article class="task exercise-like" id="ex-hw1-pw-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hw1-pw-a-1-1">Convert the mixing ratio to units of kg/kg and pressure to units of Pa by completing the table below.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-pw-a-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b2 r1 l1 t1 lines">Pressure <span class="process-math">\(p\)</span> (Pa)</th>
+<th scope="col" class="c m b2 r1 l0 t1 lines">Mixing Ratio <span class="process-math">\(x\)</span> (kg/kg)</th>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+</table></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.a"><a tabindex="-1" href="#ex-hw1-pw-a" title="Copy heading and permalink for Task 3.a" aria-label="Copy heading and permalink for Task 3.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-pw-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hw1-pw-b-1-1">Use the trapezoid rule to estimate the value of <span class="process-math">\(\displaystyle W = \frac{1}{\rho g} \int_{600}^{1000} x(p) \, dp\)</span> for this data set. Your answer should be in units of millimeters (mm).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-pw-b-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.b"><a tabindex="-1" href="#ex-hw1-pw-b" title="Copy heading and permalink for Task 3.b" aria-label="Copy heading and permalink for Task 3.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 3"><a tabindex="-1" href="#ex-hw1-precipitable-water" title="Copy heading and permalink for Worksheet Exercise 3" aria-label="Copy heading and permalink for Worksheet Exercise 3">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-hw1-mpx-cape"><h3 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="ex-hw1-mpx-cape-1">
+<div class="para" id="ex-hw1-mpx-cape-1-1">A severe thunderstorm watch was issued for Minneapolis for the evening of July 27, 2023. As can be seen on the 12Z skew-T log-P diagram for MPX (next page), there was CAPE. Data from this sounding can be found on a following page and an associated Excel spreadsheet (<code class="code-inline tex2jax_ignore">SKEW-T-MPX-July-27-2023_12Z.xls</code>) as well. Assume an LFC at about 2950 meters and an EL at about 12,950 meters.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-mpx-cape-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-hw1-mpx-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hw1-mpx-a-1-1">Define <span class="process-math">\(\displaystyle f(z) = g \cdot \left( \frac{T_p(z) - T_e(z)}{T_e(z)} \right)\)</span> and complete the table below. Units of temperature should be Kelvin. Use the skew-T log-P diagram to estimate the parcel temperatures and a combination of the skew-T log-P diagram and values from the sounding to estimate the environmental temperatures.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-mpx-a-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b2 r1 l1 t1 lines">Elevation <span class="process-math">\(z\)</span>
+</th>
+<th scope="col" class="c m b2 r1 l0 t1 lines">Parcel Temp. <span class="process-math">\(T_p(z)\)</span>
+</th>
+<th scope="col" class="c m b2 r1 l0 t1 lines">Env. Temp. <span class="process-math">\(T_e(z)\)</span>
+</th>
+<th scope="col" class="c m b2 r1 l0 t1 lines"><span class="process-math">\(f(z)\)</span></th>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">2950 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">4200 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">5450 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">6700 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">7950 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">9200 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">10450 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">11700 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines">12950 m</td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+<td class="c m b1 r1 l0 t0 lines"></td>
+</tr>
+</table></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.a"><a tabindex="-1" href="#ex-hw1-mpx-a" title="Copy heading and permalink for Task 4.a" aria-label="Copy heading and permalink for Task 4.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-mpx-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hw1-mpx-b-1-1">Use the Midpoint Rule to estimate the value of <span class="process-math">\(\displaystyle \text{CAPE} = \int_{\text{LFC}}^{\text{EL}} g \cdot \left( \frac{T_p(z) - T_e(z)}{T_e(z)} \right) \, dz\)</span> by calculating <span class="process-math">\(M_4\text{.}\)</span> How does this compare to the value of CAPE given on the skew-T?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-mpx-b-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.b"><a tabindex="-1" href="#ex-hw1-mpx-b" title="Copy heading and permalink for Task 4.b" aria-label="Copy heading and permalink for Task 4.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-mpx-c"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hw1-mpx-c-1-1">Use Simpson’s Rule to estimate CAPE by computing <span class="process-math">\(S_8\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-mpx-c-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.c"><a tabindex="-1" href="#ex-hw1-mpx-c" title="Copy heading and permalink for Task 4.c" aria-label="Copy heading and permalink for Task 4.c">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 4"><a tabindex="-1" href="#ex-hw1-mpx-cape" title="Copy heading and permalink for Worksheet Exercise 4" aria-label="Copy heading and permalink for Worksheet Exercise 4">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-hw1-vpd"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="ex-hw1-vpd-1">
+<div class="para" id="ex-hw1-vpd-1-1">Cannabis grower? Vapor pressure deficit (VPD) indicates the ability of the atmosphere to take out moisture from your cannabis plants and the capacity of moisture that it can hold. It is a key factor driving the growth of cannabis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-vpd-chart"><div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;"><img src="external/VPD-CHART.jpg" class="contained" alt="Vapor pressure deficit chart showing VPD values across temperature and relative humidity"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Vapor Pressure Deficit (VPD) chart as a function of temperature and relative humidity.<div class="autopermalink" aria-hidden="true" data-description="Figure 7"><a tabindex="-1" href="#fig-vpd-chart" title="Copy heading and permalink for Figure 7" aria-label="Copy heading and permalink for Figure 7">🔗</a></div></figcaption>
+</figure>
+</div>
+<article class="task exercise-like" id="ex-hw1-vpd-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hw1-vpd-a-1-1">From the table, VPD is a function of two variables, <span class="process-math">\(T\)</span> and <span class="process-math">\(RH\text{.}\)</span> What do these variables <span class="process-math">\(T\)</span> and <span class="process-math">\(RH\)</span> represent? What are the units on these input variables?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-a-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-vpd-a-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-vpd-a-2-1">
+<span class="process-math">\(T\)</span> is the environmental temperature (measured in <span class="process-math">\(^\circ\text{F}\)</span>) and <span class="process-math">\(RH\)</span> is the relative humidity (measured as a percent).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-a-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 5.a.1"><a tabindex="-1" href="#ex-hw1-vpd-a-2" title="Copy heading and permalink for Answer 5.a.1" aria-label="Copy heading and permalink for Answer 5.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.a"><a tabindex="-1" href="#ex-hw1-vpd-a" title="Copy heading and permalink for Task 5.a" aria-label="Copy heading and permalink for Task 5.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-vpd-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hw1-vpd-b-1-1">According to <a class="external" href="https://ilovegrowingmarijuana.com" target="_blank">https://ilovegrowingmarijuana.com</a>, the recommended VPD for the early flowering stage of your cannabis plants is between 0.64 and 1.06. If your greenhouse maintains a temperature of <span class="process-math">\(64^\circ\text{F}\)</span> and a relative humidity of 34%, would your young, early flowering cannabis plants thrive? Explain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-b-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-vpd-b-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-vpd-b-2-1">Yes. <span class="process-math">\(\text{VPD}(64^\circ\text{F}, 0.34) = 0.9\text{,}\)</span> which is in this recommended range.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-b-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 5.b.1"><a tabindex="-1" href="#ex-hw1-vpd-b-2" title="Copy heading and permalink for Answer 5.b.1" aria-label="Copy heading and permalink for Answer 5.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.b"><a tabindex="-1" href="#ex-hw1-vpd-b" title="Copy heading and permalink for Task 5.b" aria-label="Copy heading and permalink for Task 5.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-vpd-c"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hw1-vpd-c-1-1">The recommended VPD for the late flowering stage of your cannabis plants is 0.95 to 1.34. If your greenhouse maintains a temperature of <span class="process-math">\(64^\circ\text{F}\)</span> and a relative humidity of 34%, would your older, late flowering cannabis plants thrive? Explain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-c-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-vpd-c-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-vpd-c-2-1">No. <span class="process-math">\(\text{VPD}(64^\circ\text{F}, 0.34) = 0.9\text{,}\)</span> which is not in this recommended range.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-c-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 5.c.1"><a tabindex="-1" href="#ex-hw1-vpd-c-2" title="Copy heading and permalink for Answer 5.c.1" aria-label="Copy heading and permalink for Answer 5.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.c"><a tabindex="-1" href="#ex-hw1-vpd-c" title="Copy heading and permalink for Task 5.c" aria-label="Copy heading and permalink for Task 5.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-vpd-d"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-hw1-vpd-d-1-1">Is <span class="process-math">\(\text{VPD}\)</span> increasing or decreasing when <span class="process-math">\(T\)</span> is held constant?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-d-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-vpd-d-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-vpd-d-2-1">
+<span class="process-math">\(\text{VPD}\)</span> is decreasing as <span class="process-math">\(RH\)</span> increases (note: the original key stated increasing in variable <span class="process-math">\(RH\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-d-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 5.d.1"><a tabindex="-1" href="#ex-hw1-vpd-d-2" title="Copy heading and permalink for Answer 5.d.1" aria-label="Copy heading and permalink for Answer 5.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.d"><a tabindex="-1" href="#ex-hw1-vpd-d" title="Copy heading and permalink for Task 5.d" aria-label="Copy heading and permalink for Task 5.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-vpd-e"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="ex-hw1-vpd-e-1-1">Is <span class="process-math">\(\text{VPD}\)</span> increasing or decreasing when <span class="process-math">\(RH\)</span> is held constant at <span class="process-math">\(40\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-e-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-vpd-e-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-vpd-e-2-1">
+<span class="process-math">\(\text{VPD}\)</span> is increasing in variable <span class="process-math">\(T\)</span> when <span class="process-math">\(RH = 40\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-e-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 5.e.1"><a tabindex="-1" href="#ex-hw1-vpd-e-2" title="Copy heading and permalink for Answer 5.e.1" aria-label="Copy heading and permalink for Answer 5.e.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.e"><a tabindex="-1" href="#ex-hw1-vpd-e" title="Copy heading and permalink for Task 5.e" aria-label="Copy heading and permalink for Task 5.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-vpd-f"><h4 class="heading"><span class="codenumber">(f)</span></h4>
+<div class="para logical" id="ex-hw1-vpd-f-1-1">
+<div class="para">The formula</div>
+<div class="displaymath process-math" id="ex-hw1-vpd-f-1-1-1">
+\begin{equation*}
+\text{VPD}(T, RH) = 0.611 e^{\left( \frac{17.5 T}{T + 241} \right)} \left( 1 - \frac{RH}{100} \right)
+\end{equation*}
+</div>
+<div class="para">is an algebraic expression for VPD (with <span class="process-math">\(T\)</span> in degrees <em class="emphasis">Celsius</em>). Is it possible to uniquely determine the relative humidity, <span class="process-math">\(RH\text{,}\)</span> knowing the <span class="process-math">\(\text{VPD}\)</span> and the temperature <span class="process-math">\(T\)</span> (in degrees <em class="emphasis">Celsius</em>)? If so, algebraically describe such a function <span class="process-math">\(\displaystyle RH(\text{VPD}, T)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-f-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-vpd-f-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para logical" id="ex-hw1-vpd-f-2-1">
+<div class="para">Yes, it is possible. First, note that</div>
+<div class="displaymath process-math" id="ex-hw1-vpd-f-2-1-1">
+\begin{equation*}
+\frac{\text{VPD} \cdot e^{\left( \frac{-17.5 T}{T + 241} \right)}}{0.611} = 1 - \frac{RH}{100}.
+\end{equation*}
+</div>
+<div class="para">From here, we isolate <span class="process-math">\(RH\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-hw1-vpd-f-2-1-3">
+\begin{equation*}
+RH = 100 - \frac{\text{VPD} \cdot e^{\left( \frac{-17.5 T}{T + 241} \right)}}{0.00611}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-vpd-f-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 5.f.1"><a tabindex="-1" href="#ex-hw1-vpd-f-2" title="Copy heading and permalink for Answer 5.f.1" aria-label="Copy heading and permalink for Answer 5.f.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.f"><a tabindex="-1" href="#ex-hw1-vpd-f" title="Copy heading and permalink for Task 5.f" aria-label="Copy heading and permalink for Task 5.f">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 5"><a tabindex="-1" href="#ex-hw1-vpd" title="Copy heading and permalink for Worksheet Exercise 5" aria-label="Copy heading and permalink for Worksheet Exercise 5">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-hw1-850mb-heights"><h3 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="ex-hw1-850mb-heights-1">
+<div class="para" id="ex-hw1-850mb-heights-1-1">The air pressure, <span class="process-math">\(p\text{,}\)</span> everywhere on the map below is 850 millibars. The contours represent the height <span class="process-math">\(H\text{,}\)</span> in meters, of the altitude where the air pressure is 850 mb. For the heights of each 850 mb contour the last digit, 0 (zero), is omitted from the chart. Adding a zero to the end of the four digit height value reveals the actual height in meters. Suppose that <span class="process-math">\((x, y)\)</span> is a location where <span class="process-math">\(x\)</span> represents the longitude (measured in degrees east of the prime meridian) and <span class="process-math">\(y\)</span> represents the latitude (measured in degrees north of the equator). Saint Cloud is located at roughly <span class="process-math">\((265.84^\circ, 45.56^\circ)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850mb-heights-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-850-heights"><div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;"><img src="external/850_heights.jpg" class="contained" alt="Upper-air 850 mb geopotential height contour map centered over North America"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>850 mb geopotential height contour map over North America.<div class="autopermalink" aria-hidden="true" data-description="Figure 8"><a tabindex="-1" href="#fig-850-heights" title="Copy heading and permalink for Figure 8" aria-label="Copy heading and permalink for Figure 8">🔗</a></div></figcaption>
+</figure>
+</div>
+<article class="task exercise-like" id="ex-hw1-850-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hw1-850-a-1-1">Estimate both <span class="process-math">\(p(265.84, 45.56)\)</span> and <span class="process-math">\(H(265.84, 45.56)\text{.}\)</span> Be sure to include units with your responses.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-a-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-850-a-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-850-a-2-1">
+<span class="process-math">\(p(265.84, 45.56) = 850\text{ mb}\text{.}\)</span> This is because the pressure everywhere on this map is 850 mb. On the other hand, <span class="process-math">\(H(265.84, 45.56) \approx 1390\text{ meters}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-a-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 6.a.1"><a tabindex="-1" href="#ex-hw1-850-a-2" title="Copy heading and permalink for Answer 6.a.1" aria-label="Copy heading and permalink for Answer 6.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.a"><a tabindex="-1" href="#ex-hw1-850-a" title="Copy heading and permalink for Task 6.a" aria-label="Copy heading and permalink for Task 6.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-850-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hw1-850-b-1-1">There are a few locations in Saskatchewan for which the 850 mb pressures occur at heights below 1230 meters. Give one of these locations. That is, determine a value of <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> so that <span class="process-math">\(H(x, y) \leq 123\text{.}\)</span> Your answer will not be unique.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-b-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-850-b-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-850-b-2-1">The city of Moose Jaw in Saskatchewan seems like a location in the center of the 123 contour. So <span class="process-math">\(x = 254.5\)</span> and <span class="process-math">\(y = 50.4\)</span> (or anything close to that) would be a reasonable answer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-b-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 6.b.1"><a tabindex="-1" href="#ex-hw1-850-b-2" title="Copy heading and permalink for Answer 6.b.1" aria-label="Copy heading and permalink for Answer 6.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.b"><a tabindex="-1" href="#ex-hw1-850-b" title="Copy heading and permalink for Task 6.b" aria-label="Copy heading and permalink for Task 6.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-850-c"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hw1-850-c-1-1">What label might occur over Moose Jaw on a surface map? Why?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-c-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-850-c-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-850-c-2-1">An “L” for LOW would be an appropriate label as this is roughly the center of a low pressure system. There is a stronger low off the west coast of Canada.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-c-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 6.c.1"><a tabindex="-1" href="#ex-hw1-850-c-2" title="Copy heading and permalink for Answer 6.c.1" aria-label="Copy heading and permalink for Answer 6.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.c"><a tabindex="-1" href="#ex-hw1-850-c" title="Copy heading and permalink for Task 6.c" aria-label="Copy heading and permalink for Task 6.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-850-d"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-hw1-850-d-1-1">Define a function <span class="process-math">\(f(y) = H(265.84, y)\)</span> on the domain <span class="process-math">\([40, 50]\text{.}\)</span> Is <span class="process-math">\(f\)</span> increasing, decreasing, or neither? Explain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-d-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-850-d-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-850-d-2-1">Decreasing. As one moves north, the height at which the pressure is 850 mb decreases (from about 1410 meters to about 1380 meters).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-d-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 6.d.1"><a tabindex="-1" href="#ex-hw1-850-d-2" title="Copy heading and permalink for Answer 6.d.1" aria-label="Copy heading and permalink for Answer 6.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.d"><a tabindex="-1" href="#ex-hw1-850-d" title="Copy heading and permalink for Task 6.d" aria-label="Copy heading and permalink for Task 6.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-850-e"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="ex-hw1-850-e-1-1">Define <span class="process-math">\(g(x) = H(x, 45.56)\)</span> on the domain <span class="process-math">\([250, 260]\text{.}\)</span> Is <span class="process-math">\(g\)</span> increasing, decreasing, or neither? Explain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-e-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-850-e-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-850-e-2-1">Increasing. As one moves west to east (from Dakota to Wisconsin) the height at which pressure is 850 mb generally increases.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-850-e-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 6.e.1"><a tabindex="-1" href="#ex-hw1-850-e-2" title="Copy heading and permalink for Answer 6.e.1" aria-label="Copy heading and permalink for Answer 6.e.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.e"><a tabindex="-1" href="#ex-hw1-850-e" title="Copy heading and permalink for Task 6.e" aria-label="Copy heading and permalink for Task 6.e">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 6"><a tabindex="-1" href="#ex-hw1-850mb-heights" title="Copy heading and permalink for Worksheet Exercise 6" aria-label="Copy heading and permalink for Worksheet Exercise 6">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-hw1-potential-temp"><h3 class="heading"><span class="codenumber">7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="ex-hw1-potential-temp-1">
+<div class="para logical" id="ex-hw1-potential-temp-1-1">
+<div class="para">The <dfn class="terminology">potential temperature</dfn> <span class="process-math">\(\theta\)</span> of a parcel of air at pressure <span class="process-math">\(P\)</span> (in mb) is the temperature that the air parcel would attain if adiabatically brought to a standard reference pressure such as <span class="process-math">\(P_0 = 1000\text{ mb}\text{.}\)</span> Assuming the air is an ideal gas, if <span class="process-math">\(T\)</span> is the current absolute temperature of the air parcel (in Kelvin), then</div>
+<div class="displaymath process-math" id="ex-hw1-potential-temp-1-1-6">
+\begin{equation*}
+\theta(T, P) = T \left( \frac{1000}{P} \right)^{0.286}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-potential-temp-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-hw1-theta-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hw1-theta-a-1-1">Suppose the surface (<span class="process-math">\(P = 1000\text{ mb}\)</span>) temperature of an air parcel is <span class="process-math">\(15^\circ\text{C}\text{.}\)</span> What is the potential temperature <span class="process-math">\(\theta\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-theta-a-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-theta-a-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para logical" id="ex-hw1-theta-a-2-1">
+<div class="para">The temperature in Kelvin is <span class="process-math">\(288\text{ K}\text{.}\)</span> So,</div>
+<div class="displaymath process-math" id="ex-hw1-theta-a-2-1-2">
+\begin{equation*}
+\theta(288, 1000) = 288 \left( \frac{1000\text{ mb}}{1000\text{ mb}} \right)^{0.286} = 288\text{ K}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-theta-a-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 7.a.1"><a tabindex="-1" href="#ex-hw1-theta-a-2" title="Copy heading and permalink for Answer 7.a.1" aria-label="Copy heading and permalink for Answer 7.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.a"><a tabindex="-1" href="#ex-hw1-theta-a" title="Copy heading and permalink for Task 7.a" aria-label="Copy heading and permalink for Task 7.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-theta-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hw1-theta-b-1-1">Now suppose the air parcel is moved upward adiabatically to a height where <span class="process-math">\(P = 800\text{ mb}\text{,}\)</span> so the temperature falls to <span class="process-math">\(-3^\circ\text{C}\text{.}\)</span> What is the potential temperature <span class="process-math">\(\theta\)</span> of this air parcel?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-theta-b-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-theta-b-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para logical" id="ex-hw1-theta-b-2-1">
+<div class="para">The temperature in Kelvin is now <span class="process-math">\(270\text{ K}\text{.}\)</span> So</div>
+<div class="displaymath process-math" id="ex-hw1-theta-b-2-1-2">
+\begin{equation*}
+\theta(270, 800) = 270 \left( \frac{1000\text{ mb}}{800\text{ mb}} \right)^{0.286} \approx 288\text{ K}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-theta-b-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 7.b.1"><a tabindex="-1" href="#ex-hw1-theta-b-2" title="Copy heading and permalink for Answer 7.b.1" aria-label="Copy heading and permalink for Answer 7.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.b"><a tabindex="-1" href="#ex-hw1-theta-b" title="Copy heading and permalink for Task 7.b" aria-label="Copy heading and permalink for Task 7.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-theta-c"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hw1-theta-c-1-1">The air parcel is moved upward again adiabatically to a height where <span class="process-math">\(P = 600\text{ mb}\)</span> and the temperature is even cooler at <span class="process-math">\(-24^\circ\text{C}\text{.}\)</span> What is the potential temperature <span class="process-math">\(\theta\)</span> of this air parcel at this height?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-theta-c-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-theta-c-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para logical" id="ex-hw1-theta-c-2-1">
+<div class="para">The temperature in Kelvin is now <span class="process-math">\(249\text{ K}\text{.}\)</span> So</div>
+<div class="displaymath process-math" id="ex-hw1-theta-c-2-1-2">
+\begin{equation*}
+\theta(249, 600) = 249 \left( \frac{1000\text{ mb}}{600\text{ mb}} \right)^{0.286} \approx 288\text{ K}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-theta-c-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 7.c.1"><a tabindex="-1" href="#ex-hw1-theta-c-2" title="Copy heading and permalink for Answer 7.c.1" aria-label="Copy heading and permalink for Answer 7.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.c"><a tabindex="-1" href="#ex-hw1-theta-c" title="Copy heading and permalink for Task 7.c" aria-label="Copy heading and permalink for Task 7.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-theta-d"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-hw1-theta-d-1-1">If we assume the pattern seen in (b) and (c) continues, then we have stumbled upon an interesting fact — air parcels that are lifted adiabatically maintain constant potential temperature <span class="process-math">\(\theta\text{.}\)</span> That is, potential temperature is conserved! Given this, what will happen if the <em class="emphasis">environmental potential temperature</em> <span class="process-math">\(\theta_e\)</span> decreases with height? Will the air parcel continue accelerating upward? That is, do we have a stable situation or an unstable one?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-theta-d-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-theta-d-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-theta-d-2-1">Let’s call the potential temperature of the air parcel <span class="process-math">\(\theta(T, P)\)</span> and the potential temperature of the environment <span class="process-math">\(\theta_e(T, P)\text{.}\)</span> Since the potential temperature of the air parcel remains constant, we have <span class="process-math">\(\theta_e(T, P) &lt; \theta(T, P)\text{.}\)</span> Since pressure <span class="process-math">\(P\)</span> is the same at this new height, the equation <span class="process-math">\(\displaystyle \theta(T, P) = T \left( \frac{1000}{P} \right)^{0.286}\)</span> tells us that <span class="process-math">\(T_e &lt; T\text{.}\)</span> But if the temperature of the air parcel is warmer than the environment, we can expect the air parcel to continue to rise. That is, we have vertical instability.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-theta-d-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 7.d.1"><a tabindex="-1" href="#ex-hw1-theta-d-2" title="Copy heading and permalink for Answer 7.d.1" aria-label="Copy heading and permalink for Answer 7.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.d"><a tabindex="-1" href="#ex-hw1-theta-d" title="Copy heading and permalink for Task 7.d" aria-label="Copy heading and permalink for Task 7.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 7"><a tabindex="-1" href="#ex-hw1-potential-temp" title="Copy heading and permalink for Worksheet Exercise 7" aria-label="Copy heading and permalink for Worksheet Exercise 7">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-hw1-soil-temp"><h3 class="heading"><span class="codenumber">8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="ex-hw1-soil-temp-1">
+<div class="para logical" id="ex-hw1-soil-temp-1-1">
+<div class="para">There are several ways to model temperature below Earth’s surface. One such model is a function <span class="process-math">\(w\)</span> of the depth <span class="process-math">\(x\)</span> beneath the surface and the time <span class="process-math">\(t\)</span> of the year. If we measure <span class="process-math">\(x\)</span> in feet and <span class="process-math">\(t\)</span> as the number of days elapsed from the expected date of the yearly highest surface temperature, we can model the variation in temperature (in degrees Centigrade) with the function</div>
+<div class="displaymath process-math" id="ex-hw1-soil-temp-1-1-6">
+\begin{equation*}
+w(t, x) = \cos\left(1.7 \times 10^{-2} t - 0.2 x\right) e^{-0.2 x}.
+\end{equation*}
+</div>
+<div class="para">The temperature at <span class="process-math">\(0\)</span> feet is scaled to vary from <span class="process-math">\(+1\)</span> to <span class="process-math">\(-1\)</span> over the course of one year, so that the variation at <span class="process-math">\(x\)</span> feet can be interpreted as a fraction of the variation at the surface.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-temp-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-hw1-soil-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hw1-soil-a-1-1">Plot the function of one variable <span class="process-math">\(w(t, 0)\)</span> for <span class="process-math">\(0 \leq t \leq 365\)</span> and give an interpretation (in a sentence or two) of what this represents. Feel free to utilize technology such as that found at <a class="external" href="https://wolframalpha.com" target="_blank">wolframalpha.com</a> or <a class="external" href="https://geogebra.org" target="_blank">GeoGebra.org</a> to complete this task.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-a-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-soil-a-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-soil-a-2-1">Below is the plot of <span class="process-math">\(w(t, 0)\)</span> for <span class="process-math">\(0 \leq t \leq 365\text{.}\)</span> This represents the temperature at 0 feet throughout one year (where scaling is used so that <span class="process-math">\(-1\)</span> is the minimum and <span class="process-math">\(+1\)</span> is the maximum). The horizontal axis is time (in days) and the vertical axis is scaled temperature <span class="process-math">\(w\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-a-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-soil-temp-a"><div class="image-box" style="width: 45%; margin-left: 27.5%; margin-right: 27.5%;"><img src="external/soiltempanswerA.jpg" class="contained" alt="Graph of w(t, 0) showing a cosine wave oscillating between 1 and -1 over 365 days"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Plot of <span class="process-math">\(w(t, 0)\)</span> over one year (<span class="process-math">\(0 \leq t \leq 365\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Figure 9"><a tabindex="-1" href="#fig-soil-temp-a" title="Copy heading and permalink for Figure 9" aria-label="Copy heading and permalink for Figure 9">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Answer 8.a.1"><a tabindex="-1" href="#ex-hw1-soil-a-2" title="Copy heading and permalink for Answer 8.a.1" aria-label="Copy heading and permalink for Answer 8.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.a"><a tabindex="-1" href="#ex-hw1-soil-a" title="Copy heading and permalink for Task 8.a" aria-label="Copy heading and permalink for Task 8.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-soil-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hw1-soil-b-1-1">Plot <span class="process-math">\(w(t, 5)\text{.}\)</span> What is the (approximate) amplitude of this function? Interpret the meaning of this amplitude. <em class="emphasis">Hint:</em> Compare your graph to that in (a).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-b-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-soil-b-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-soil-b-2-1">Below is a plot of <span class="process-math">\(w(t, 5)\text{.}\)</span> The amplitude is approximately <span class="process-math">\(0.4\text{.}\)</span> It tells us that 5 feet below the surface of the earth, the difference between high and low temperatures over the course of the year is only 40% of what the difference is on the surface.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-b-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-soil-temp-b"><div class="image-box" style="width: 45%; margin-left: 27.5%; margin-right: 27.5%;"><img src="external/soiltempanswerB.jpg" class="contained" alt="Graph of w(t, 5) showing a damped, phase-shifted cosine wave with amplitude near 0.4"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Plot of <span class="process-math">\(w(t, 5)\)</span> over one year.<div class="autopermalink" aria-hidden="true" data-description="Figure 10"><a tabindex="-1" href="#fig-soil-temp-b" title="Copy heading and permalink for Figure 10" aria-label="Copy heading and permalink for Figure 10">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Answer 8.b.1"><a tabindex="-1" href="#ex-hw1-soil-b-2" title="Copy heading and permalink for Answer 8.b.1" aria-label="Copy heading and permalink for Answer 8.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.b"><a tabindex="-1" href="#ex-hw1-soil-b" title="Copy heading and permalink for Task 8.b" aria-label="Copy heading and permalink for Task 8.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-soil-c"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hw1-soil-c-1-1">Plot the functions <span class="process-math">\(w(t, 15)\)</span> and <span class="process-math">\(w(t, 0)\)</span> together for <span class="process-math">\(0 \leq t \leq 365\text{.}\)</span> What can you reasonably infer from this information? That is, how can you take advantage of this phenomena?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-c-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-soil-c-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-soil-c-2-1">We can infer that the variation in temperature 15 feet below the surface is significantly less than the variation at the surface. In addition, that temperature is out of phase (it is warmer in winter and colder in summer). Thus using it to store items that require relatively constant temperature (such as wine) works well.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-c-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-soil-temp-c"><div class="image-box" style="width: 45%; margin-left: 27.5%; margin-right: 27.5%;"><img src="external/soiltempanswerC.jpg" class="contained" alt="Graph comparing surface temperature w(t, 0) with nearly flat, inverted curve w(t, 15)"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">11<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Combined plot of <span class="process-math">\(w(t, 0)\)</span> and <span class="process-math">\(w(t, 15)\)</span> over one year.<div class="autopermalink" aria-hidden="true" data-description="Figure 11"><a tabindex="-1" href="#fig-soil-temp-c" title="Copy heading and permalink for Figure 11" aria-label="Copy heading and permalink for Figure 11">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Answer 8.c.1"><a tabindex="-1" href="#ex-hw1-soil-c-2" title="Copy heading and permalink for Answer 8.c.1" aria-label="Copy heading and permalink for Answer 8.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.c"><a tabindex="-1" href="#ex-hw1-soil-c" title="Copy heading and permalink for Task 8.c" aria-label="Copy heading and permalink for Task 8.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-soil-d"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-hw1-soil-d-1-1">Why is <span class="process-math">\(w(0, 0) = 1\)</span> in this model?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-d-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-soil-d-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-soil-d-2-1">
+<span class="process-math">\(w(0, 0) = 1\)</span> in this model because this is the temperature at the surface at time 0 days from the expected date of the yearly highest surface temperature. This highest surface temperature is scaled to <span class="process-math">\(1.0\)</span> (100%).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-d-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 8.d.1"><a tabindex="-1" href="#ex-hw1-soil-d-2" title="Copy heading and permalink for Answer 8.d.1" aria-label="Copy heading and permalink for Answer 8.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.d"><a tabindex="-1" href="#ex-hw1-soil-d" title="Copy heading and permalink for Task 8.d" aria-label="Copy heading and permalink for Task 8.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-soil-e"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="ex-hw1-soil-e-1-1">Plot <span class="process-math">\(w(0, x)\)</span> for <span class="process-math">\(0 \leq x \leq 25\text{.}\)</span> What do you infer from this?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-e-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hw1-soil-e-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-soil-e-2-1">The graph of <span class="process-math">\(w(0, x)\)</span> (shown below) tells us the temperature at <span class="process-math">\(x\)</span> feet below the surface on the expected date of the yearly highest surface temperature. It tells us that at about 10–15 feet, the temperature of the ground is out of phase with that on the surface. It also tells us that 8 or more feet below ground the temperature is fairly stable (near 0, the yearly midpoint temperature at the surface).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-e-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-soil-temp-d"><div class="image-box" style="width: 45%; margin-left: 27.5%; margin-right: 27.5%;"><img src="external/soiltempanswerD.jpg" class="contained" alt="Graph of w(0, x) showing damped oscillation with depth x from 0 to 25 feet"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">12<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Plot of <span class="process-math">\(w(0, x)\)</span> across depths <span class="process-math">\(0 \leq x \leq 25\)</span> feet.<div class="autopermalink" aria-hidden="true" data-description="Figure 12"><a tabindex="-1" href="#fig-soil-temp-d" title="Copy heading and permalink for Figure 12" aria-label="Copy heading and permalink for Figure 12">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Answer 8.e.1"><a tabindex="-1" href="#ex-hw1-soil-e-2" title="Copy heading and permalink for Answer 8.e.1" aria-label="Copy heading and permalink for Answer 8.e.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.e"><a tabindex="-1" href="#ex-hw1-soil-e" title="Copy heading and permalink for Task 8.e" aria-label="Copy heading and permalink for Task 8.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hw1-soil-f"><h4 class="heading"><span class="codenumber">(f)</span></h4>
+<div class="para" id="ex-hw1-soil-f-1-1">A contour map for <span class="process-math">\(w = -0.5\)</span> is shown below. In words, what do ordered pairs on this contour represent?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-f-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like" id="fig-soil-temp-contour"><div class="image-box" style="width: 75%; margin-left: 12.5%; margin-right: 12.5%;"><img src="external/SoilTempDepth2.jpg" class="contained" alt="Contour map showing combinations of day t and depth x where scaled temperature w equals -0.5"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">13<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Contour curve where <span class="process-math">\(w(t, x) = -0.5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 13"><a tabindex="-1" href="#fig-soil-temp-contour" title="Copy heading and permalink for Figure 13" aria-label="Copy heading and permalink for Figure 13">🔗</a></div></figcaption>
+</figure><div class="solutions">
+<details id="ex-hw1-soil-f-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-hw1-soil-f-2-1">Ordered pairs on this contour represent times (in days) and feet below the surface (in feet) at which the temperature is 25% of the way from the minimum to the maximum expected surface temperature. If the surface temperatures are scaled between <span class="process-math">\(-1\)</span> and <span class="process-math">\(1\text{,}\)</span> this is the (day, feet) combination at which the scaled temperature is <span class="process-math">\(-0.5\)</span> (closer to the minimum than the maximum).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-soil-f-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 8.f.1"><a tabindex="-1" href="#ex-hw1-soil-f-2" title="Copy heading and permalink for Answer 8.f.1" aria-label="Copy heading and permalink for Answer 8.f.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.f"><a tabindex="-1" href="#ex-hw1-soil-f" title="Copy heading and permalink for Task 8.f" aria-label="Copy heading and permalink for Task 8.f">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 8"><a tabindex="-1" href="#ex-hw1-soil-temp" title="Copy heading and permalink for Worksheet Exercise 8" aria-label="Copy heading and permalink for Worksheet Exercise 8">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-hw1-surveying-equipment"><h3 class="heading"><span class="codenumber">9<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ex-hw1-surveying-equipment-1-1">A certain piece of electronic surveying equipment is designed to operate in temperatures ranging from <span class="process-math">\(0^\circ\text{C}\)</span> to <span class="process-math">\(30^\circ\text{C}\text{.}\)</span> Its performance index, <span class="process-math">\(p(t, h)\text{,}\)</span> measured on a scale from 0 to 1, depends on both the temperature <span class="process-math">\(t\)</span> and the humidity <span class="process-math">\(h\)</span> of its surrounding environment. Values of the function <span class="process-math">\(p = f(t, h)\)</span> are given in the following table. (The higher the value of <span class="process-math">\(p\text{,}\)</span> the better the performance.) Sketch a graph of <span class="process-math">\(p(20, h)\)</span> and explain its meaning.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hw1-surveying-equipment-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like" id="fig-performance-index"><div class="image-box" style="width: 65%; margin-left: 17.5%; margin-right: 17.5%;"><img src="external/performanceindex1.jpg" class="contained" alt="Table of performance index values p(t, h) for temperatures 0 to 30 degrees Celsius and varying humidity levels"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">14<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Performance index <span class="process-math">\(p = f(t, h)\)</span> table across temperature <span class="process-math">\(t\)</span> and humidity <span class="process-math">\(h\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 14"><a tabindex="-1" href="#fig-performance-index" title="Copy heading and permalink for Figure 14" aria-label="Copy heading and permalink for Figure 14">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 9"><a tabindex="-1" href="#ex-hw1-surveying-equipment" title="Copy heading and permalink for Worksheet Exercise 9" aria-label="Copy heading and permalink for Worksheet Exercise 9">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercises"><a tabindex="-1" href="#exercises-ahs275-hw1" title="Copy heading and permalink for Exercises" aria-label="Copy heading and permalink for Exercises">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Worksheet: Homework 1"><a tabindex="-1" href="#ch-written-homework-2" title="Copy heading and permalink for Worksheet: Homework 1" aria-label="Copy heading and permalink for Worksheet: Homework 1">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="ch-written-homework.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><span class="next-button button disabled"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></span>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>
