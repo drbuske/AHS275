@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+
+
 <worksheet xml:id="ws-ahs275-hw3" xmlns:xi="http://w3.org">
   <title>Homework 3</title>
 
@@ -83,43 +85,43 @@
     </figure>
   </introduction>
 
-  <task xml:id="ex-ch3-basic-a" workspace="0.1in">
+  <task xml:id="ex-ch3-basic-a" workspace="0.05in">
     <statement>
       <p>Use the contour map to estimate the <m>500\text{ mb}</m> height at each of the three cities (include units): <m>Z(266^\circ, 46^\circ)</m> at St. Cloud, <m>Z(264^\circ, 41^\circ)</m> at Omaha, and <m>Z(255^\circ, 40^\circ)</m> at Denver.</p>
     </statement>
-    <answer>
+    <!-- <answer>
       <p>Reading the contour values at each city:</p>
       <ul>
         <li><p><strong>St. Cloud:</strong> <m>Z(266^\circ, 46^\circ) \approx 5650\text{ m}</m> (just above the <m>5640\text{ m}</m> contour).</p></li>
         <li><p><strong>Omaha:</strong> <m>Z(264^\circ, 41^\circ) \approx 5720\text{ m}</m> (about one-third of the way from the <m>5700\text{ m}</m> contour toward the <m>5760\text{ m}</m> contour).</p></li>
         <li><p><strong>Denver:</strong> <m>Z(255^\circ, 40^\circ) \approx 5730\text{ m}</m> (halfway between the <m>5700\text{ m}</m> and <m>5760\text{ m}</m> contours).</p></li>
       </ul>
-    </answer>
+    </answer> -->
   </task>
 
-  <task xml:id="ex-ch3-basic-b" workspace="0.15in">
+  <task xml:id="ex-ch3-basic-b" workspace="0.05in">
     <statement>
       <p>Consider the one-variable function <m>f(\varphi) = Z(266^\circ, \varphi)</m> obtained by fixing longitude at St. Cloud (<m>\lambda = 266^\circ\text{E}</m>) and moving northward from <m>\varphi = 30^\circ\text{N}</m> to <m>\varphi = 55^\circ\text{N}</m>. Is <m>f(\varphi)</m> increasing, decreasing, or neither? Explain what this means physically about the <m>500\text{ mb}</m> surface.</p>
     </statement>
-    <answer>
+    <!-- <answer>
       <p><strong>Decreasing.</strong> As you move north along <m>\lambda = 266^\circ\text{E}</m>, the contour values drop steadily from <m>5880\text{ m}</m> to <m>5520\text{ m}</m>. Physically, this means the <m>500\text{ mb}</m> pressure surface slopes downward toward the North Pole (because colder northern air is denser and more compressed).</p>
-    </answer>
+    </answer> -->
   </task>
 
   <task xml:id="ex-ch3-basic-c" workspace="0.25in">
     <statement>
       <p>Now fix latitude at <m>\varphi = 45^\circ\text{N}</m> and consider <m>g(\lambda) = Z(\lambda, 45^\circ)</m> as you move eastward from <m>\lambda = 260^\circ\text{E}</m> to <m>\lambda = 280^\circ\text{E}</m>. Is <m>g(\lambda)</m> increasing or decreasing on this interval? Which synoptic feature (a trough or a ridge) is centered near <m>\lambda = 260^\circ\text{E}</m>?</p>
     </statement>
-    <answer>
+    <!-- <answer>
       <p><strong>Increasing.</strong> Moving east from <m>260^\circ\text{E}</m> to <m>280^\circ\text{E}</m> along <m>45^\circ\text{N}</m>, the height <m>Z</m> rises from roughly <m>5630\text{ m}</m> to <m>5740\text{ m}</m>. The southward dip in the contours centered near <m>\lambda = 260^\circ\text{E}</m> is an upper-level <strong>trough</strong> (an elongated region of lower geopotential heights).</p>
-    </answer>
+    </answer> -->
   </task>
 
   <task xml:id="ex-ch3-basic-d" workspace="0.2in">
     <statement>
       <p>Modeling Earth as a sphere of radius <m>R_E = 6371\text{ km}</m>, suppose a weather balloon (radiosonde) launched from St. Cloud reaches the <m>500\text{ mb}</m> pressure level directly above the city at <m>(\lambda, \varphi) = (266^\circ\text{E}, 46^\circ\text{N})</m>. In mathematical spherical coordinates <m>(\rho, \theta, \phi)</m>, <m>\rho = R_E + Z</m> is the balloon's radial distance from Earth's center, <m>\theta = \lambda</m> is the azimuthal angle, and <m>\phi = 90^\circ - \varphi</m> is the colatitude measured southward from the North Pole. Find the spherical coordinates <m>(\rho, \theta, \phi)</m> of the balloon at the <m>500\text{ mb}</m> level (with <m>\rho</m> in kilometers and angles in degrees).</p>
     </statement>
-    <answer>
+    <!-- <answer>
       <p>Using the <m>500\text{ mb}</m> geopotential height <m>Z \approx 5650\text{ m} = 5.65\text{ km}</m> above St. Cloud from part (a):</p>
       <ul>
         <li><p><m>\rho = 6371\text{ km} + 5.65\text{ km} = 6376.65\text{ km}</m></p></li>
@@ -127,7 +129,7 @@
         <li><p><m>\phi = 90^\circ - 46^\circ = 44^\circ</m></p></li>
       </ul>
       <p>Thus, the balloon's spherical coordinates at the <m>500\text{ mb}</m> surface are <m>(\rho, \theta, \phi) \approx (6376.65\text{ km}, 266^\circ, 44^\circ)</m>.</p>
-    </answer>
+    </answer> -->
   </task>
 </exercise>
 
@@ -185,47 +187,47 @@
     <statement>
       <p>A strong hail core (labeled <em>Storm Cell</em> on the radar display) is detected at polar coordinates <m>(r, \theta) = \left(20\text{ km}, \frac{2\pi}{3}\right)</m>. Convert this location to Cartesian coordinates <m>(x, y)</m> (in kilometers east and north of the radar), and evaluate the surface air pressure <m>P</m> at the storm cell.</p>
     </statement>
-    <answer>
+    <!-- <answer>
       <p>Using <m>x = r\cos\theta</m> and <m>y = r\sin\theta</m> with <m>r = 20\text{ km}</m> and <m>\theta = \frac{2\pi}{3}</m> (<m>120^\circ</m>):</p>
       <md>
         <mrow>x \amp= 20\cos\left(\frac{2\pi}{3}\right) = 20\left(-\frac{1}{2}\right) = -10\text{ km}\text{ (10 km west of the radar)},</mrow>
         <mrow>y \amp= 20\sin\left(\frac{2\pi}{3}\right) = 20\left(\frac{\sqrt{3}}{2}\right) = 10\sqrt{3} \approx 17.32\text{ km}\text{ (17.32 km north of the radar)}.</mrow>
       </md>
       <p>At <m>r = 20\text{ km}</m>, the surface pressure is <me>P(20) = 1012 - \frac{24}{1 + (20/10)^2} = 1012 - \frac{24}{5} = 1007.2\text{ mb}.</me></p>
-    </answer>
+    </answer> -->
   </task>
 
   <task xml:id="ex-ch3-polar-b" workspace="0.25in">
     <statement>
       <p>A surface weather station in Sartell, Minnesota sits at Cartesian coordinates <m>(x, y) = (-24\text{ km}, 18\text{ km})</m> relative to the radar. Find the station's polar distance <m>r</m> (in kilometers) from the center of the low and its angle <m>\theta</m> (in radians, rounded to two decimal places), then calculate the surface pressure <m>P</m> at Sartell.</p>
     </statement>
-    <answer>
+    <!-- <answer>
       <p>Computing the radial distance <m>r = \sqrt{x^2 + y^2}</m>:</p>
       <me>r = \sqrt{(-24)^2 + (18)^2} = \sqrt{576 + 324} = \sqrt{900} = 30\text{ km}.</me>
       <p>Because <m>(-24, 18)</m> lies in Quadrant II (<m>x \lt 0, y \gt 0</m>),</p>
       <me>\theta = \pi + \arctan\left(\frac{18}{-24}\right) = \pi - \arctan(0.75) \approx 3.1416 - 0.6435 \approx 2.50\text{ rad}.</me>
       <p>At <m>r = 30\text{ km}</m>, the surface pressure is <me>P(30) = 1012 - \frac{24}{1 + (30/10)^2} = 1012 - \frac{24}{10} = 1009.6\text{ mb}.</me></p>
-    </answer>
+    </answer> -->
   </task>
 
   <task xml:id="ex-ch3-polar-c" workspace="0.25in">
     <statement>
       <p>Write the equation for <m>P</m> in Cartesian coordinates <m>P(x, y)</m> by substituting <m>r^2 = x^2 + y^2</m>. Explain why the level curves (isobars) <m>P(x, y) = c</m> are circles centered at the origin, and find the exact radius <m>r</m> (in kilometers) of the <m>1004\text{ mb}</m> isobar.</p>
     </statement>
-    <answer>
+    <!-- <answer>
       <p>Substituting <m>r^2 = x^2 + y^2</m> gives <me>P(x, y) = 1012 - \frac{24}{1 + \frac{x^2 + y^2}{100}}.</me></p>
       <p>Setting <m>P(x, y) = c</m> fixes <m>x^2 + y^2</m> equal to a constant, which is the equation of a circle centered at <m>(0, 0)</m>. Setting <m>P(r) = 1004\text{ mb}</m>:</p>
       <me>1004 = 1012 - \frac{24}{1 + (r/10)^2} \implies \frac{24}{1 + (r/10)^2} = 8 \implies 1 + \left(\frac{r}{10}\right)^2 = 3 \implies r = 10\sqrt{2} \approx 14.14\text{ km}.</me>
-    </answer>
+    </answer> -->
   </task>
 
   <task xml:id="ex-ch3-polar-d" workspace="0.25in">
     <statement>
       <p>Describe the shape of the graph <m>z = P(x, y)</m> in <m>3</m>-space (<m>\mathbb{R}^3</m>). Also, notice on the radar map that the <m>1000\text{ mb}</m> isobar (<m>r = 10\text{ km}</m>) and the <m>1007.2\text{ mb}</m> isobar (<m>r = 20\text{ km}</m>) are separated by <m>10\text{ km}</m> with a <m>7.2\text{ mb}</m> pressure jump, whereas the <m>20\text{ km}</m> and <m>30\text{ km}</m> rings have only a <m>2.4\text{ mb}</m> jump. What does this tell you about where the strongest horizontal pressure gradient winds occur?</p>
     </statement>
-    <answer>
+    <!-- <answer>
       <p>In <m>3</m>-space, <m>z = P(x, y)</m> is a <strong>smooth, bowl-shaped (inverted bell) surface</strong> that dips down to a minimum vertex of <m>988\text{ mb}</m> at the center <m>(0, 0)</m> and flattens asymptotically toward a horizontal plane at <m>z = 1012\text{ mb}</m> far from the storm. Because pressure changes most rapidly per kilometer between <m>r = 10\text{ km}</m> and <m>r = 20\text{ km}</m> (tighter isobar spacing per millibar), the <strong>steepest pressure gradient and strongest winds</strong> occur in the inner core ring surrounding the center of the low.</p>
-    </answer>
+    </answer> -->
   </task>
 </exercise>
 
@@ -235,54 +237,137 @@
 <exercise xml:id="ex-ch3-noaa-surface-map-isobars">
   <title>Analyzing Sea-Level Pressure Isobars on a NOAA Surface Weather Map</title>
   <introduction>
-    <p>In operational surface meteorology, the function <m>P(x, y)</m> gives the sea-level atmospheric pressure (in millibars, <m>\text{mb}</m>) at horizontal position <m>(x, y)</m> across North America, where <m>x</m> measures distance eastward (in kilometers) and <m>y</m> measures distance northward (in kilometers) from a chosen reference point. On a NOAA Weather Prediction Center (WPC) surface analysis chart, the level curves <m>P(x, y) = c</m> are called <strong>isobars</strong> and are drawn at standard <m>4\text{ mb}</m> intervals (e.g., <m>992, 996, 1000, 1004, 1008, 1012\text{ mb}</m>).</p>
+    <p>In operational surface meteorology, the function <m>P(x, y)</m> gives the sea-level atmospheric pressure (in millibars, <m>\text{mb}</m>) at horizontal position <m>(x, y)</m> across North America, where <m>x</m> measures distance eastward (in kilometers) and <m>y</m> measures distance northward (in kilometers) from a chosen reference point. On a NOAA Weather Prediction Center (WPC) surface analysis chart, the level curves <m>P(x, y) = c</m> are called <strong>isobars</strong> and are drawn at standard <m>4\text{ mb}</m> intervals (<m>1000, 1004, 1008, 1012, 1016, 1020, 1024\text{ mb}</m>).</p>
 
-    <p>The chart below shows the NOAA WPC surface analysis from the <url href="https://noaa.gov">NOAA WPC Surface Analysis Archive</url> for <c>1800 UTC April 17, 2026</c>, during a spring severe weather outbreak across the Upper Midwest.</p>
+    <p>The chart below shows the NOAA WPC surface analysis for <c>1800Z Friday, April 17, 2026</c>, during a spring severe weather outbreak across the Upper Midwest.</p>
 
     <figure xml:id="fig-ch3-noaa-wpc-sfc-map">
-      <caption>NOAA Weather Prediction Center (WPC) surface analysis showing sea-level pressure isobars (<m>4\text{ mb}</m> contour interval), surface fronts, and high/low pressure centers.</caption>
-      <image source="usfntsfc2026041718.jpg" width="95%">
-        <shortdescription>NOAA Weather Prediction Center surface weather map of the United States showing concentric 4 mb isobars around a deep surface low-pressure system over the Upper Midwest, cold and warm fronts extending from the low center, and high-pressure centers over the western and eastern regions.</shortdescription>
+      <caption>NOAA Weather Prediction Center (WPC) surface analysis for 1800Z April 17, 2026, showing sea-level pressure isobars (<m>4\text{ mb}</m> contour interval), surface fronts, and high/low pressure centers.</caption>
+      <image source="images/usfntsfc2026041718.jpg" width="95%">
+        <shortdescription>NOAA Weather Prediction Center surface weather map for 1800Z April 17, 2026 showing a 999 mb low-pressure center in southeastern Minnesota and northeastern Iowa encircled by a 1000 mb closed isobar, a cold front extending southwest through Iowa, Kansas, and Oklahoma into the Southwest, a warm front extending east across Wisconsin and Michigan, and high-pressure centers of 1028 mb in Utah/Nevada, 1026 mb in Idaho, 1018 mb in the Carolinas, and 1019 mb in Florida.</shortdescription>
       </image>
     </figure>
   </introduction>
 
   <task xml:id="ex-ch3-noaa-a" workspace="0.8in">
     <statement>
-      <p>Locate the primary surface low-pressure center (<c>L</c>) in the Upper Midwest on the NOAA map. What is the lowest central pressure value printed near the <c>L</c>, and what is the value of the innermost closed isobar encircling that low (include units)? In <m>3</m>-space, what geometric feature on the surface <m>z = P(x, y)</m> corresponds to a surface <c>L</c> versus a surface <c>H</c>?</p>
+      <p>Locate the primary surface low-pressure center (<c>L</c>) in eastern Minnesota on the NOAA map. What is the lowest central pressure value printed next to that <c>L</c>, and what is the value of the innermost closed isobar encircling it (include units)? What are the central pressures of the two high-pressure centers (<c>H</c>) in the interior West (Utah/Nevada and Idaho)? In <m>3</m>-space, what geometric feature on the surface <m>z = P(x, y)</m> corresponds to a surface <c>L</c> versus a surface <c>H</c>?</p>
     </statement>
-    <answer>
-      <p>On the <c>18Z April 17, 2026</c> WPC analysis, the primary cyclone center over Minnesota/northern Iowa has a central pressure of approximately <m>990\text{–}992\text{ mb}</m>, encircled by the <m>992\text{ mb}</m> (or <m>996\text{ mb}</m>) innermost closed isobar (verify against the exact chart hour selected).</p>
+    <!-- <answer>
+      <p>From the <c>1800Z April 17, 2026</c> WPC surface chart:</p>
+      <ul>
+        <li><p>The primary Upper Midwest low (<c>L</c>) in eastern Minnesota has a central pressure of <strong><m>999\text{ mb}</m></strong> (with a secondary <m>1000\text{ mb}</m> low center just north in Minnesota), and is encircled by the <strong><m>1000\text{ mb}</m></strong> innermost closed isobar.</p></li>
+        <li><p>The two western high-pressure centers (<c>H</c>) have central pressures of <strong><m>1028\text{ mb}</m></strong> (Utah/Nevada) and <strong><m>1026\text{ mb}</m></strong> (Idaho).</p></li>
+      </ul>
       <p>In <m>3</m>-space (<m>\mathbb{R}^3</m>), the graph <m>z = P(x, y)</m> is a two-dimensional pressure surface where a surface low (<c>L</c>) corresponds to a <strong>local minimum</strong> (a basin or depression) and a surface high (<c>H</c>) corresponds to a <strong>local maximum</strong> (a dome or peak).</p>
-    </answer>
+    </answer> -->
   </task>
 
   <task xml:id="ex-ch3-noaa-b" workspace="0.8in">
     <statement>
-      <p>Locate central Minnesota (near Sartell / St. Cloud) on the map. Identify the two <m>4\text{ mb}</m> isobars immediately bracketing central Minnesota, and estimate <m>P(x_0, y_0)</m> at Sartell (in millibars).</p>
+      <p>Locate central Minnesota and also locate the Texas Panhandle on the map. Estimate the sea-level pressure <m>P(x, y)</m> at both locations (include units), naming the <m>4\text{ mb}</m> isobars that bracket each location.</p>
     </statement>
-    <answer>
-      <p>Central Minnesota sits between the <m>996\text{ mb}</m> and <m>1000\text{ mb}</m> isobars (just north/northwest of the warm front and cyclone center), giving an estimated sea-level pressure of <m>P(x_0, y_0) \approx 997\text{–}998\text{ mb}</m> (note: students can also cross-check the nearby station plot sea-level pressure code—for example, <c>978</c> decodes to <m>997.8\text{ mb}</m>).</p>
-    </answer>
+    <!-- <answer>
+      <p>Estimating from the <m>4\text{ mb}</m> isobars:</p>
+      <ul>
+        <li><p><strong>Central Minnesota:</strong> Sits right along the <m>1000\text{ mb}</m> isobar (between the <m>1000\text{ mb}</m> and <m>1004\text{ mb}</m> contours), giving <m>P \approx 1000\text{–}1001\text{ mb}</m>.</p></li>
+        <li><p><strong>Texas Panhandle:</strong> Sits between the <m>1004\text{ mb}</m> and <m>1008\text{ mb}</m> isobars (just south of the <m>1003\text{ mb}</m> low along the OK/TX border), giving <m>P \approx 1005\text{–}1006\text{ mb}</m>.</p></li>
+      </ul>
+    </answer> -->
   </task>
 
-  <task xml:id="ex-ch3-noaa-c" workspace="0.85in">
+   <task xml:id="ex-ch3-noaa-c" workspace="0.85in">
     <statement>
-      <p>Compare the spacing between adjacent <m>4\text{ mb}</m> isobars in the tight pressure-gradient zone behind the cold front (across the Dakotas, Nebraska, and western Minnesota) with the isobar spacing across the southeastern United States. Where is the surface <m>z = P(x, y)</m> steeper, and how does that relate to surface wind speeds in the two regions?</p>
+      <p>Compare the spacing between adjacent <m>4\text{ mb}</m> isobars across <strong>North Dakota</strong> with the isobar spacing across <strong>Alabama and Georgia</strong>. In which region is the graph of <m>z = P(x, y)</m> steeper, and what does this tell you about surface wind speeds in the two regions?</p>
     </statement>
-    <answer>
-      <p>The <m>4\text{ mb}</m> isobars are packed much more closely together behind the cold front in the Northern/Central Plains than across the southeastern United States (where isobars are widely spaced). Closer contour spacing means the surface <m>z = P(x, y)</m> has a <strong>steeper slope</strong> (a larger horizontal pressure gradient), which drives <strong>much stronger surface winds</strong> in the Plains than in the calm Southeast.</p>
-    </answer>
+    <!-- <answer>
+      <p>The graph of <m>z = P(x, y)</m> is much steeper in <strong>North Dakota</strong>.</p>
+      <p>Across North Dakota, the <m>4\text{ mb}</m> isobars (<m>1004, 1008, 1012, 1016\text{ mb}</m>) are packed closely together behind the cold front, whereas across Alabama and Georgia the isobars are spaced very far apart (sitting on a broad, nearly flat pressure plateau between the <m>1016\text{ mb}</m> isobar and the <m>1018\text{ mb}</m> high). Because closer contour spacing indicates a steeper slope (a larger horizontal pressure gradient), <strong>surface winds are much stronger in North Dakota</strong> than in the calm air over Alabama and Georgia.</p>
+    </answer> -->
   </task>
+
 
   <task xml:id="ex-ch3-noaa-d" workspace="0.85in">
     <statement>
-      <p>Imagine walking along a straight west-to-east line passing directly through the center of the low (<c>L</c>), so latitude <m>y = y_L</m> is held constant. Sketch or describe in words the graph of the one-variable trace function <m>h(x) = P(x, y_L)</m> as <m>x</m> increases from west to east across the cyclone. Notice also how the isobars form sharp kinks (bends) where they cross the cold front—what does that say about the smoothness of the surface <m>z = P(x, y)</m> along a weather front?</p>
+      <p>Imagine traveling along a straight west-to-east line passing directly through the <m>999\text{ mb}</m> low center (<c>L</c>) in eastern Minnesota, so latitude <m>y = y_L</m> is held constant. Describe the behavior of the one-variable trace function <m>h(x) = P(x, y_L)</m> as <m>x</m> increases from west (Idaho/Wyoming) to east (Michigan/New York). </p>
     </statement>
-    <answer>
-      <p>As <m>x</m> increases from west to east across the low at fixed latitude <m>y = y_L</m>, the trace <m>h(x) = P(x, y_L)</m> <strong>decreases</strong> steeply down to a V-shaped or U-shaped minimum at the longitude of the low center (<m>x = x_L</m>), and then <strong>increases</strong> as you move farther east away from the low. Where isobars kink sharply across the cold front, the pressure surface <m>z = P(x, y)</m> forms a sharp <strong>crease (trough line)</strong>—meaning the surface is continuous, but its slope (directional derivative) changes abruptly across the frontal boundary.</p>
-    </answer>
+    <!-- <answer>
+      <p>As <m>x</m> increases from west to east along latitude <m>y = y_L</m>, the trace <m>h(x) = P(x, y_L)</m> starts near <m>1026\text{ mb}</m> in the West, <strong>decreases</strong> steeply across the Plains down to a local minimum of <m>999\text{ mb}</m> at the cyclone center, and then <strong>increases</strong> eastward across Wisconsin, Michigan, and New York toward the <m>1012\text{–}1016\text{ mb}</m> contours. </p>
+    </answer> -->
   </task>
+</exercise>
+
+
+
+
+<exercise xml:id="ex-ch3-potential-temperature-contours">
+  <title>Potential Temperature, Dry Adiabats, and Atmospheric Stability</title>
+  <introduction>
+    <p>The <term>potential temperature</term> <m>\theta</m> (measured in Kelvin, <m>\text{K}</m>) of a parcel of dry air at pressure <m>P</m> (in millibars, <m>\text{mb}</m>) is the temperature that the air parcel would attain if brought adiabatically (with no heat exchange) to a standard reference pressure of <m>P_0 = 1000\text{ mb}</m>. Assuming dry air behaves as an ideal gas, if <m>T</m> is the current absolute temperature of the air parcel (in Kelvin), then <me>\theta(T, P) = T \left( \frac{1000}{P} \right)^{0.286}.</me> (Recall that <m>T(\text{K}) = T(^\circ\text{C}) + 273.15</m>, or <m>T(^\circ\text{C}) + 273</m> to the nearest integer.)</p>
+  </introduction>
+
+  <task xml:id="ex-ch3-theta-a" workspace="0.05in">
+    <statement>
+      <p>Suppose a surface air parcel at <m>P = 1000\text{ mb}</m> has a temperature of <m>15^\circ\text{C}</m>. Compute its potential temperature <m>\theta</m> (in Kelvin).</p>
+    </statement>
+    <!-- <answer>
+      <p>Converting <m>15^\circ\text{C}</m> to Kelvin gives <m>T = 15 + 273 = 288\text{ K}</m> (or <m>288.15\text{ K}</m>). Substituting into the formula:</p>
+      <me>\theta(288, 1000) = 288 \left( \frac{1000\text{ mb}}{1000\text{ mb}} \right)^{0.286} = 288\text{ K}.</me>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-ch3-theta-b" workspace="0.05in">
+    <statement>
+      <p>Now suppose the air parcel is lifted adiabatically to an altitude where <m>P = 800\text{ mb}</m>, causing its temperature to cool to <m>-3^\circ\text{C}</m>. Compute the potential temperature <m>\theta</m> of the air parcel at this level.</p>
+    </statement>
+    <!-- <answer>
+      <p>At <m>-3^\circ\text{C}</m>, the absolute temperature is <m>T = -3 + 273 = 270\text{ K}</m>. Computing <m>\theta</m>:</p>
+      <me>\theta(270, 800) = 270 \left( \frac{1000\text{ mb}}{800\text{ mb}} \right)^{0.286} = 270(1.25)^{0.286} \approx 270(1.0659) \approx 287.8\text{ K} \approx 288\text{ K}.</me>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-ch3-theta-c" workspace="0.05in">
+    <statement>
+      <p>The air parcel is lifted upward again adiabatically to <m>P = 600\text{ mb}</m>, where its temperature drops to <m>-24^\circ\text{C}</m>. Compute the potential temperature <m>\theta</m> of the air parcel at <m>600\text{ mb}</m>.</p>
+    </statement>
+    <!-- <answer>
+      <p>At <m>-24^\circ\text{C}</m>, the absolute temperature is <m>T = -24 + 273 = 249\text{ K}</m>. Computing <m>\theta</m>:</p>
+      <me>\theta(249, 600) = 249 \left( \frac{1000\text{ mb}}{600\text{ mb}} \right)^{0.286} = 249(1.6667)^{0.286} \approx 249(1.1573) \approx 288.2\text{ K} \approx 288\text{ K}.</me>
+    </answer> -->
+  </task>
+
+      <task xml:id="ex-ch3-theta-d">
+    <statement>
+      <p>In the <m>(T, P)</m> plane, the level curves <m>\theta(T, P) = c</m> (for a constant <m>c</m>, such as <m>\theta = 288\text{ K}</m>) correspond to which meteorological curves on a Skew-T log-P diagram, and how does temperature <m>T</m> behave as pressure <m>P</m> decreases upward along a single level curve?</p>
+      <ul marker="">
+  <li><p><m>\square</m> <strong>Dry adiabats</strong>; temperature <m>T</m> <strong>decreases</strong> as pressure <m>P</m> decreases upward.</p></li>
+  <li><p><m>\square</m> <strong>Dry adiabats</strong>; temperature <m>T</m> <strong>increases</strong> as pressure <m>P</m> decreases upward.</p></li>
+  <li><p><m>\square</m> <strong>Isobars</strong>; temperature <m>T</m> remains <strong>constant</strong> as pressure <m>P</m> decreases upward.</p></li>
+  <li><p><m>\square</m> <strong>Isotherms</strong>; temperature <m>T</m> <strong>decreases</strong> as pressure <m>P</m> decreases upward.</p></li>
+</ul>
+
+    </statement>
+    <!-- <answer>
+      <p><strong>Dry adiabats; temperature <m>T</m> decreases as pressure <m>P</m> decreases upward.</strong> Solving <m>T(1000/P)^{0.286} = 288</m> for <m>T</m> gives <m>T = 288(P/1000)^{0.286}</m>, showing that an unsaturated rising parcel cools with decreasing pressure.</p>
+    </answer> -->
+  </task>
+
+  <task xml:id="ex-ch3-theta-e">
+    <statement>
+      <p>Unsaturated air parcels lifted adiabatically conserve potential temperature (<m>\theta_{\text{parcel}}</m> stays constant). Suppose the <em>environmental</em> potential temperature <m>\theta_e(z)</m> <strong>decreases with height</strong> (<m>\frac{d\theta_e}{dz} \lt 0</m>). If a surface parcel is nudged upward to a higher level <m>z_1</m>, what happens to the parcel and what does this indicate about the atmosphere?</p>
+      <ul marker="">
+        <li><p><m>\square</m> At height <m>z_1</m>, <m>\theta_{\text{parcel}} \gt \theta_e</m> implies <m>T_{\text{parcel}} \lt T_e</m>, so the parcel sinks back to the surface (<strong>stable</strong> atmosphere).</p></li>
+        <li><p><m>\square</m> At height <m>z_1</m>, <m>\theta_{\text{parcel}} \lt \theta_e</m> implies <m>T_{\text{parcel}} \lt T_e</m>, so the cooler parcel sinks back down (<strong>stable</strong> atmosphere).</p></li>
+          <li><p><m>\square</m> At height <m>z_1</m>, <m>\theta_{\text{parcel}} \gt \theta_e</m> implies <m>T_{\text{parcel}} \gt T_e</m>, so the warmer parcel accelerates upward (<strong>unstable</strong> atmosphere).</p></li>
+        <li><p><m>\square</m> Because potential temperature is conserved, the parcel always remains in neutral equilibrium regardless of how <m>\theta_e</m> changes with height.</p></li>
+      </ul>
+    </statement>
+    <!-- <answer>
+      <p><strong>At height <m>z_1</m>, <m>\theta_{\text{parcel}} \gt \theta_e</m> implies <m>T_{\text{parcel}} \gt T_e</m>, so the warmer parcel accelerates upward (unstable atmosphere).</strong> Because both the parcel and surrounding air are at the same ambient pressure <m>P(z_1)</m>, dividing <m>\theta_{\text{parcel}}(z_1) \gt \theta_e(z_1)</m> by <m>(1000/P(z_1))^{0.286}</m> shows <m>T_{\text{parcel}}(z_1) \gt T_e(z_1)</m>, producing positive buoyancy.</p>
+    </answer> -->
+  </task>
+
+
 </exercise>
 
 
