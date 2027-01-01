@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="ws-ahs275-hw3" xmlns:xi="http://w3.org">
+  <title>Homework 3</title>
+
+<exercise xml:id="ex-ch3-500mb-contours-basic">
+  <title>Reading a 500 mb Geopotential Height Contour Map</title>
+  <introduction>
+    <p>On an upper-air weather map, the function <m>Z(\lambda, \varphi)</m> gives the altitude (in meters above sea level) where the air pressure is <m>500\text{ mb}</m>. Here, <m>\lambda</m> is east longitude (in degrees east of the Prime Meridian) and <m>\varphi</m> is north latitude (in degrees north of the Equator).</p>
+
+    <p>The contour diagram below shows <m>Z(\lambda, \varphi)</m> over the central United States, with contours drawn every <m>60\text{ meters}</m>. Three cities are plotted on the map: <strong>St. Cloud, MN</strong> at <m>(266^\circ\text{E}, 46^\circ\text{N})</m>, <strong>Omaha, NE</strong> at <m>(264^\circ\text{E}, 41^\circ\text{N})</m>, and <strong>Denver, CO</strong> at <m>(255^\circ\text{E}, 40^\circ\text{N})</m>.</p>
+
+    <figure xml:id="fig-ch3-500mb-labeled-map">
+      <caption>Contour map of <m>500\text{ mb}</m> geopotential height <m>Z(\lambda, \varphi)</m> (in meters).</caption>
+      <image width="90%">
+        <shortdescription>Contour map of 500 mb geopotential height Z in meters with longitude from 240E to 290E on the horizontal axis and latitude from 30N to 55N on the vertical axis. Seven blue contour lines are labeled 5880 m, 5820 m, 5760 m, 5700 m, 5640 m, 5580 m, and 5520 m from south to north, dipping into a trough near 260E and rising into a ridge near 282E. Denver (255E, 40N), Omaha (264E, 41N), and St. Cloud (266E, 46N) are marked with red dots.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[x=0.23cm, y=0.28cm]
+            % Coordinate mapping: x = lambda - 240 (0..50), y = phi - 30 (0..25)
+            \draw[gray!25, very thin] (0,0) grid[xstep=5, ystep=5] (50,25);
+            \draw[thick] (0,0) rectangle (50,25);
+
+            % Longitude axis ticks
+            \foreach \x/\lbl in {0/240^\circ\text{E}, 10/250^\circ\text{E}, 20/260^\circ\text{E}, 30/270^\circ\text{E}, 40/280^\circ\text{E}, 50/290^\circ\text{E}}
+              \draw (\x,0) -- (\x,-0.6) node[below, font=\scriptsize] {$\lbl$};
+            \node[below=14pt, font=\small] at (25,0) {Longitude $\lambda$ (degrees East)};
+
+            % Latitude axis ticks
+            \foreach \y/\lbl in {0/30^\circ\text{N}, 5/35^\circ\text{N}, 10/40^\circ\text{N}, 15/45^\circ\text{N}, 20/50^\circ\text{N}, 25/55^\circ\text{N}}
+              \draw (0,\y) -- (-0.6,\y) node[left, font=\scriptsize] {$\lbl$};
+            \node[rotate=90, above=24pt, font=\small] at (-3.75,10) {Latitude $\varphi$ (degrees North)};
+
+            % Contour 5880 m
+            \draw[thick, blue!80!black] plot[smooth, tension=0.6]
+              coordinates {(0,3.5) (10,2.2) (20,1.0) (30,2.8) (42,4.8) (50,4.0)};
+            \node[inner sep=1.5pt, font=\bfseries, blue!80!black] at (44,4.7) {5880 m};
+
+            % Contour 5820 m
+            \draw[thick, blue!80!black] plot[smooth, tension=0.6]
+              coordinates {(0,7.5) (10,6.0) (20,4.2) (30,6.8) (42,9.2) (50,8.2)};
+            \node[inner sep=1.5pt, font=\bfseries, blue!80!black] at (44,9.0) {5820 m};
+
+            % Contour 5760 m
+            \draw[thick, blue!80!black] plot[smooth, tension=0.6]
+              coordinates {(0,11.5) (10,9.8) (20,7.5) (30,10.8) (42,13.6) (50,12.4)};
+            \node[inner sep=1.5pt, font=\bfseries, blue!80!black] at (44,13.4) {5760 m};
+
+            % Contour 5700 m
+            \draw[thick, blue!80!black] plot[smooth, tension=0.6]
+              coordinates {(0,15.2) (10,13.5) (20,11.0) (30,14.6) (42,17.8) (50,16.5)};
+            \node[inner sep=1.5pt, font=\bfseries, blue!80!black] at (44,17.5) {5700 m};
+
+            % Contour 5640 m
+            \draw[thick, blue!80!black] plot[smooth, tension=0.6]
+              coordinates {(0,18.8) (10,17.2) (20,14.5) (30,18.2) (42,21.5) (50,20.2)};
+            \node[inner sep=1.5pt, font=\bfseries, blue!80!black] at (44,21.2) {5640 m};
+
+            % Contour 5580 m
+            \draw[thick, blue!80!black] plot[smooth, tension=0.6]
+              coordinates {(0,22.2) (10,20.6) (20,18.0) (30,21.6) (42,24.5) (50,23.5)};
+            \node[inner sep=1.5pt, font=\bfseries, blue!80!black] at (35,23.2) {5580 m};
+
+            % Contour 5520 m
+            \draw[thick, blue!80!black] plot[smooth, tension=0.6]
+              coordinates {(4,25.0) (12,23.5) (20,21.5) (28,24.2) (31,25.0)};
+            \node[inner sep=1.5pt, font=\bfseries, blue!80!black] at (13,23.3) {5520 m};
+
+            % Cities
+            % Denver (255E, 40N) -> (15, 10)
+            \fill[red!80!black] (15,10) circle (2.8pt);
+            \node[above left, font=\bfseries, red!80!black] at (15,10) {Denver};
+
+            % Omaha (264E, 41N) -> (24, 11)
+            \fill[red!80!black] (24,11) circle (2.8pt);
+            \node[below right, font=\bfseries, red!80!black] at (24,11) {Omaha};
+
+            % St. Cloud (266E, 46N) -> (26, 16)
+            \fill[red!80!black] (26,16) circle (2.8pt);
+            \node[above left, font=\bfseries, red!80!black] at (26,16) {St. Cloud};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+    </figure>
+  </introduction>
+
+  <task xml:id="ex-ch3-basic-a" workspace="0.1in">
+    <statement>
+      <p>Use the contour map to estimate the <m>500\text{ mb}</m> height at each of the three cities (include units): <m>Z(266^\circ, 46^\circ)</m> at St. Cloud, <m>Z(264^\circ, 41^\circ)</m> at Omaha, and <m>Z(255^\circ, 40^\circ)</m> at Denver.</p>
+    </statement>
+    <answer>
+      <p>Reading the contour values at each city:</p>
+      <ul>
+        <li><p><strong>St. Cloud:</strong> <m>Z(266^\circ, 46^\circ) \approx 5650\text{ m}</m> (just above the <m>5640\text{ m}</m> contour).</p></li>
+        <li><p><strong>Omaha:</strong> <m>Z(264^\circ, 41^\circ) \approx 5720\text{ m}</m> (about one-third of the way from the <m>5700\text{ m}</m> contour toward the <m>5760\text{ m}</m> contour).</p></li>
+        <li><p><strong>Denver:</strong> <m>Z(255^\circ, 40^\circ) \approx 5730\text{ m}</m> (halfway between the <m>5700\text{ m}</m> and <m>5760\text{ m}</m> contours).</p></li>
+      </ul>
+    </answer>
+  </task>
+
+  <task xml:id="ex-ch3-basic-b" workspace="0.15in">
+    <statement>
+      <p>Consider the one-variable function <m>f(\varphi) = Z(266^\circ, \varphi)</m> obtained by fixing longitude at St. Cloud (<m>\lambda = 266^\circ\text{E}</m>) and moving northward from <m>\varphi = 30^\circ\text{N}</m> to <m>\varphi = 55^\circ\text{N}</m>. Is <m>f(\varphi)</m> increasing, decreasing, or neither? Explain what this means physically about the <m>500\text{ mb}</m> surface.</p>
+    </statement>
+    <answer>
+      <p><strong>Decreasing.</strong> As you move north along <m>\lambda = 266^\circ\text{E}</m>, the contour values drop steadily from <m>5880\text{ m}</m> to <m>5520\text{ m}</m>. Physically, this means the <m>500\text{ mb}</m> pressure surface slopes downward toward the North Pole (because colder northern air is denser and more compressed).</p>
+    </answer>
+  </task>
+
+  <task xml:id="ex-ch3-basic-c" workspace="0.25in">
+    <statement>
+      <p>Now fix latitude at <m>\varphi = 45^\circ\text{N}</m> and consider <m>g(\lambda) = Z(\lambda, 45^\circ)</m> as you move eastward from <m>\lambda = 260^\circ\text{E}</m> to <m>\lambda = 280^\circ\text{E}</m>. Is <m>g(\lambda)</m> increasing or decreasing on this interval? Which synoptic feature (a trough or a ridge) is centered near <m>\lambda = 260^\circ\text{E}</m>?</p>
+    </statement>
+    <answer>
+      <p><strong>Increasing.</strong> Moving east from <m>260^\circ\text{E}</m> to <m>280^\circ\text{E}</m> along <m>45^\circ\text{N}</m>, the height <m>Z</m> rises from roughly <m>5630\text{ m}</m> to <m>5740\text{ m}</m>. The southward dip in the contours centered near <m>\lambda = 260^\circ\text{E}</m> is an upper-level <strong>trough</strong> (an elongated region of lower geopotential heights).</p>
+    </answer>
+  </task>
+
+  <task xml:id="ex-ch3-basic-d" workspace="0.2in">
+    <statement>
+      <p>Modeling Earth as a sphere of radius <m>R_E = 6371\text{ km}</m>, suppose a weather balloon (radiosonde) launched from St. Cloud reaches the <m>500\text{ mb}</m> pressure level directly above the city at <m>(\lambda, \varphi) = (266^\circ\text{E}, 46^\circ\text{N})</m>. In mathematical spherical coordinates <m>(\rho, \theta, \phi)</m>, <m>\rho = R_E + Z</m> is the balloon's radial distance from Earth's center, <m>\theta = \lambda</m> is the azimuthal angle, and <m>\phi = 90^\circ - \varphi</m> is the colatitude measured southward from the North Pole. Find the spherical coordinates <m>(\rho, \theta, \phi)</m> of the balloon at the <m>500\text{ mb}</m> level (with <m>\rho</m> in kilometers and angles in degrees).</p>
+    </statement>
+    <answer>
+      <p>Using the <m>500\text{ mb}</m> geopotential height <m>Z \approx 5650\text{ m} = 5.65\text{ km}</m> above St. Cloud from part (a):</p>
+      <ul>
+        <li><p><m>\rho = 6371\text{ km} + 5.65\text{ km} = 6376.65\text{ km}</m></p></li>
+        <li><p><m>\theta = 266^\circ</m></p></li>
+        <li><p><m>\phi = 90^\circ - 46^\circ = 44^\circ</m></p></li>
+      </ul>
+      <p>Thus, the balloon's spherical coordinates at the <m>500\text{ mb}</m> surface are <m>(\rho, \theta, \phi) \approx (6376.65\text{ km}, 266^\circ, 44^\circ)</m>.</p>
+    </answer>
+  </task>
+</exercise>
+
+
+
+
+<exercise xml:id="ex-ch3-radar-polar-isobars">
+  <title>Doppler Radar Coordinates and Surface Pressure Contours of a Mesocyclone</title>
+  <introduction>
+    <p>Doppler weather radars—such as the NEXRAD radar (<c>KMPX</c>) in Chanhassen, Minnesota—scan the atmosphere using standard mathematical polar coordinates <m>(r, \theta)</m> centered at the radar tower, where <m>r</m> is the horizontal distance (in kilometers) from the radar and <m>\theta</m> is the counterclockwise angle (in radians) measured from due east (<m>\theta = 0</m>). Suppose a compact, radially symmetric low-pressure vortex (a mesocyclone) is centered directly over the radar at <m>(0, 0)</m>, with surface air pressure <m>P</m> (in millibars) modeled by <md>P(r) = 1012 - \frac{24}{1 + (r/10)^2}</md> for <m>0 \leq r \leq 40\text{ km}</m>.</p>
+
+    <figure xml:id="fig-ch3-polar-isobars-radar">
+      <caption>Polar radar grid (<m>r</m> in <m>\text{km}</m>) showing concentric surface isobars around a low-pressure center at <m>(0, 0)</m>.</caption>
+      <image width="78%">
+        <shortdescription>Polar coordinate grid centered at (0,0) with range rings at 10, 20, 30, and 40 km, showing concentric circular isobars of 988 mb at the center, 1000 mb at r = 10 km, 1007.2 mb at r = 20 km, and 1009.6 mb at r = 30 km, with a storm cell plotted at r = 20 km and angle 2*pi/3 radians.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[scale=0.11]
+            % Polar range rings (10, 20, 30, 40 km)
+            \foreach \r in {10,20,30,40}
+              \draw[blue!75!black, thick] (0,0) circle (\r);
+
+            % Radial spokes every 30 degrees (pi/6 rad)
+            \foreach \ang in {0,30,60,90,120,150,180,210,240,270,300,330}
+              \draw[gray!35, very thin] (0,0) -- (\ang:42);
+
+            % Axes
+            \draw[->, thick] (-44,0) -- (45,0) node[right, font=\small] {$x\text{ (km, East)}$};
+            \draw[->, thick] (0,-44) -- (0,45) node[above, font=\small] {$y\text{ (km, North)}$};
+
+            % Range \amp Isobar labels along positive x-axis / first quadrant
+            \node[inner sep=1pt, font=\bfseries, blue!80!black] at (45:10) {1000 mb};
+            \node[inner sep=1pt, font=\bfseries, blue!80!black] at (45:20) {1007.2 mb};
+            \node[inner sep=1pt, font=\bfseries, blue!80!black] at (45:30) {1009.6 mb};
+            \node[inner sep=1pt, font=\bfseries, blue!80!black] at (45:40) {1010.6 mb};
+
+            \node[below] at (10,-0.8) {10};
+            \node[below] at (20,-0.8) {20};
+            \node[below] at (30,-0.8) {30};
+            \node[below] at (40,-0.8) {40};
+
+            % Low center label
+            \node[inner sep=1.5pt, font=\Huge\bfseries, red!80!black] at (0,0) {L};
+            \node[inner sep=1.5pt, font=\bfseries, red!80!black] at (0,-7) {(988 mb)};
+
+            % Storm cell at (r=20, theta=2*pi/3 = 120 deg)
+            \fill[red!80!black] (120:20) circle (1.3);
+            \node[above left, font=\bfseries, red!80!black] at (120:20) {Storm Cell};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+    </figure>
+  </introduction>
+
+  <task xml:id="ex-ch3-polar-a" workspace="0.25in">
+    <statement>
+      <p>A strong hail core (labeled <em>Storm Cell</em> on the radar display) is detected at polar coordinates <m>(r, \theta) = \left(20\text{ km}, \frac{2\pi}{3}\right)</m>. Convert this location to Cartesian coordinates <m>(x, y)</m> (in kilometers east and north of the radar), and evaluate the surface air pressure <m>P</m> at the storm cell.</p>
+    </statement>
+    <answer>
+      <p>Using <m>x = r\cos\theta</m> and <m>y = r\sin\theta</m> with <m>r = 20\text{ km}</m> and <m>\theta = \frac{2\pi}{3}</m> (<m>120^\circ</m>):</p>
+      <md>
+        <mrow>x \amp= 20\cos\left(\frac{2\pi}{3}\right) = 20\left(-\frac{1}{2}\right) = -10\text{ km}\text{ (10 km west of the radar)},</mrow>
+        <mrow>y \amp= 20\sin\left(\frac{2\pi}{3}\right) = 20\left(\frac{\sqrt{3}}{2}\right) = 10\sqrt{3} \approx 17.32\text{ km}\text{ (17.32 km north of the radar)}.</mrow>
+      </md>
+      <p>At <m>r = 20\text{ km}</m>, the surface pressure is <me>P(20) = 1012 - \frac{24}{1 + (20/10)^2} = 1012 - \frac{24}{5} = 1007.2\text{ mb}.</me></p>
+    </answer>
+  </task>
+
+  <task xml:id="ex-ch3-polar-b" workspace="0.25in">
+    <statement>
+      <p>A surface weather station in Sartell, Minnesota sits at Cartesian coordinates <m>(x, y) = (-24\text{ km}, 18\text{ km})</m> relative to the radar. Find the station's polar distance <m>r</m> (in kilometers) from the center of the low and its angle <m>\theta</m> (in radians, rounded to two decimal places), then calculate the surface pressure <m>P</m> at Sartell.</p>
+    </statement>
+    <answer>
+      <p>Computing the radial distance <m>r = \sqrt{x^2 + y^2}</m>:</p>
+      <me>r = \sqrt{(-24)^2 + (18)^2} = \sqrt{576 + 324} = \sqrt{900} = 30\text{ km}.</me>
+      <p>Because <m>(-24, 18)</m> lies in Quadrant II (<m>x \lt 0, y \gt 0</m>),</p>
+      <me>\theta = \pi + \arctan\left(\frac{18}{-24}\right) = \pi - \arctan(0.75) \approx 3.1416 - 0.6435 \approx 2.50\text{ rad}.</me>
+      <p>At <m>r = 30\text{ km}</m>, the surface pressure is <me>P(30) = 1012 - \frac{24}{1 + (30/10)^2} = 1012 - \frac{24}{10} = 1009.6\text{ mb}.</me></p>
+    </answer>
+  </task>
+
+  <task xml:id="ex-ch3-polar-c" workspace="0.25in">
+    <statement>
+      <p>Write the equation for <m>P</m> in Cartesian coordinates <m>P(x, y)</m> by substituting <m>r^2 = x^2 + y^2</m>. Explain why the level curves (isobars) <m>P(x, y) = c</m> are circles centered at the origin, and find the exact radius <m>r</m> (in kilometers) of the <m>1004\text{ mb}</m> isobar.</p>
+    </statement>
+    <answer>
+      <p>Substituting <m>r^2 = x^2 + y^2</m> gives <me>P(x, y) = 1012 - \frac{24}{1 + \frac{x^2 + y^2}{100}}.</me></p>
+      <p>Setting <m>P(x, y) = c</m> fixes <m>x^2 + y^2</m> equal to a constant, which is the equation of a circle centered at <m>(0, 0)</m>. Setting <m>P(r) = 1004\text{ mb}</m>:</p>
+      <me>1004 = 1012 - \frac{24}{1 + (r/10)^2} \implies \frac{24}{1 + (r/10)^2} = 8 \implies 1 + \left(\frac{r}{10}\right)^2 = 3 \implies r = 10\sqrt{2} \approx 14.14\text{ km}.</me>
+    </answer>
+  </task>
+
+  <task xml:id="ex-ch3-polar-d" workspace="0.25in">
+    <statement>
+      <p>Describe the shape of the graph <m>z = P(x, y)</m> in <m>3</m>-space (<m>\mathbb{R}^3</m>). Also, notice on the radar map that the <m>1000\text{ mb}</m> isobar (<m>r = 10\text{ km}</m>) and the <m>1007.2\text{ mb}</m> isobar (<m>r = 20\text{ km}</m>) are separated by <m>10\text{ km}</m> with a <m>7.2\text{ mb}</m> pressure jump, whereas the <m>20\text{ km}</m> and <m>30\text{ km}</m> rings have only a <m>2.4\text{ mb}</m> jump. What does this tell you about where the strongest horizontal pressure gradient winds occur?</p>
+    </statement>
+    <answer>
+      <p>In <m>3</m>-space, <m>z = P(x, y)</m> is a <strong>smooth, bowl-shaped (inverted bell) surface</strong> that dips down to a minimum vertex of <m>988\text{ mb}</m> at the center <m>(0, 0)</m> and flattens asymptotically toward a horizontal plane at <m>z = 1012\text{ mb}</m> far from the storm. Because pressure changes most rapidly per kilometer between <m>r = 10\text{ km}</m> and <m>r = 20\text{ km}</m> (tighter isobar spacing per millibar), the <strong>steepest pressure gradient and strongest winds</strong> occur in the inner core ring surrounding the center of the low.</p>
+    </answer>
+  </task>
+</exercise>
+
+
+
+
+<exercise xml:id="ex-ch3-noaa-surface-map-isobars">
+  <title>Analyzing Sea-Level Pressure Isobars on a NOAA Surface Weather Map</title>
+  <introduction>
+    <p>In operational surface meteorology, the function <m>P(x, y)</m> gives the sea-level atmospheric pressure (in millibars, <m>\text{mb}</m>) at horizontal position <m>(x, y)</m> across North America, where <m>x</m> measures distance eastward (in kilometers) and <m>y</m> measures distance northward (in kilometers) from a chosen reference point. On a NOAA Weather Prediction Center (WPC) surface analysis chart, the level curves <m>P(x, y) = c</m> are called <strong>isobars</strong> and are drawn at standard <m>4\text{ mb}</m> intervals (e.g., <m>992, 996, 1000, 1004, 1008, 1012\text{ mb}</m>).</p>
+
+    <p>The chart below shows the NOAA WPC surface analysis from the <url href="https://noaa.gov">NOAA WPC Surface Analysis Archive</url> for <c>1800 UTC April 17, 2026</c>, during a spring severe weather outbreak across the Upper Midwest.</p>
+
+    <figure xml:id="fig-ch3-noaa-wpc-sfc-map">
+      <caption>NOAA Weather Prediction Center (WPC) surface analysis showing sea-level pressure isobars (<m>4\text{ mb}</m> contour interval), surface fronts, and high/low pressure centers.</caption>
+      <image source="usfntsfc2026041718.jpg" width="95%">
+        <shortdescription>NOAA Weather Prediction Center surface weather map of the United States showing concentric 4 mb isobars around a deep surface low-pressure system over the Upper Midwest, cold and warm fronts extending from the low center, and high-pressure centers over the western and eastern regions.</shortdescription>
+      </image>
+    </figure>
+  </introduction>
+
+  <task xml:id="ex-ch3-noaa-a" workspace="0.8in">
+    <statement>
+      <p>Locate the primary surface low-pressure center (<c>L</c>) in the Upper Midwest on the NOAA map. What is the lowest central pressure value printed near the <c>L</c>, and what is the value of the innermost closed isobar encircling that low (include units)? In <m>3</m>-space, what geometric feature on the surface <m>z = P(x, y)</m> corresponds to a surface <c>L</c> versus a surface <c>H</c>?</p>
+    </statement>
+    <answer>
+      <p>On the <c>18Z April 17, 2026</c> WPC analysis, the primary cyclone center over Minnesota/northern Iowa has a central pressure of approximately <m>990\text{–}992\text{ mb}</m>, encircled by the <m>992\text{ mb}</m> (or <m>996\text{ mb}</m>) innermost closed isobar (verify against the exact chart hour selected).</p>
+      <p>In <m>3</m>-space (<m>\mathbb{R}^3</m>), the graph <m>z = P(x, y)</m> is a two-dimensional pressure surface where a surface low (<c>L</c>) corresponds to a <strong>local minimum</strong> (a basin or depression) and a surface high (<c>H</c>) corresponds to a <strong>local maximum</strong> (a dome or peak).</p>
+    </answer>
+  </task>
+
+  <task xml:id="ex-ch3-noaa-b" workspace="0.8in">
+    <statement>
+      <p>Locate central Minnesota (near Sartell / St. Cloud) on the map. Identify the two <m>4\text{ mb}</m> isobars immediately bracketing central Minnesota, and estimate <m>P(x_0, y_0)</m> at Sartell (in millibars).</p>
+    </statement>
+    <answer>
+      <p>Central Minnesota sits between the <m>996\text{ mb}</m> and <m>1000\text{ mb}</m> isobars (just north/northwest of the warm front and cyclone center), giving an estimated sea-level pressure of <m>P(x_0, y_0) \approx 997\text{–}998\text{ mb}</m> (note: students can also cross-check the nearby station plot sea-level pressure code—for example, <c>978</c> decodes to <m>997.8\text{ mb}</m>).</p>
+    </answer>
+  </task>
+
+  <task xml:id="ex-ch3-noaa-c" workspace="0.85in">
+    <statement>
+      <p>Compare the spacing between adjacent <m>4\text{ mb}</m> isobars in the tight pressure-gradient zone behind the cold front (across the Dakotas, Nebraska, and western Minnesota) with the isobar spacing across the southeastern United States. Where is the surface <m>z = P(x, y)</m> steeper, and how does that relate to surface wind speeds in the two regions?</p>
+    </statement>
+    <answer>
+      <p>The <m>4\text{ mb}</m> isobars are packed much more closely together behind the cold front in the Northern/Central Plains than across the southeastern United States (where isobars are widely spaced). Closer contour spacing means the surface <m>z = P(x, y)</m> has a <strong>steeper slope</strong> (a larger horizontal pressure gradient), which drives <strong>much stronger surface winds</strong> in the Plains than in the calm Southeast.</p>
+    </answer>
+  </task>
+
+  <task xml:id="ex-ch3-noaa-d" workspace="0.85in">
+    <statement>
+      <p>Imagine walking along a straight west-to-east line passing directly through the center of the low (<c>L</c>), so latitude <m>y = y_L</m> is held constant. Sketch or describe in words the graph of the one-variable trace function <m>h(x) = P(x, y_L)</m> as <m>x</m> increases from west to east across the cyclone. Notice also how the isobars form sharp kinks (bends) where they cross the cold front—what does that say about the smoothness of the surface <m>z = P(x, y)</m> along a weather front?</p>
+    </statement>
+    <answer>
+      <p>As <m>x</m> increases from west to east across the low at fixed latitude <m>y = y_L</m>, the trace <m>h(x) = P(x, y_L)</m> <strong>decreases</strong> steeply down to a V-shaped or U-shaped minimum at the longitude of the low center (<m>x = x_L</m>), and then <strong>increases</strong> as you move farther east away from the low. Where isobars kink sharply across the cold front, the pressure surface <m>z = P(x, y)</m> forms a sharp <strong>crease (trough line)</strong>—meaning the surface is continuous, but its slope (directional derivative) changes abruptly across the frontal boundary.</p>
+    </answer>
+  </task>
+</exercise>
+
+
+
+</worksheet>
