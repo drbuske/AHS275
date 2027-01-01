@@ -24,6 +24,7 @@
       <chapter xml:id="ch-written-homework">
       <title>Written Homework</title>
       <xi:include href="./handouts/Homework1Spring2027.ptx" /> 
+      <xi:include href="./handouts/Homework2Spring2027.ptx" />
 
       <!-- <xi:include href="./handouts/PracticeExam2a.ptx" /> 
       <xi:include href="./handouts/PracticeExam3a.ptx" />

@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="ws-ahs275-hw2" xmlns:xi="http://w3.org">
+  <title>Homework 2</title>
+
+  <exercise xml:id="ex-hw2-stcloud-solar-radiation">
+    <title>Modeling St. Cloud Solar Insolation with a Sinusoid</title>
+
+    <introduction>
+      <p>
+        St.
+        Cloud, Minnesota (<m>45.56^\circ\text{N}</m>) receives varying amounts
+        of daily solar insolation depending on the time of year due to Earth's
+        axial tilt and changing solar declination angle.
+        We can model the monthly average daily solar radiation <m>S(t)</m>
+        (measured in <m>\text{kWh/m}^2/\text{day}</m> on a horizontal surface)
+        by a sinusoid, where <m>t</m> represents the number of months elapsed
+        after January (<m>t = 0</m> corresponds to January, <m>t = 1</m> to
+        February, and so on).
+        Observed data from the
+        <url href="https://pvwatts.nrel.gov" visual="https://pvwatts.nrel.gov"/>
+        appear below.
+      </p>
+
+      <sidebyside widths="37% 61%" valign="middle">
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+          <row header="yes" bottom="medium">
+            <cell>Month <m>t</m></cell>
+            <cell>Solar Radiation (<m>\text{kWh/m}^2/\text{day}</m>)</cell>
+          </row>
+
+          <row>
+            <cell>0 (Jan)</cell>
+            <cell>2.65</cell>
+          </row>
+
+          <row>
+            <cell>1 (Feb)</cell>
+            <cell>3.80</cell>
+          </row>
+
+          <row>
+            <cell>2 (Mar)</cell>
+            <cell>4.68</cell>
+          </row>
+
+          <row>
+            <cell>3 (Apr)</cell>
+            <cell>5.44</cell>
+          </row>
+
+          <row>
+            <cell>4 (May)</cell>
+            <cell>5.64</cell>
+          </row>
+
+          <row>
+            <cell>5 (Jun)</cell>
+            <cell>6.50</cell>
+          </row>
+
+          <row>
+            <cell>6 (Jul)</cell>
+            <cell>6.88</cell>
+          </row>
+
+          <row>
+            <cell>7 (Aug)</cell>
+            <cell>6.05</cell>
+          </row>
+
+          <row>
+            <cell>8 (Sep)</cell>
+            <cell>4.90</cell>
+          </row>
+
+          <row>
+            <cell>9 (Oct)</cell>
+            <cell>3.63</cell>
+          </row>
+
+          <row>
+            <cell>10 (Nov)</cell>
+            <cell>2.64</cell>
+          </row>
+
+          <row>
+            <cell>11 (Dec)</cell>
+            <cell>2.16</cell>
+          </row>
+        </tabular>
+
+        <figure xml:id="fig-stcloud-solar-data">
+          <caption>
+            Monthly average daily solar radiation in St.
+            Cloud, MN.
+          </caption>
+
+          <image width="95%">
+            <shortdescription>
+              Scatter plot of St.
+              Cloud monthly solar radiation in kWh per square meter per day
+              versus month t from 0 to 11, rising from 2.65 in January to a peak
+              of 6.88 in July before falling to 2.16 in December.
+            </shortdescription>
+            <latex-image>
+            \begin{tikzpicture}[x=0.52cm, y=0.68cm]
+              % Grid
+              \draw[gray!25, very thin] (0,1.5) grid[xstep=1, ystep=0.5] (11.5,7.5);
+
+              % Axes
+              \draw[-&gt;, thick] (0,1.5) -- (12.0,1.5) node[right] {$t\text{ (months)}$};
+              \draw[-&gt;, thick] (0,1.5) -- (0,7.8) node[above] {$S(t)\text{ (kWh/m}^2\text{/day)}$};
+
+              % X-axis ticks
+              \foreach \x in {0,1,2,3,4,5,6,7,8,9,10,11}
+                \draw (\x,1.58) -- (\x,1.42) node[below, font=\scriptsize] {\x};
+
+              % Y-axis ticks
+              \foreach \y in {2,3,4,5,6,7}
+                \draw (0.12,\y) -- (-0.12,\y) node[left, font=\scriptsize] {\y};
+
+              % Data points
+              \foreach \px/\py in {0/2.65, 1/3.80, 2/4.68, 3/5.44, 4/5.64, 5/6.50, 6/6.88, 7/6.05, 8/4.90, 9/3.63, 10/2.64, 11/2.16}
+                \fill[blue!80!black] (\px,\py) circle (2.8pt);
+            \end{tikzpicture}
+            </latex-image>
+          </image>
+        </figure>
+      </sidebyside>
+    </introduction>
+
+    <task xml:id="ex-hw2-stc-a" workspace="0.05in">
+      <statement>
+        <p>
+          The sinusoid <m>S(t)</m> modeling the solar radiation that St.
+          Cloud receives <m>t</m> months after January has the form
+          <md>
+            S(t) = a_0 + a_1\cos(\omega t) + b_1\sin(\omega t)
+          </md>
+          for constants <m>a_0, a_1, b_1</m>, and <m>\omega</m>.
+          Determine the exact value of the period <m>T</m> (with units) and the
+          angular frequency <m>\omega</m> (in radians per month).
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          Because the annual solar cycle repeats every 12 months,
+          <me>
+            T = 12\text{ months}, \qquad \omega = \frac{2\pi}{T} = \frac{2\pi}{12} = \frac{\pi}{6}\text{ rad/month}
+          </me>.
+        </p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw2-stc-b" workspace="0.05in">
+      <statement>
+        <p>
+          Use a spreadsheet to determine the least-squares coefficients
+          <m>a_0, a_1</m>, and <m>b_1</m>.
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          Computing <m>a_0 = \frac{1}{12}\sum_{t=0}^{11} S(t)</m>,
+          <m>a_1 = \frac{2}{12}\sum_{t=0}^{11} S(t)\cos\left(\frac{\pi}{6}t\right)</m>,
+          and
+          <m>b_1 = \frac{2}{12}\sum_{t=0}^{11} S(t)\sin\left(\frac{\pi}{6}t\right)</m>
+          yields:
+        </p>
+        <me>
+          a_0 \approx 4.5808\text{ kWh/m}^2/\text{day}, \qquad a_1 \approx -1.9245\text{ kWh/m}^2/\text{day}, \qquad b_1 \approx 0.8771\text{ kWh/m}^2/\text{day}
+        </me>.
+
+        <p>
+          Thus,
+          <m>S(t) \approx 4.5808 - 1.9245\cos\left(\frac{\pi}{6}t\right) + 0.8771\sin\left(\frac{\pi}{6}t\right)</m>.
+        </p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw2-stc-c" workspace="0.05in">
+      <statement>
+        <p>
+          Submit a plot of your fitted sinusoid <m>S(t)</m> superimposed on a
+          scatter plot of the 12 monthly observations.
+          Use distinct marker styles or colors to clearly distinguish the data
+          points from the fitted curve.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The fitted sinusoid <m>S(t)</m> (dashed red curve) closely tracks the
+          12 monthly observations (blue circles), capturing both the December
+          solstice minimum and the June/July peak:
+        </p>
+
+        <figure xml:id="fig-stcloud-solar-fit-ans">
+          <caption>
+            St.
+            Cloud monthly solar radiation data (blue dots) with least-squares
+            sinusoidal model <m>S(t)</m> (dashed red curve).
+          </caption>
+
+          <image width="80%">
+            <shortdescription>
+              Scatter plot of St.
+              Cloud solar radiation overlaid with a smooth sinusoidal curve
+              peaking near t = 5.2 months at 6.70 and reaching a minimum near t
+              = 11.2 months at 2.47.
+            </shortdescription>
+            <latex-image>
+            \begin{tikzpicture}[x=0.6cm, y=0.72cm]
+              \draw[gray!25, very thin] (0,1.5) grid[xstep=1, ystep=0.5] (11.5,7.5);
+              \draw[-&gt;, thick] (0,1.5) -- (12.0,1.5) node[right] {$t\text{ (months)}$};
+              \draw[-&gt;, thick] (0,1.5) -- (0,7.8) node[above] {$S(t)\text{ (kWh/m}^2\text{/day)}$};
+              \foreach \x in {0,1,2,3,4,5,6,7,8,9,10,11}
+                \draw (\x,1.58) -- (\x,1.42) node[below, font=\scriptsize] {\x};
+              \foreach \y in {2,3,4,5,6,7}
+                \draw (0.12,\y) -- (-0.12,\y) node[left, font=\scriptsize] {\y};
+
+              % Observed data points
+              \foreach \px/\py in {0/2.65, 1/3.80, 2/4.68, 3/5.44, 4/5.64, 5/6.50, 6/6.88, 7/6.05, 8/4.90, 9/3.63, 10/2.64, 11/2.16}
+                \fill[blue!80!black] (\px,\py) circle (2.8pt);
+
+              % Fitted curve S(t) = 4.5808 - 1.9245*cos(pi*t/6) + 0.8771*sin(pi*t/6)
+              \draw[very thick, dashed, red!80!black, domain=0:11.3, samples=100]
+                plot (\x, {4.5808 - 1.9245*cos(30*\x) + 0.8771*sin(30*\x)});
+            \end{tikzpicture}
+            </latex-image>
+          </image>
+        </figure>
+      </answer> 
+    </task>
+
+    <task xml:id="ex-hw2-stc-d">
+      <introduction>
+        <p>
+          Another standard way to write a sinusoid in meteorology and wave
+          kinematics is the phase-shifted amplitude form
+          <me>
+            S(t) = A\sin(\omega t - \phi) + B
+          </me>
+          for constants <m>A, B, \omega</m>, and <m>\phi</m>.
+        </p>
+      </introduction>
+
+      <task xml:id="ex-hw2-stc-d-i" workspace="0.2in">
+        <statement>
+          <p>
+            In this format, <m>B</m> represents the vertical shift (the mean
+            daily solar radiation across the year).
+            Compute <m>B</m> from the data table.
+          </p>
+        </statement>
+
+        <!-- <answer>
+          <p>
+            <me>
+              B = \frac{1}{12}\sum_{t=0}^{11} S(t) \approx 4.5808\text{ kWh/m}^2/\text{day}
+            </me>.
+          </p>
+        </answer> -->
+      </task>
+
+      <task xml:id="ex-hw2-stc-d-ii" workspace="0.2in">
+        <statement>
+          <p>
+            Estimate the amplitude <m>A</m> as half the range of the monthly
+            data (<m>A = \frac{S_{\max} - S_{\min}}{2}</m>).
+          </p>
+        </statement>
+
+        <!-- <answer>
+          <p>
+            Using the July maximum (<m>6.88</m>) and December minimum
+            (<m>2.16</m>):
+            <me>
+              A = \frac{6.88 - 2.16}{2} = \frac{4.72}{2} = 2.36\text{ kWh/m}^2/\text{day}
+            </me>.
+          </p>
+        </answer> -->
+      </task>
+
+      <task xml:id="ex-hw2-stc-d-iii" workspace="0.25in">
+        <statement>
+          <p>
+            Using <m>\omega = \frac{\pi}{6}</m>, estimate the horizontal phase
+            shift <m>\frac{\phi}{\omega}</m> (the month <m>t</m> at which the
+            rising curve crosses the mean <m>B \approx 4.58</m>), and use it to
+            estimate <m>\phi</m> (in radians).
+          </p>
+        </statement>
+
+        <!-- <answer>
+          <p>
+            Inspecting the table and graph, <m>S(t)</m> crosses
+            <m>B \approx 4.58</m> just before <m>t = 2</m> (specifically around
+            <m>\frac{\phi}{\omega} \approx 2.18\text{ months}</m> on the fitted
+            curve, or roughly <m>2.0\text{–}2.2\text{ months}</m> visually).
+            Taking <m>\frac{\phi}{\omega} \approx 2.2</m> gives:
+          </p>
+          <me>
+            \phi \approx 2.2 \cdot \frac{\pi}{6} \approx 1.15\text{ rad}
+          </me>.
+        </answer> -->
+      </task>
+
+      <task xml:id="ex-hw2-stc-d-iv" workspace="1.25in">
+        <statement>
+          <p>
+            Use the trigonometric difference identity
+            <m>\sin(\alpha - \beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta</m>
+            to expand your model <m>S(t) = A\sin(\omega t - \phi) + B</m> from
+            parts (i)–(iii), and compare the resulting coefficients with your
+            Fourier model in part (b).
+          </p>
+        </statement>
+
+        <!-- <answer>
+          <p>
+            Substituting <m>A = 2.36</m>, <m>B = 4.58</m>,
+            <m>\omega = \frac{\pi}{6}</m>, and <m>\phi = 1.15</m>:
+          </p>
+          <md>
+            <mrow>S(t) \amp= 2.36\sin\left(\frac{\pi}{6}t - 1.15\right) + 4.58</mrow>
+            <mrow>\amp= 2.36\left[\sin\left(\frac{\pi}{6}t\right)\cos(1.15) - \cos\left(\frac{\pi}{6}t\right)\sin(1.15)\right] + 4.58</mrow>
+            <mrow>\amp\approx 4.58 - 2.15\cos\left(\frac{\pi}{6}t\right) + 0.96\sin\left(\frac{\pi}{6}t\right).</mrow>
+          </md>
+
+          <p>
+            <strong>Comparison:</strong> The vertical shift
+            <m>a_0 = B \approx 4.58</m> is identical, and the phase-estimated
+            coefficients (<m>a_1 \approx -2.15</m>, <m>b_1 \approx 0.96</m>)
+            align closely with the exact least-squares Fourier coefficients
+            (<m>a_1 \approx -1.9245</m>, <m>b_1 \approx 0.8771</m>).
+            The slightly larger amplitude (<m>2.36</m> vs.
+            the true Fourier amplitude
+            <m>\sqrt{a_1^2 + b_1^2} \approx 2.115</m>) reflects how half-range
+            estimates are sensitive to extreme single-month values.
+          </p>
+        </answer> -->
+      </task>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-ch2-diurnal-temp-trig-poly">
+    <title>Modeling the Asymmetrical Diurnal Temperature Cycle</title>
+
+    <introduction>
+      <p>
+        On a clear, calm spring day in central Minnesota, surface air
+        temperature <m>T(t)</m> (in <m>^\circ\text{C}</m>) is driven primarily
+        by the <m>24</m>-hour solar heating cycle.
+        However, because daytime heating occurs rapidly after sunrise while
+        nighttime radiational cooling proceeds more gradually, a single sinusoid
+        (a first-order trigonometric polynomial) does not capture the sharp
+        afternoon peak.
+        Adding a <m>12</m>-hour second harmonic (<m>k = 2</m>) produces a
+        second-order trigonometric polynomial
+        <me>
+          T_2(t) = a_0 + a_1\cos\left(\frac{\pi}{12}t\right) + b_1\sin\left(\frac{\pi}{12}t\right) + a_2\cos\left(\frac{\pi}{6}t\right) + b_2\sin\left(\frac{\pi}{6}t\right),
+        </me>
+        where <m>t</m> is measured in hours after midnight
+        (<m>0 \leq t \leq 24</m>).
+        Suppose observations at a weather station yield the coefficients
+        <me>
+          a_0 = 12, \quad a_1 = -6, \quad b_1 = -4, \quad a_2 = 1.5, \quad b_2 = 1.
+        </me>
+      </p>
+
+      <figure xml:id="fig-diurnal-temp-trig-poly">
+        <caption>
+          Comparison of the single-sinusoid model <m>T_1(t)</m> (dashed blue)
+          and the second-order trigonometric polynomial <m>T_2(t)</m> (solid
+          red) over <m>24</m> hours.
+        </caption>
+
+        <image width="85%">
+          <shortdescription>
+            Plot of surface air temperature in degrees Celsius from 0 to 24
+            hours after midnight, comparing a symmetric first-order sinusoid
+            T_1(t) with an asymmetric second-order trigonometric polynomial
+            T_2(t) that cools more slowly overnight and peaks sharper in
+            mid-afternoon.
+          </shortdescription>
+          <latex-image>
+          \begin{tikzpicture}[x=0.45cm, y=0.25cm]
+            % Grid
+            \draw[gray!25, very thin] (0,0) grid[xstep=3, ystep=4] (24,24);
+
+            % Axes
+            \draw[-&gt;, thick] (0,0) -- (25.2,0) node[right] {$t\text{ (hours)}$};
+            \draw[-&gt;, thick] (0,0) -- (0,25.5) node[above] {$T(t)\text{ (}^\circ\text{C)}$};
+
+            % X-axis ticks
+            \foreach \x in {0,3,6,9,12,15,18,21,24}
+              \draw (\x,0.5) -- (\x,-0.5) node[below, font=\scriptsize] {\x};
+
+            % Y-axis ticks
+            \foreach \y in {0,4,8,12,16,20,24}
+              \draw (0.3,\y) -- (-0.3,\y) node[left, font=\scriptsize] {\y};
+
+            % First-order sinusoid T_1(t) = 12 - 6*cos(15*t) - 4*sin(15*t)
+            \draw[thick, dashed, blue!80!black, domain=0:24, samples=100]
+              plot (\x, {12 - 6*cos(15*\x) - 4*sin(15*\x)});
+
+            % Second-order trig polynomial T_2(t)
+            \draw[very thick, red!80!black, domain=0:24, samples=120]
+              plot (\x, {12 - 6*cos(15*\x) - 4*sin(15*\x) + 1.5*cos(30*\x) + 1*sin(30*\x)});
+          \end{tikzpicture}
+          </latex-image>
+        </image>
+      </figure>
+    </introduction>
+
+    <task xml:id="ex-ch2-diurnal-a" workspace="0.1in">
+      <statement>
+        <p>
+          Identify the period (in hours) of each oscillatory component in
+          <m>T_2(t)</m>: the fundamental wave (<m>\omega_1 = \frac{\pi}{12}</m>)
+          and the second harmonic (<m>\omega_2 = \frac{\pi}{6}</m>).
+          What is the daily mean temperature <m>a_0</m>?
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          The fundamental wave has period
+          <m>P_1 = \frac{2\pi}{\pi/12} = 24\text{ hours}</m>, and the second
+          harmonic has period <m>P_2 = \frac{2\pi}{\pi/6} = 12\text{ hours}</m>.
+          The daily mean temperature is <m>a_0 = 12^\circ\text{C}</m>.
+        </p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-ch2-diurnal-b" workspace="1.0in">
+      <statement>
+        <p>
+          Evaluate both the first-order sinusoid
+          <m>T_1(t) = 12 - 6\cos\left(\frac{\pi}{12}t\right) - 4\sin\left(\frac{\pi}{12}t\right)</m>
+          and the second-order trigonometric polynomial <m>T_2(t)</m> at
+          midnight (<m>t = 0</m>), 6:00 AM (<m>t = 6</m>), noon (<m>t = 12</m>),
+          and 6:00 PM (<m>t = 18</m>).
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          Evaluating at each 6-hour mark:
+        </p>
+
+        <ul>
+          <li>
+            <p>
+              <strong>Midnight (<m>t = 0</m>):</strong>
+              <m>T_1(0) = 12 - 6(1) - 4(0) = 6^\circ\text{C}</m>;
+              <m>T_2(0) = 6 + 1.5(1) + 1(0) = 7.5^\circ\text{C}</m>.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <strong>6:00 AM (<m>t = 6</m>):</strong>
+              <m>T_1(6) = 12 - 6(0) - 4(1) = 8^\circ\text{C}</m>;
+              <m>T_2(6) = 8 + 1.5(-1) + 1(0) = 6.5^\circ\text{C}</m>.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <strong>Noon (<m>t = 12</m>):</strong>
+              <m>T_1(12) = 12 - 6(-1) - 4(0) = 18^\circ\text{C}</m>;
+              <m>T_2(12) = 18 + 1.5(1) + 1(0) = 19.5^\circ\text{C}</m>.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <strong>6:00 PM (<m>t = 18</m>):</strong>
+              <m>T_1(18) = 12 - 6(0) - 4(-1) = 16^\circ\text{C}</m>;
+              <m>T_2(18) = 16 + 1.5(-1) + 1(0) = 14.5^\circ\text{C}</m>.
+            </p>
+          </li>
+        </ul>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-ch2-diurnal-c" workspace="0.25in">
+      <statement>
+        <p>
+          Compute the amplitude <m>C_1 = \sqrt{a_1^2 + b_1^2}</m> of the
+          <m>24</m>-hour fundamental wave and the amplitude
+          <m>C_2 = \sqrt{a_2^2 + b_2^2}</m> of the <m>12</m>-hour harmonic.
+          Which component dominates the diurnal temperature cycle?
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          The amplitudes are
+          <me>
+            C_1 = \sqrt{(-6)^2 + (-4)^2} = \sqrt{52} \approx 7.21^\circ\text{C}, \qquad C_2 = \sqrt{(1.5)^2 + (1)^2} = \sqrt{3.25} \approx 1.80^\circ\text{C}.
+          </me>
+          The <m>24</m>-hour fundamental wave
+          (<m>C_1 \approx 7.21^\circ\text{C}</m>) dominates the diurnal
+          temperature swing, while the smaller <m>12</m>-hour harmonic
+          (<m>C_2 \approx 1.80^\circ\text{C}</m>) introduces the realistic
+          <strong>asymmetry</strong> seen in the graph—producing a sharper
+          mid-afternoon maximum (near <m>t = 14\text{–}15</m>) and a slower,
+          flatter overnight cooling curve toward sunrise (<m>t = 6</m>).
+        </p>
+      </answer> -->
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-hw2-geopotential-heights-fourier">
+    <title>
+      Modeling 500 mb Geopotential Heights with Trigonometric Polynomials
+    </title>
+
+    <introduction>
+      <p>
+        The geopotential heights <m>Z(\theta)</m> (in meters above sea level) at
+        the <m>500\text{ mb}</m> pressure surface along the
+        <m>45^\circ\text{N}</m> latitude circle on August 3, 2025 are plotted
+        below as a function of longitude <m>\theta</m> (measured in degrees east
+        from <m>0^\circ</m> to <m>359^\circ</m>).
+        Note that because <m>\theta</m> wraps around the globe, <m>Z(\theta)</m>
+        is periodic with period <m>360^\circ</m>, and one full period is shown.
+        The accompanying spreadsheet containing all 360 hourly/degree
+        observations (<m>Z</m> vs.
+        <m>\theta</m>) is posted on D2L.
+      </p>
+
+      <figure xml:id="fig-z500-raw-data">
+        <caption>
+          Observed <m>500\text{ mb}</m> geopotential height <m>Z(\theta)</m> (in
+          meters) around <m>45^\circ\text{N}</m>.
+        </caption>
+
+        <image source="images/GeoHeight45NAug032025.jpg" width="90%">
+          <shortdescription>
+            Plot of 500 mb geopotential height Z in meters from 5600 m to 5960 m
+            against east longitude theta from 0 to 360 degrees, showing
+            planetary-scale troughs near 70, 170, 230, and 300 degrees and
+            ridges near 0, 200, and 250 degrees.
+          </shortdescription>
+        </image>
+      </figure>
+    </introduction>
+
+    <task xml:id="ex-hw2-z500-a" workspace="0.05in">
+      <statement>
+        <p>
+          Using the spreadsheet, determine the average <m>500\text{ mb}</m>
+          geopotential height, <m>a_0</m>, across all 360 longitudes (in
+          meters).
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          <me>
+            a_0 = \frac{1}{360}\sum_{n=0}^{359} Z(\theta_n) \approx 5804.92\text{ m}
+          </me>.
+        </p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw2-z500-b" workspace="0.05in">
+      <statement>
+        <p>
+          The best first-order sinusoid fitting the data has the form
+          <md>
+            Z_1(\theta) = a_0 + a_1\cos\left(\frac{2\pi}{360}\theta\right) + b_1\sin\left(\frac{2\pi}{360}\theta\right)
+          </md>
+          for constants <m>a_0, a_1</m>, and <m>b_1</m>.
+          Using the spreadsheet, compute <m>a_1</m> and <m>b_1</m>.
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          Using
+          <m>a_1 = \frac{2}{360}\sum_{n=0}^{359} Z(\theta_n)\cos\left(\frac{2\pi}{360}\theta_n\right)</m>
+          and
+          <m>b_1 = \frac{2}{360}\sum_{n=0}^{359} Z(\theta_n)\sin\left(\frac{2\pi}{360}\theta_n\right)</m>:
+          <me>
+            a_1 \approx 47.80\text{ m}, \qquad b_1 \approx -0.23\text{ m}
+          </me>.
+        </p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw2-z500-c" workspace="0.05in">
+      <statement>
+        <p>
+          Next, compute the coefficients <m>a_2</m> and <m>b_2</m> for the
+          second-order trigonometric polynomial:
+          <md>
+            Z_2(\theta) = Z_1(\theta) + a_2\cos\left(\frac{2\pi}{360}(2\theta)\right) + b_2\sin\left(\frac{2\pi}{360}(2\theta)\right).
+          </md>
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          <me>
+            a_2 \approx 11.33\text{ m}, \qquad b_2 \approx 16.66\text{ m}
+          </me>.
+        </p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw2-z500-d" workspace="0.05in">
+      <statement>
+        <p>
+          Submit a plot of the observed data <m>Z(\theta)</m> superimposed with
+          the second-order trigonometric polynomial <m>Z_2(\theta)</m> found in
+          part (c).
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          The second-order model <m>Z_2(\theta)</m> captures
+          the broad hemispheric minimum near <m>150^\circ\text{E}</m> and ridge
+          near <m>0^\circ\text{E}</m>, but misses the sharper three-wave ridges
+          and troughs:
+        </p>
+
+        <figure xml:id="fig-z500-order2-ans">
+          <caption>
+            Observed <m>Z(\theta)</m> (blue) with second-order fit
+            <m>Z_2(\theta)</m> (orange).
+          </caption>
+
+          <image source="images/GeoHeight45NAug032025Order2.jpg" width="90%">
+            <shortdescription>
+              Plot comparing observed 500 mb heights with the smooth
+              second-order Fourier approximation Z_2(theta).
+            </shortdescription>
+            
+          </image>
+        </figure>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw2-z500-e" workspace="0.05in">
+      <statement>
+        <p>
+          Use the spreadsheet to determine the coefficients <m>a_3</m> and
+          <m>b_3</m> in the third-order trigonometric polynomial:
+          <md>
+            Z_3(\theta) = Z_2(\theta) + a_3\cos\left(\frac{2\pi}{360}(3\theta)\right) + b_3\sin\left(\frac{2\pi}{360}(3\theta)\right).
+          </md>
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          <me>
+            a_3 \approx 36.91\text{ m}, \qquad b_3 \approx 2.51\text{ m}
+          </me>.
+        </p>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw2-z500-f" workspace="0.05in">
+      <statement>
+        <p>
+          Submit a plot of <m>Z(\theta)</m> superimposed with the third-order
+          trigonometric polynomial <m>Z_3(\theta)</m> found in part (e).
+        </p>
+      </statement>
+
+      <!-- <answer>
+
+        <figure xml:id="fig-z500-order3-ans">
+          <caption>
+            Observed <m>Z(\theta)</m> (blue) with third-order fit
+            <m>Z_3(\theta)</m> (orange).
+          </caption>
+
+          <image source="images/GeoHeight45NAug032025Order3.jpg" width="90%">
+            <shortdescription>
+              Plot comparing observed 500 mb heights with the third-order
+              Fourier approximation Z_3(theta).
+            </shortdescription>
+            
+          </image>
+        </figure>
+      </answer> -->
+    </task>
+
+    <task xml:id="ex-hw2-z500-g" workspace="0.25in">
+      <statement>
+        <p>
+          The amplitude of planetary wavenumber <m>k</m> is given by
+          <m>C_k = \sqrt{a_k^2 + b_k^2}</m>.
+          Compute <m>C_1</m>, <m>C_2</m>, and <m>C_3</m>.
+          Which two planetary wavenumbers dominate the <m>500\text{ mb}</m> flow
+          along <m>45^\circ\text{N}</m> in this data set?
+        </p>
+      </statement>
+
+      <!-- <answer>
+        <p>
+          Computing each wave amplitude from the coefficients above:
+        </p>
+
+        <ul>
+          <li>
+            <p>
+              <m>C_1 = \sqrt{(47.80)^2 + (-0.23)^2} \approx 47.80\text{ m}</m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>C_2 = \sqrt{(11.33)^2 + (16.66)^2} \approx 20.15\text{ m}</m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>C_3 = \sqrt{(36.91)^2 + (2.51)^2} \approx 37.00\text{ m}</m>
+            </p>
+          </li>
+        </ul>
+
+        <p>
+          <strong>Wavenumbers <m>k = 1</m> and <m>k = 3</m></strong> dominate
+          the flow, indicating a strong hemispheric asymmetry (<m>k = 1</m>)
+          superimposed on a three-wave Rossby pattern (<m>k = 3</m>, i.e., three
+          major ridges and three major troughs encircling the Northern
+          Hemisphere at <m>45^\circ\text{N}</m>).
+        </p>
+      </answer> -->
+    </task>
+  </exercise>
+</worksheet>
